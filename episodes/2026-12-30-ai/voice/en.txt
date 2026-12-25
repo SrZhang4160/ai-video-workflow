@@ -1,0 +1,30 @@
+Long LLM answers are slow, and it's usually not the network.
+Most of the time goes into writing the answer bit by bit.
+Let's follow one request from start to finish.
+First, your app packs the question into a request.
+It says which model to use and what you are asking.
+An API key tells the provider who is calling.
+At the provider, the request has to pass checks first.
+A bad key gets a four oh one right away.
+Too many requests too fast gets a four twenty nine.
+In both cases, the model never even started.
+It passed. But a model can only compute with numbers.
+So the text is cut into small pieces called tokens.
+Each piece becomes an ID number, then goes to the model.
+Reading your question, it can process many tokens at once.
+Writing can't work that way. It goes one token at a time.
+Each new token depends on the ones already written.
+So the longer the answer, the longer you wait.
+The IDs are turned back into text and sent to you.
+If it is sent only when finished, users just sit and wait.
+With streaming on, text is sent as it is written.
+Besides the text, you get two more things.
+If the answer is cut off, check the stop reason.
+To see how many tokens went in and out, check usage.
+Pack, check, tokenize, generate, send back.
+Next time it is slow or fails, find the step it is stuck on.
+So what does the model do at each step of writing?
+Next lesson: how it predicts the next token.
+Quick quiz: how do you make a long answer start showing sooner?
+A, turn on streaming, or B, raise max tokens?
+A or B? Tell me in the comments.

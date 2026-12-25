@@ -1,0 +1,30 @@
+Most A I engineers don't train models.
+The model already exists. So what do they do?
+Let's use a customer support bot to see who does what.
+The machine learning engineer trains the model.
+They prepare data, train, and check if it got better.
+So what they deliver is a model.
+The backend engineer writes code with fixed rules.
+Take an order lookup: you pass in an order number,
+and it returns that order, by the rules in the code.
+So can't we just plug the model in?
+A customer asks: can I return the headphones from order A one oh two?
+The model hasn't seen the order or the return policy,
+so it may well make up an answer.
+Closing that gap is the A I engineer's job.
+They put the return policy into the prompt,
+and give the model the backend's order lookup as a tool.
+Now its answer has facts to rest on.
+But the same question can get a different answer each time.
+One right answer doesn't mean it's always right.
+So they build a set of test questions and run each one several times.
+After each prompt change, they check if more are right.
+So the three differ in what they deliver.
+The M L engineer delivers a model; the backend engineer, an A P I.
+The A I engineer delivers an A I feature you can rely on.
+On a small team, one person often does it all.
+So which layers make up an A I feature?
+Next lesson, we'll see it all in one picture.
+Quick quiz: the return window went from seven days to fourteen.
+Must you retrain the model so the bot uses the new rule?
+A or B? Tell me in the comments.

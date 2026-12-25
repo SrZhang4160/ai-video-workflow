@@ -1,0 +1,69 @@
+{
+  "date": "2026-12-30",
+  "track": "ai",
+  "lesson": 3,
+  "topic_zh": "调用一次大模型，背后发生了什么",
+  "topic_en": "What happens behind one LLM call",
+  "captions": {
+    "xhs": {
+      "title": "AI工程师03｜大模型回得慢，慢在哪",
+      "body": "大模型写长回答很慢，通常不怪网络，时间主要花在把答案一点点写出来。\n一次调用要走五步：\n1. 打包请求：模型名、问题，再带上密钥\n2. 过检查：密钥不对返回 401，超过用量限制返回 429，这时模型还没运行\n3. 切成 token：文字换成编号，模型才能算\n4. 生成答案：读问题可以一起算，写答案只能一块接一块，所以越长越慢\n5. 送回结果：除了文字，还有停止原因和用量；答案断在半句，先看停止原因\n考考你：想让用户早点看到长回答的开头，该 A 打开流式输出，还是 B 调大输出上限？评论区告诉我～\nAI 工程师系统课第 3 课，合集里可以按顺序看。",
+      "tags": [
+        "AI工程师",
+        "大模型",
+        "AI应用开发",
+        "碎片时间学AI工程师"
+      ]
+    },
+    "douyin": {
+      "title": "大模型回得慢，到底慢在哪一步？",
+      "body": "跟着一次请求走完五步：打包、检查、切成 token、生成、送回。回答越长，写得越久。\n考考你：想让用户早点看到长回答的开头，该 A 打开流式输出，还是 B 调大输出上限？评论区告诉我～",
+      "tags": [
+        "AI",
+        "大模型",
+        "程序员"
+      ]
+    },
+    "tiktok": {
+      "body": "Long LLM answers are slow, and it's usually not the network. Follow one request through 5 steps. Quick quiz: How do you make a long answer start showing sooner? A: turn on streaming, or B: raise max_tokens? Comment your answer.",
+      "tags": [
+        "aiengineering",
+        "llm",
+        "ai",
+        "learntocode"
+      ]
+    },
+    "linkedin": {
+      "title": "Why long LLM answers are slow: follow one API call",
+      "body": "One LLM call goes through five steps.\nPack: model name, your question and an API key.\nCheck: a bad key returns 401 and hitting a rate limit returns 429, before the model runs.\nTokenize: text becomes ID numbers the model can compute with.\nGenerate: input tokens can be processed together, but output is written one token at a time, so longer answers take longer.\nSend back: the text, plus a stop reason and token usage. If an answer is cut off, check the stop reason first.\nQuick quiz: How do you make a long answer start showing sooner? A: turn on streaming, or B: raise max_tokens? Answer in the comments.",
+      "tags": [
+        "AIEngineering",
+        "LLM",
+        "GenerativeAI",
+        "SoftwareEngineering"
+      ]
+    }
+  },
+  "quiz": {
+    "q_zh": "想让用户早点看到长回答的开头，该 A 打开流式输出，还是 B 调大输出上限？",
+    "q_en": "How do you make a long answer start showing sooner? A: turn on streaming, or B: raise max_tokens?",
+    "answer_zh": "答案：A，打开流式输出。模型写一点就发一点，用户不用等全文写完。max_tokens 只规定最多能写多少，调大它不会让开头更早出现。",
+    "answer_en": "Answer: A, turn on streaming. Text is sent as it is written, so users don't wait for the whole answer. max_tokens only caps the length; raising it doesn't make the start appear sooner."
+  },
+  "cover": {
+    "zh": {
+      "hook": [
+        "大模型回得慢，",
+        "慢在写答案"
+      ],
+      "sub": "跟着一次请求走完五步"
+    },
+    "en": {
+      "hook": [
+        "Slow LLM answers?",
+        "It's the writing"
+      ],
+      "sub": "One request, five steps"
+    }
+  }
+}

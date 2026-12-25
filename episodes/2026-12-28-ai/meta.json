@@ -1,0 +1,69 @@
+{
+  "date": "2026-12-28",
+  "track": "ai",
+  "lesson": 1,
+  "topic_zh": "AI 工程师到底做什么：和算法工程师、后端有什么不同",
+  "topic_en": "What an AI engineer does, compared with ML and backend engineers",
+  "captions": {
+    "xhs": {
+      "title": "AI工程师01｜多数人并不训练模型",
+      "body": "AI 工程师，多数并不训练模型。模型是现成的，他们忙的是怎么把它用好。\n拿客服机器人来说：算法工程师练出模型，后端写好查订单的接口。\n可模型直接接上来，没见过订单，也不知道退货规定，很可能会编一个答案。\nAI 工程师就把规定写进提示，给模型一个查订单的工具，再用一批考题反复测，看它是不是真的靠得住。\n考考你：客服机器人的退货期从 7 天改成 14 天，规定原本写在提示里。想让它按新规定答，A 必须重新训练模型，还是 B 更新提示里的规定就行？评论区告诉我～\nAI 工程师系统课第 1 课，合集里可以按顺序看。",
+      "tags": [
+        "AI工程师",
+        "大模型",
+        "AI应用开发",
+        "碎片时间学AI工程师"
+      ]
+    },
+    "douyin": {
+      "title": "AI 工程师，多数并不训练模型",
+      "body": "算法工程师交模型，后端交接口，AI 工程师交的是一个靠得住的 AI 功能。\n考考你：客服机器人的退货期从 7 天改成 14 天，规定原本写在提示里。想让它按新规定答，A 必须重新训练模型，还是 B 更新提示里的规定就行？评论区告诉我～",
+      "tags": [
+        "AI",
+        "大模型",
+        "程序员"
+      ]
+    },
+    "tiktok": {
+      "body": "Most AI engineers don't train models. Here's what they do instead. Quick quiz: A support bot has its return policy in the prompt, and the window changes from 7 to 14 days. A: you must retrain the model, or B: you just update the policy in the prompt? Comment your answer.",
+      "tags": [
+        "aiengineering",
+        "llm",
+        "ai",
+        "learntocode"
+      ]
+    },
+    "linkedin": {
+      "title": "Most AI engineers don't train models",
+      "body": "An ML engineer delivers a model. A backend engineer delivers a reliable API. An AI engineer delivers an AI feature you can rely on.\nTake a support bot: the model alone hasn't seen the order or the return policy, so it may make up an answer.\nThe AI engineer puts the policy in the prompt and gives the model a tool to look up orders.\nThe same question can get different answers, so they also run a set of test questions after every change.\nTitles overlap, and on a small team one person often does all three.\nQuick quiz: A support bot has its return policy in the prompt, and the window changes from 7 to 14 days. A: you must retrain the model, or B: you just update the policy in the prompt? Answer in the comments.",
+      "tags": [
+        "AIEngineering",
+        "LLM",
+        "GenerativeAI",
+        "SoftwareEngineering"
+      ]
+    }
+  },
+  "quiz": {
+    "q_zh": "客服机器人的退货期从 7 天改成 14 天，规定原本写在提示里。想让它按新规定答，A 必须重新训练模型，还是 B 更新提示里的规定就行？",
+    "q_en": "A support bot has its return policy in the prompt, and the window changes from 7 to 14 days. A: you must retrain the model, or B: you just update the policy in the prompt?",
+    "answer_zh": "答案：B。规定写在提示里，每次提问都会一起发给模型，所以改掉提示里的规定，它就能看到新内容，不用重新训练。改完记得把考题再跑一遍。",
+    "answer_en": "Answer: B. The policy is in the prompt, which is sent to the model with every request, so updating it is enough for the model to see the new rule. No retraining needed. Then rerun your test questions."
+  },
+  "cover": {
+    "zh": {
+      "hook": [
+        "AI 工程师，",
+        "多数不训练模型"
+      ],
+      "sub": "那他每天到底在做什么"
+    },
+    "en": {
+      "hook": [
+        "Most AI engineers",
+        "don't train models"
+      ],
+      "sub": "So what do they do?"
+    }
+  }
+}

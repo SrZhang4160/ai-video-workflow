@@ -1,0 +1,69 @@
+{
+  "date": "2026-12-29",
+  "track": "ai",
+  "lesson": 2,
+  "topic_zh": "一张图看懂 AI 应用的技术栈：模型、提示、检索、工具、评测",
+  "topic_en": "The AI app stack in one picture: model, prompt, retrieval, tools, evals",
+  "captions": {
+    "xhs": {
+      "title": "AI工程师02｜答错了先别换模型",
+      "body": "AI 应用答错了，先别急着换模型，因为模型只是五层里的一层。\n语气、格式、要求不对，先改提示\n不知道你家的资料，去查检索有没有把资料找出来\n话会说、事没办成，去看工具；模型只提出调用，真正执行的是你的程序\n这些都没问题，再考虑换模型\n每次改完，用同一批考题重跑一遍，看有没有哪道题变错了\n考考你：退货规定昨天刚改过，提示里没写，也没接检索和工具，只换个更强的模型，它能知道新规定吗？A 能，B 不能，评论区告诉我～\nAI 工程师系统课第 2 课，合集里可以按顺序看。",
+      "tags": [
+        "AI工程师",
+        "大模型",
+        "AI应用开发",
+        "碎片时间学AI工程师"
+      ]
+    },
+    "douyin": {
+      "title": "AI 答错了，先别急着换模型",
+      "body": "模型、提示、检索、工具、评测，一张图看懂答错了该查哪一层。\n考考你：规定昨天刚改，提示里没写，也没接检索和工具，只换个更强的模型，它能知道新规定吗？A 能，B 不能，评论区告诉我～",
+      "tags": [
+        "AI",
+        "大模型",
+        "程序员"
+      ]
+    },
+    "tiktok": {
+      "body": "Your AI app got it wrong? Don't swap the model yet. Check the prompt, retrieval and tools first, then rerun your evals. Quick quiz: the policy changed yesterday. It's not in the prompt, and there's no retrieval and no tools. Can a stronger model know the new rule? A: yes, or B: no? Comment your answer.",
+      "tags": [
+        "aiengineering",
+        "llm",
+        "ai",
+        "learntocode"
+      ]
+    },
+    "linkedin": {
+      "title": "Your AI app gave a wrong answer. Don't swap the model yet.",
+      "body": "The model is one of five layers, and each layer fails in its own way.\nWrong tone, format or rules: fix the prompt.\nDoesn't know your data: check retrieval.\nTalks, but nothing gets done: check the tools. The model asks for the call; your program runs it.\nAll of that is fine and it's still wrong: now consider another model.\nAfter every change, rerun the same evals to see what broke.\nQuick quiz: the policy changed yesterday. It's not in the prompt, and there's no retrieval and no tools. Can a stronger model know the new rule? A: yes, or B: no? Answer in the comments.",
+      "tags": [
+        "AIEngineering",
+        "LLM",
+        "GenerativeAI",
+        "SoftwareEngineering"
+      ]
+    }
+  },
+  "quiz": {
+    "q_zh": "退货规定昨天刚改过，提示里没写，也没接检索和工具。只换个更强的模型，它能知道新规定吗？A 能，B 不能",
+    "q_en": "The return policy changed yesterday. It's not in the prompt, and there's no retrieval and no tools. Can a stronger model know the new rule? A: yes, B: no",
+    "answer_zh": "答案：B，不能。模型只知道训练时见过的内容，和这次请求里发给它的内容。昨天才改的规定两边都没有，再强也只能猜。把新规定写进提示，或者接上检索，它才看得到。",
+    "answer_en": "Answer: B, no. A model only knows what was in its training data and what you send in the request. Yesterday's change is in neither, so even a stronger model can only guess. Put the new rule in the prompt, or add retrieval."
+  },
+  "cover": {
+    "zh": {
+      "hook": [
+        "AI 答错了，",
+        "先别换模型"
+      ],
+      "sub": "五层技术栈，该查哪一层"
+    },
+    "en": {
+      "hook": [
+        "Wrong answer?",
+        "Don't swap the model"
+      ],
+      "sub": "Five layers: which one to check"
+    }
+  }
+}
