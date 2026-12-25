@@ -1,0 +1,69 @@
+{
+  "date": "2027-01-01",
+  "track": "ai",
+  "lesson": 5,
+  "topic_zh": "token 是什么，为什么按 token 收费",
+  "topic_en": "What a token is, and why you pay per token",
+  "captions": {
+    "xhs": {
+      "title": "AI工程师05｜6个字算10个token",
+      "body": "「我喜欢吃苹果」6 个字，老模型的分词器切成 10 个 token，新一点的只切 4 个。\n模型读文字之前，会先把它切成小块，再换成编号，一块就是一个 token。怎么切由分词器的词表决定，所以换个模型，数量就会变。\n为什么按 token 收费？因为模型就是按 token 计算的：你发过去的每个都要算，它回答时也是一个一个往外算。\n想知道用了多少，发之前用你那家模型官方的计数工具数一遍，发完看返回结果里的 usage。\n（数字是用 tiktoken 实测的：cl100k_base 10 个，o200k_base 4 个）\n考考你：输入 10 个 token，输出 200 个，算钱的时候是 A 只算输出，还是 B 输入输出都算？评论区告诉我～\nAI 工程师系统课第 5 课，合集里可以按顺序看。",
+      "tags": [
+        "AI工程师",
+        "大模型",
+        "AI应用开发",
+        "碎片时间学AI工程师"
+      ]
+    },
+    "douyin": {
+      "title": "6 个字，为什么算 10 个 token？",
+      "body": "模型先把文字切成小块再计算，一块就是一个 token。换个分词器，同一句话能从 10 个变成 4 个。\n考考你：输入 10 个 token，输出 200 个，算钱时是 A 只算输出，还是 B 都算？评论区告诉我～",
+      "tags": [
+        "AI",
+        "大模型",
+        "程序员"
+      ]
+    },
+    "tiktok": {
+      "body": "Same 6 Chinese characters: 10 tokens in one tokenizer, 4 in another. Here's what a token is and why you pay per token. Quick quiz: 10 tokens in, 200 out. Do you pay for A: the output only, or B: both? Comment your answer.",
+      "tags": [
+        "aiengineering",
+        "llm",
+        "ai",
+        "learntocode"
+      ]
+    },
+    "linkedin": {
+      "title": "The same 6 characters can be 10 tokens or 4",
+      "body": "I ran one short Chinese sentence through two public tokenizers with tiktoken: cl100k_base gave 10 tokens, o200k_base gave 4.\nA model cuts text into pieces from a fixed vocabulary and turns each piece into a number. Each piece is a token.\nA different vocabulary means a different cut, so counts don't carry over between models, and text length is a poor estimate.\nYou pay per token because the model computes per token: over everything you send, then one token at a time as it answers.\nCount with the provider's own tool before sending, and read usage in the response afterwards.\nQuick quiz: 10 tokens in, 200 tokens out. Do you pay for A: the output only, or B: both? Answer in the comments.",
+      "tags": [
+        "AIEngineering",
+        "LLM",
+        "GenerativeAI",
+        "SoftwareEngineering"
+      ]
+    }
+  },
+  "quiz": {
+    "q_zh": "输入 10 个 token，输出 200 个，算钱的时候是 A 只算输出，还是 B 输入输出都算？",
+    "q_en": "10 tokens in, 200 tokens out. Do you pay for A: the output only, or B: both?",
+    "answer_zh": "答案：B，输入输出都算。你发过去的 token 模型要计算，它生成的 token 也要计算。两边的单价通常不一样，以官方价格页为准。",
+    "answer_en": "Answer: B, both. The model computes over the tokens you send and the tokens it generates. The two rates usually differ, so check the official pricing page."
+  },
+  "cover": {
+    "zh": {
+      "hook": [
+        "同样 6 个字，",
+        "10 个还是 4 个？"
+      ],
+      "sub": "token 怎么切，决定你付多少"
+    },
+    "en": {
+      "hook": [
+        "Same 6 characters:",
+        "10 tokens or 4?"
+      ],
+      "sub": "How text is cut decides what you pay for"
+    }
+  }
+}

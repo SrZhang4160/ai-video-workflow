@@ -1,0 +1,33 @@
+An AI model writes just one small piece at a time.
+Even a long article is built piece by piece.
+That small piece of text is called a token.
+Give it half a sentence and let it continue.
+Every token it knows gets a probability.
+Here, the umbrella comes out on top.
+With those probabilities, the program picks one.
+Likely tokens are picked more often,
+but it is not always the top one.
+So the same question can get different answers.
+The pick is added to the end of the sentence.
+The longer text goes back in, to get the next one.
+It repeats until it picks an end marker.
+If it only continues text, how can it answer questions?
+Because continuing well takes more than knowing words.
+To continue code, it has to learn the syntax.
+To name a capital, it has to remember geography.
+It practices predicting the next piece on huge amounts of text.
+But it computes what is likely, not what is true.
+Suppose you ask it: where is my order?
+It has never seen your order, so it cannot know.
+Yet it can still produce a smooth sentence.
+So put the order record into your prompt.
+When the text in front changes, so do the odds.
+The city in the record jumps to first place.
+To sum up: compute the odds, pick one, add it.
+Round after round, that writes the whole article.
+For accurate answers, give it the facts first.
+Next lesson: how text is cut into tokens,
+and why models charge by the token.
+Quick quiz: when it computes the second token,
+can it see the first one it just wrote?
+A or B? Tell me in the comments.

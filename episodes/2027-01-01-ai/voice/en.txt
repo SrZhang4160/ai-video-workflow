@@ -1,0 +1,32 @@
+An older model counts these six characters as ten tokens.
+A newer one counts only four.
+You pay per token, so that difference matters.
+A model doesn't read text character by character.
+It cuts text into pieces. Each piece is a token.
+A piece can be one character or a whole word.
+Next, every piece is swapped for a number.
+That list of numbers is what the model really gets.
+The program that does the cutting is a tokenizer.
+It can only cut into pieces listed in its vocabulary.
+The older list lacks this word for apple, so it's three pieces.
+The newer list has the whole word, so it's just one piece.
+So you can't estimate tokens from length.
+Take one tokenizer and two six-character sentences.
+The apple one is four tokens. The coffee one is six.
+So why not simply charge per character?
+Because the model does its work in tokens.
+It has to compute over every token you send.
+And it computes its answer one token at a time.
+More tokens mean more compute, so a higher bill.
+Before sending, count with the provider's own tool.
+Afterwards, read the usage in the response.
+To spend less, drop input the model does not need,
+and ask the model for a shorter answer.
+Remember: a different model can mean a different count.
+Input and output both take compute, so you pay for both.
+This cutting also causes a strange problem.
+Some models miscount the letter R in strawberry.
+Next lesson, we'll look at why.
+Quick quiz: ten tokens in, two hundred tokens out.
+Do you pay for the output only, or for both?
+A or B? Tell me in the comments.

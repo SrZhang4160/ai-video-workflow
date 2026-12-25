@@ -1,0 +1,69 @@
+{
+  "track": "ai",
+  "date": "2026-12-31",
+  "lesson": 4,
+  "topic_zh": "大模型只做一件事：预测下一个 token",
+  "topic_en": "An LLM does one thing: predict the next token",
+  "captions": {
+    "xhs": {
+      "title": "AI工程师04｜大模型每次只写一小块",
+      "body": "大模型写文章，每次只算一小块字，这一小块就叫一个 token。再长的文章，也是一块块接出来的。\n它先给认识的每个 token 算出概率，再从里面挑一个，接到原文后面，然后带着新的全文算下一个，直到选中结束标记。\n它算的是概率，不是真假。所以没见过你的订单，它也能接出一句很顺的话。\n想让它答得准，就把资料写进提示词：前面的文字变了，后面的概率也跟着变。\n考考你：模型算第二个 token 时，能不能看到自己刚写的第一个？A 能看到，B 看不到。评论区告诉我～\nAI 工程师系统课第 4 课，合集里可以按顺序看。",
+      "tags": [
+        "AI工程师",
+        "大模型",
+        "AI应用开发",
+        "碎片时间学AI工程师"
+      ]
+    },
+    "douyin": {
+      "title": "大模型写文章，其实每次只算一小块字",
+      "body": "算概率，挑一个，接上去，再算下一个。它算的是概率，不是真假，想答得准就先给它资料。\n考考你：模型算第二个 token 时，能不能看到自己刚写的第一个？A 能看到，B 看不到。评论区告诉我～",
+      "tags": [
+        "AI",
+        "大模型",
+        "程序员"
+      ]
+    },
+    "tiktok": {
+      "body": "An AI model writes just one small piece at a time: compute the odds, pick a token, add it, repeat. Quick quiz: when the model computes its second token, can it see the first one it just wrote? A: yes, B: no. Comment your answer.",
+      "tags": [
+        "aiengineering",
+        "llm",
+        "ai",
+        "learntocode"
+      ]
+    },
+    "linkedin": {
+      "title": "An LLM does one thing: predict the next token",
+      "body": "At each step, the model gives every token it knows a probability.\nOne token is picked and added to the end of the text, and the longer text is used to compute the next one.\nThis repeats until an end marker is picked or a length limit is reached.\nIt computes what is likely, not what is true. That is why a missing fact can still come out as a smooth sentence.\nPut the facts in the prompt and the probabilities shift toward them.\nQuick quiz: when the model computes its second token, can it see the first one it just wrote? A: yes, B: no. Answer in the comments.",
+      "tags": [
+        "AIEngineering",
+        "LLM",
+        "GenerativeAI",
+        "SoftwareEngineering"
+      ]
+    }
+  },
+  "quiz": {
+    "q_zh": "模型算第二个 token 时，能不能看到自己刚写的第一个？A 能看到，B 看不到。",
+    "q_en": "When the model computes its second token, can it see the first one it just wrote? A: yes, B: no.",
+    "answer_zh": "答案：A，能看到。刚写的 token 会接到原文后面，成为计算下一个 token 的输入，所以前面写了什么，会影响后面怎么写。",
+    "answer_en": "Answer: A, yes. Each new token is added to the text and becomes part of the input for the next one, so what it wrote earlier affects what comes later."
+  },
+  "cover": {
+    "zh": {
+      "hook": [
+        "整篇文章，是一次",
+        "一个 token 写的"
+      ],
+      "sub": "大模型只做一件事：预测下一个"
+    },
+    "en": {
+      "hook": [
+        "A whole article,",
+        "one token at a time"
+      ],
+      "sub": "An LLM predicts what comes next"
+    }
+  }
+}

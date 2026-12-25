@@ -1,0 +1,30 @@
+Strawberry has three R's, yet A I models have answered two.
+Many models get it right now, but the trap is still there.
+One reason: it doesn't read individual letters.
+The text you type is first cut into small pieces.
+Each piece is called a token, and each has a number.
+The model receives those numbers.
+Let's run a public tokenizer and see.
+Strawberry gets cut into three pieces.
+Three numbers, no letters in sight.
+So how does it know how many R's are in each piece?
+It has to infer that from spelling it picked up in training.
+Inference can go wrong, and longer words go wrong more often.
+What if we ask it to spell the word out first?
+Once spelled out, every letter becomes its own token.
+Now it can see them, but it still has to count by itself.
+With many letters, it can still slip.
+So the reliable fix is to have it write code.
+Code works on characters and checks them one by one.
+One line of count gives the answer, three.
+Other jobs fall into the same trap.
+Spelling a word backwards, or writing to a length limit:
+both depend on characters, so leave both to code.
+To recap, what a model reads is a list of numbers.
+Work that needs meaning goes to the model.
+Work that needs an exact count goes to code it writes.
+So how do these numbers come together as meaning?
+Next time, let's talk about attention.
+Quick quiz. Blueberry is cut into two tokens.
+Does the model get nine letters, or two numbers?
+A or B? Tell me in the comments.

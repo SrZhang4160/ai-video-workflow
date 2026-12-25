@@ -1,0 +1,69 @@
+{
+  "date": "2027-01-03",
+  "track": "ai",
+  "lesson": 7,
+  "topic_zh": "注意力机制：一分钟的直觉版",
+  "topic_en": "Attention: the one-minute intuition",
+  "captions": {
+    "xhs": {
+      "title": "AI工程师07｜改一个字，它指的就变了",
+      "body": "“小猫没跳上桌子，因为它太高”，把“高”改成“累”，“它”就从桌子变成了小猫。\n单看一个“它”分不清指谁，线索都在别的词里，所以模型要用注意力从上下文里取信息。\n先打分：拿当前词的查询（Q），和每个词的键（K）做点积，越相关分越高。\n再把分数换成权重：都是正数，加起来等于 1。\n最后按权重把各个词的值（V）加起来，结果里就带上了上下文。\n标准注意力的代价是文本长一倍，比较次数大约变成四倍。图里的权重是示意，不是真实模型的数值。\n考考你：注意力一共看了三个词，前两个的权重是 0.6 和 0.3，第三个是 A 0.1，还是 B 0.3？评论区告诉我～\nAI 工程师系统课第 7 课，合集里可以按顺序看。",
+      "tags": [
+        "AI工程师",
+        "大模型",
+        "AI应用开发",
+        "碎片时间学AI工程师"
+      ]
+    },
+    "douyin": {
+      "title": "只改一个字，“它”指的就变了：一分钟看懂注意力",
+      "body": "注意力就三步：先给每个词打分，再换成加起来等于 1 的权重，最后按权重混合。\n考考你：注意力一共看了三个词，前两个的权重是 0.6 和 0.3，第三个是 A 0.1，还是 B 0.3？评论区告诉我～",
+      "tags": [
+        "AI",
+        "大模型",
+        "程序员"
+      ]
+    },
+    "tiktok": {
+      "body": "Change one word and \"it\" flips from the table to the cat. Attention in three steps: score, weights, mix. Quick quiz: Attention looks at three words in total. The first two weights are 0.6 and 0.3. Is the third A: 0.1, or B: 0.3? Comment your answer.",
+      "tags": [
+        "aiengineering",
+        "llm",
+        "ai",
+        "learntocode"
+      ]
+    },
+    "linkedin": {
+      "title": "Change one word, and \"it\" means something else",
+      "body": "\"The cat didn't jump on the table because it was too tall.\" Swap tall for tired, and \"it\" becomes the cat.\nThe clue is never in \"it\" itself. It is in the other words, so the model has to pull information from context. That is attention:\n1. Score: the dot product of the current word's query with each word's key.\n2. Weights: turn the scores into positive numbers that add up to 1.\n3. Mix: add up the values, scaled by those weights.\nThe cost: with standard attention, twice the text means about four times the comparisons.\n(The weights in the video are illustrative.)\nQuick quiz: Attention looks at three words in total. The first two weights are 0.6 and 0.3. Is the third A: 0.1, or B: 0.3? Answer in the comments.",
+      "tags": [
+        "AIEngineering",
+        "LLM",
+        "GenerativeAI",
+        "SoftwareEngineering"
+      ]
+    }
+  },
+  "quiz": {
+    "q_zh": "注意力一共看了三个词，前两个的权重是 0.6 和 0.3，第三个是 A 0.1，还是 B 0.3？",
+    "q_en": "Attention looks at three words in total. The first two weights are 0.6 and 0.3. Is the third A: 0.1, or B: 0.3?",
+    "answer_zh": "答案：A，0.1。注意力的权重加起来等于 1，所以第三个是 1 − 0.6 − 0.3 = 0.1。",
+    "answer_en": "Answer: A, 0.1. Attention weights add up to 1, so the third is 1 − 0.6 − 0.3 = 0.1."
+  },
+  "cover": {
+    "zh": {
+      "hook": [
+        "改一个字，",
+        "“它”指的就变了"
+      ],
+      "sub": "注意力机制，三步看懂"
+    },
+    "en": {
+      "hook": [
+        "Change one word,",
+        "\"it\" means another"
+      ],
+      "sub": "Attention in three steps"
+    }
+  }
+}

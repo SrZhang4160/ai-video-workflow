@@ -1,0 +1,69 @@
+{
+  "date": "2027-01-02",
+  "track": "ai",
+  "lesson": 6,
+  "topic_zh": "为什么模型数不清 strawberry 里有几个 r（分词的坑）",
+  "topic_en": "Why models miscount the r's in strawberry (the tokenization trap)",
+  "captions": {
+    "xhs": {
+      "title": "AI工程师06｜AI为什么会数错字母",
+      "body": "strawberry 里有 3 个 r，大模型却答成过 2 个，一个原因是，它读到的不是一个个字母。\n文字进模型之前会先切成小块（token），每块换成一个编号。用公开分词器 tiktoken 的 o200k_base 实测，单独输入 strawberry 会切成 st、raw、berry 三块，模型收到的是 302、1618、19772。\n编号里看不出有几个 r，它只能靠训练时学到的拼写去推测，词越长越容易错。现在很多模型能答对这道题，但换个更长的词，还是可能数错。\n最稳的办法是让它写代码来数：\"strawberry\".count(\"r\")，结果就是 3。倒着拼单词、限定字数写文案，也一样交给代码。\n考考你：blueberry 切成 blue 和 berry 两块，模型收到的是 A 9 个字母，还是 B 2 个编号？评论区告诉我～\nAI 工程师系统课第 6 课，合集里可以按顺序看。",
+      "tags": [
+        "AI工程师",
+        "大模型",
+        "AI应用开发",
+        "碎片时间学AI工程师"
+      ]
+    },
+    "douyin": {
+      "title": "strawberry 有几个 r？AI 为什么会数错",
+      "body": "一个原因是，模型读到的是一串编号，不是一个个字母。要精确计数，就让它写代码。\n考考你：blueberry 切成 blue 和 berry 两块，模型收到的是 A 9 个字母，还是 B 2 个编号？评论区告诉我～",
+      "tags": [
+        "AI",
+        "大模型",
+        "程序员"
+      ]
+    },
+    "tiktok": {
+      "body": "strawberry has 3 r's, yet AI models have answered 2. One reason: they read token numbers, not individual letters. For an exact count, let code do it. Quick quiz: blueberry is cut into blue + berry. Does the model get A: 9 letters, or B: 2 numbers? Comment your answer.",
+      "tags": [
+        "aiengineering",
+        "llm",
+        "ai",
+        "learntocode"
+      ]
+    },
+    "linkedin": {
+      "title": "Why language models can miscount the r's in strawberry",
+      "body": "A model doesn't receive your word letter by letter. It receives token numbers.\nWith the public tokenizer tiktoken (o200k_base), the word strawberry on its own becomes st | raw | berry, or 302, 1618, 19772.\nNothing in those numbers shows how many r's there are, so the model has to infer it from spelling picked up in training. Longer words go wrong more often.\nMany current models get this one right, but longer words can still trip them up.\nThe reliable fix is to have the model write code: \"strawberry\".count(\"r\") returns 3. The same goes for reversing words and enforcing length limits.\nQuick quiz: blueberry is cut into blue + berry. Does the model get A: 9 letters, or B: 2 numbers? Answer in the comments.",
+      "tags": [
+        "AIEngineering",
+        "LLM",
+        "GenerativeAI",
+        "SoftwareEngineering"
+      ]
+    }
+  },
+  "quiz": {
+    "q_zh": "blueberry 切成 blue 和 berry 两块，模型收到的是 A 9 个字母，还是 B 2 个编号？",
+    "q_en": "blueberry is cut into blue + berry. Does the model get A: 9 letters, or B: 2 numbers?",
+    "answer_zh": "答案：B，2 个编号。每个 token 对应一个编号，用 tiktoken 的 o200k_base 切，blue 是 18789，berry 是 19772，模型收到的就是这两个数。",
+    "answer_en": "Answer: B, 2 numbers. Each token maps to one number: with tiktoken's o200k_base, blue is 18789 and berry is 19772, and those two numbers are what the model receives."
+  },
+  "cover": {
+    "zh": {
+      "hook": [
+        "AI 为什么",
+        "会数错字母？"
+      ],
+      "sub": "让代码来数，才靠得住"
+    },
+    "en": {
+      "hook": [
+        "Why does AI",
+        "miscount letters?"
+      ],
+      "sub": "Let code do the counting"
+    }
+  }
+}

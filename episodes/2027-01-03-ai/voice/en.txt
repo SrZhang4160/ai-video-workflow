@@ -1,0 +1,30 @@
+Change one word, and "it" means something else.
+The cat didn't jump on the table because it was too tall.
+Swap "tall" for "tired", and now "it" is the cat.
+Models can tell the two apart thanks to attention.
+Look at "it" alone, and nobody knows what it means.
+The clues are in the other words, in the context.
+Attention does the same: it pulls information from context.
+Ask the model what was too tall. The model answers next.
+Now the model looks back and scores every earlier word.
+The more relevant a word is right now, the higher its score.
+Each word first produces three sets of numbers.
+The query is what it looks for; the key is what gets matched.
+The value is the information it actually hands over.
+The dot product of the query and each key is the score.
+Next, the scores are converted into weights.
+Every weight is positive, and together they add up to one.
+The table gets the most, so the model leans on it.
+Finally, add up the words' values, scaled by weight.
+Take more from big weights, less from small ones.
+The result now carries the context with it.
+Real models run attention many times in parallel.
+Each run is a head, and can learn a different relation.
+But every word is compared with the words before it.
+So twice the text means about four times the comparisons.
+So attention is really three steps in a row.
+Score, turn scores into weights, then mix by weight.
+Next lesson: how a model learns to behave.
+Quick quiz: attention looks at three words in total.
+The first two weights are zero point six and zero point three.
+So what is the third? Tell me in the comments.
