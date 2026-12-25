@@ -1,0 +1,1056 @@
+{
+ "episode": 2,
+ "title_zh": "磁盘满了",
+ "title_en": "The Disk Is Full",
+ "lesson": 4,
+ "runtime_target_s": 143,
+ "budget": {
+  "live_shots": 17,
+  "live_seconds": 88,
+  "est_cost_usd": 13.68,
+  "note": "88 s x $0.14 + 17 first frames x $0.08"
+ },
+ "voices": "All dialogue is spoken on camera (Kling lip-sync, one voice per character). Narration only on cards, in the AI narrator voice.",
+ "continuity": {
+  "wardrobe": "Same outfits as ep 1 in every scene.",
+  "axis": "kai frame LEFT, man frame RIGHT in every face-off, as in ep 1.",
+  "prop": "man's plain silver laptop (terminal user z) in the war room; the old yellowed design printout with the z signature in kai's office. kai's own remote in the meeting room."
+ },
+ "locations": {
+  "war_room_night": "Livestream-sale war room at night: dim room, a whole wall of monitoring screens (abstract graphs, no readable text or numbers), rows of engineers with headsets at long desks, red alert light washing the room, tense atmosphere.",
+  "meeting_room_day": "Glass-walled meeting room in the morning, bright cool daylight, long glass table, projector screen glowing pale blue at the head of the table (frame left, no readable text), a large whiteboard on the right wall, coffee cups and laptops.",
+  "director_office_night": "The tech director's private office at night: dark wood desk, one black monitor, a warm desk lamp, floor-to-ceiling window onto a dark empty office floor and blurred city lights, glass door at frame right."
+ },
+ "shots": [
+  {
+   "id": 1,
+   "location": "war_room_night",
+   "shot_size": "MCU",
+   "camera": "handheld, fast push-in",
+   "seconds": 4,
+   "cast": [
+    "kai"
+   ],
+   "action": "红光里，铁柱俯身抢过值班工程师的键盘，回车砸得很重。她抬头看大屏：红色没有动。",
+   "performance": {
+    "kai": "slams Enter with one finger, chin up, sure it is fixed; looks up and the smirk drops"
+   },
+   "dialogue": [
+    {
+     "who": "kai",
+     "zh": "日志全删了，怎么还是满的？",
+     "en": "I deleted the logs. Why is it still full?"
+    }
+   ],
+   "narration": null,
+   "sfx": "alarm klaxon, keyboard hammering, one hard Enter",
+   "overlay": {
+    "kind": "card",
+    "content": {
+     "style": "alarm",
+     "lines": [
+      {
+       "zh": "20:04 · 数据库磁盘 99% · 订单写入失败",
+       "en": "20:04 · DB disk 99% · order writes failing"
+      },
+      {
+       "zh": "查询日志已删除 · 空间没有释放",
+       "en": "Query log deleted · no space freed"
+      }
+     ]
+    }
+   },
+   "gen": {
+    "mode": "live",
+    "prompt_en": "Vertical 9:16 medium close-up, handheld fast push-in. Dark war room washed in pulsing red light. {kai} leans over a front-row desk, slams the Enter key, looks up at the off-screen wall of monitors, and her confident smirk drops as she speaks in disbelief. Every word is spoken clearly and completely, mouth clearly visible."
+   },
+   "purpose": "HOOK: a puzzle anyone understands (deleted, still full); picks up ep 1's cliffhanger one minute later"
+  },
+  {
+   "id": 2,
+   "location": "war_room_night",
+   "shot_size": "MS",
+   "camera": "static",
+   "seconds": 5,
+   "cast": [
+    "wang"
+   ],
+   "action": "王总攥着手机冲到大屏前，屏上是一排排刷屏的弹幕光条；值班工程师回头。",
+   "performance": {
+    "wang": "grips his phone, voice cracking, sweat on his forehead"
+   },
+   "dialogue": [
+    {
+     "who": "wang",
+     "zh": "还能撑多久？",
+     "en": "How long have we got?"
+    },
+    {
+     "who": "oncall",
+     "zh": "再过一分钟，数据库就停了！",
+     "en": "One more minute and the database stops!"
+    }
+   ],
+   "narration": null,
+   "sfx": "alarm under, phone buzzing nonstop",
+   "overlay": null,
+   "gen": {
+    "mode": "live",
+    "prompt_en": "Vertical 9:16 medium shot, static. Dark war room, a wall of abstract red monitoring graphs. {wang} clutches a glowing phone and asks a panicked question; {oncall}, seated in the left foreground, turns his head to him and shouts back. Red light, countdown tension. Every word is spoken clearly and completely, mouth clearly visible."
+   },
+   "purpose": "STAKES: a one-minute clock"
+  },
+  {
+   "id": 3,
+   "location": "war_room_night",
+   "shot_size": "2S",
+   "camera": "static, rack focus 小满 to 铁柱 to 小满",
+   "seconds": 7,
+   "cast": [
+    "man",
+    "kai"
+   ],
+   "action": "小满（画右）在旁边工位坐下，掀开笔记本就敲，不抬头。铁柱（画左）慢慢直起身看着她。小满一记轻轻的回车。",
+   "performance": {
+    "man": "types without looking up, flat quiet voice, one soft Enter",
+    "kai": "slowly straightens up at frame left, lips closed, staring at her"
+   },
+   "dialogue": [
+    {
+     "who": "man",
+     "zh": "文件删了，数据库还开着它，空间不放。",
+     "en": "It's deleted, but the DB still has it open."
+    },
+    {
+     "who": "man",
+     "zh": "清空它，日志只记错误。",
+     "en": "Empty it, and log only errors."
+    }
+   ],
+   "narration": null,
+   "sfx": "soft fast typing, one light Enter",
+   "overlay": {
+    "kind": "calc",
+    "content": {
+     "lines": [
+      {
+       "zh": "z@db-1$ sudo lsof +L1",
+       "en": "z@db-1$ sudo lsof +L1"
+      },
+      {
+       "zh": "sudo truncate -s 0 /proc/4127/fd/7",
+       "en": "sudo truncate -s 0 /proc/4127/fd/7"
+      }
+     ],
+     "title": {
+      "zh": "小满的终端",
+      "en": "Xiaoman's terminal"
+     },
+     "assumption": {
+      "zh": "文件还开着，删了不释放空间。只清查询日志，别动 binlog",
+      "en": "Still open, so space isn't freed. Query log only, never the binlog"
+     }
+    }
+   },
+   "gen": {
+    "mode": "live",
+    "prompt_en": "Vertical 9:16 two-shot in depth, static with rack focus. Dark war room, red light. At frame right foreground {man} sits at a desk typing on a plain silver laptop without looking up, speaking quietly; at frame left {kai} slowly straightens up and stares at her. {man} presses one key softly. Every word is spoken clearly and completely, mouth clearly visible."
+   },
+   "purpose": "REVERSAL 1: 小满 knows why; the user name z is the audience's first clue"
+  },
+  {
+   "id": 4,
+   "location": "war_room_night",
+   "shot_size": "WS",
+   "camera": "static",
+   "seconds": 4,
+   "cast": [],
+   "action": "满墙红色一格一格褪成绿。值班工程师从椅子上弹起来，全场欢呼。",
+   "performance": {
+    "oncall": "jumps up, laughing with relief"
+   },
+   "dialogue": [
+    {
+     "who": "oncall",
+     "zh": "空间回来了！订单写进去了！",
+     "en": "Space is back! Orders are saving!"
+    }
+   ],
+   "narration": null,
+   "sfx": "alarm cuts out, cheering",
+   "overlay": {
+    "kind": "calc",
+    "content": {
+     "lines": [
+      {
+       "zh": "20:05 · 磁盘空间已释放",
+       "en": "20:05 · Disk space freed"
+      },
+      {
+       "zh": "订单恢复写入",
+       "en": "Orders saving again"
+      }
+     ]
+    }
+   },
+   "gen": {
+    "mode": "live",
+    "prompt_en": "Vertical 9:16 wide shot, static. Dark war room; a whole wall of abstract monitoring screens turns from red to green tile by tile. {oncall} jumps up from the front row facing camera, shouting with relief, as colleagues cheer. No readable text. Every word is spoken clearly and completely, mouth clearly visible."
+   },
+   "purpose": "RELEASE"
+  },
+  {
+   "id": 5,
+   "location": "war_room_night",
+   "shot_size": "MCU",
+   "camera": "slow push-in",
+   "seconds": 5,
+   "cast": [
+    "kai"
+   ],
+   "action": "铁柱没有鼓掌。她抱起胳膊，转向小满（视线画右），欢呼声静下来。",
+   "performance": {
+    "kai": "arms folded, does not clap, chin lifted, cold closed-lip half smile"
+   },
+   "dialogue": [
+    {
+     "who": "kai",
+     "zh": "项目归你，磁盘也归你。",
+     "en": "Your project, so it's your disk too."
+    },
+    {
+     "who": "kai",
+     "zh": "存储，谁算的？",
+     "en": "Who sized the storage?"
+    }
+   ],
+   "narration": null,
+   "sfx": "cheering dies away",
+   "overlay": null,
+   "gen": {
+    "mode": "live",
+    "prompt_en": "Vertical 9:16 medium close-up, slow push-in. War room now in green light, colleagues going quiet in soft focus behind. {kai} folds her arms, not clapping, and speaks toward camera-right with a cold closed-lip half smile. Every word is spoken clearly and completely, mouth clearly visible."
+   },
+   "purpose": "REVERSAL 2: the bet from ep 1 turns on 小满"
+  },
+  {
+   "id": 6,
+   "location": "war_room_night",
+   "shot_size": "CU",
+   "camera": "static",
+   "seconds": 3,
+   "cast": [
+    "man"
+   ],
+   "action": "小满合上笔记本，抬眼看向铁柱（画左），当众认了。",
+   "performance": {
+    "man": "closes the laptop, meets her eyes, no excuse, one small nod"
+   },
+   "dialogue": [
+    {
+     "who": "man",
+     "zh": "没人算。我也漏了。",
+     "en": "Nobody did. I missed it too."
+    }
+   ],
+   "narration": null,
+   "sfx": "laptop lid closes; silence",
+   "overlay": null,
+   "gen": {
+    "mode": "live",
+    "prompt_en": "Vertical 9:16 close-up, static. War room, soft green light. {man} closes a plain silver laptop, raises her eyes toward camera-left and calmly admits a mistake with one small nod. Every word is spoken clearly and completely, mouth clearly visible."
+   },
+   "purpose": "She owns the gap: this is why the whole next scene is an estimate"
+  },
+  {
+   "id": 7,
+   "location": null,
+   "shot_size": "CARD",
+   "camera": "static",
+   "seconds": 1.5,
+   "cast": [],
+   "action": "黑场字卡。",
+   "performance": {},
+   "dialogue": [],
+   "narration": {
+    "zh": "第二天上午。",
+    "en": "The next morning."
+   },
+   "sfx": "clock tick",
+   "overlay": {
+    "kind": "card",
+    "content": {
+     "zh": "第二天上午",
+     "en": "THE NEXT MORNING"
+    }
+   },
+   "gen": {
+    "mode": "card",
+    "prompt_en": null
+   },
+   "purpose": "Time card"
+  },
+  {
+   "id": 8,
+   "location": "meeting_room_day",
+   "shot_size": "MS",
+   "camera": "slow push-in",
+   "seconds": 5,
+   "cast": [
+    "wang"
+   ],
+   "action": "王总把手机屏朝上放在会议桌上，又喜又愁，看向桌子两头的两个人。",
+   "performance": {
+    "wang": "thrilled on the first line; leans forward, worried about money on the second"
+   },
+   "dialogue": [
+    {
+     "who": "wang",
+     "zh": "以后天天开播，一天一百万单！",
+     "en": "We'll stream daily: a million orders a day!"
+    },
+    {
+     "who": "wang",
+     "zh": "硬盘要买多大？",
+     "en": "How much disk do we buy?"
+    }
+   ],
+   "narration": null,
+   "sfx": "phone buzz on glass",
+   "overlay": {
+    "kind": "phone",
+    "content": {
+     "from": {
+      "zh": "投资人",
+      "en": "Investor"
+     },
+     "text": {
+      "zh": "昨晚卖得漂亮，以后天天播。但硬盘别乱买，成本还是要压。",
+      "en": "Great night. Go daily. But don't overbuy disks, costs must stay down."
+     }
+    }
+   },
+   "gen": {
+    "mode": "live",
+    "prompt_en": "Vertical 9:16 medium shot, slow push-in. Bright glass-walled meeting room, morning daylight. {wang} sets his phone face up on a long glass table and speaks excitedly, then leans forward with a worried look and asks a question. Every word is spoken clearly and completely, mouth clearly visible."
+   },
+   "purpose": "The order and its visible reason; gives the first number: 1M orders a day"
+  },
+  {
+   "id": 9,
+   "location": "meeting_room_day",
+   "shot_size": "MS",
+   "camera": "slow dolly-in",
+   "seconds": 8,
+   "cast": [
+    "kai"
+   ],
+   "action": "铁柱（画左）按下遥控器，投影亮起，她报数又快又稳，早有准备。",
+   "performance": {
+    "kai": "well prepared, clicks a slim remote, counts on her fingers, closed-lip satisfied smile at the end"
+   },
+   "dialogue": [
+    {
+     "who": "kai",
+     "zh": "一单 1 KB，一百万单，一天 1 GB。",
+     "en": "1 KB per order, a million orders: 1 GB a day.",
+     "say_zh": "一单一 K B，一百万单，一天一个 G。"
+    },
+    {
+     "who": "kai",
+     "zh": "一年三百多 GB，买 1 TB，够了。",
+     "en": "About 365 GB a year. Buy 1 TB. Done.",
+     "say_zh": "一年三百多个 G，买一个 T，够了。"
+    }
+   ],
+   "narration": null,
+   "sfx": "remote click, projector hum",
+   "overlay": {
+    "kind": "calc",
+    "content": {
+     "lines": [
+      {
+       "zh": "100 万单 × 1 KB = 1 GB/天",
+       "en": "1M orders × 1 KB = 1 GB/day"
+      },
+      {
+       "zh": "1 GB × 365 天 ≈ 365 GB/年",
+       "en": "1 GB × 365 days ≈ 365 GB/year"
+      }
+     ],
+     "title": {
+      "zh": "铁柱的算法",
+      "en": "Tiezhu's math"
+     },
+     "assumption": {
+      "zh": "假设：每单 1 KB，天天 100 万单",
+      "en": "Assumption: 1 KB per order, 1M orders every day"
+     }
+    }
+   },
+   "gen": {
+    "mode": "live",
+    "prompt_en": "Vertical 9:16 medium shot, slow dolly-in. Bright glass meeting room in the morning. At frame left {kai} stands beside a pale blue projector screen (no readable text), clicks a slim black remote, counts on her fingers and speaks with fast, polished confidence. Every word is spoken clearly and completely, mouth clearly visible."
+   },
+   "purpose": "CONFLICT: correct arithmetic, realistic omission (one bare copy of the data)"
+  },
+  {
+   "id": 10,
+   "location": "meeting_room_day",
+   "shot_size": "MCU",
+   "camera": "static",
+   "seconds": 3,
+   "cast": [
+    "man"
+   ],
+   "action": "小满坐在画右，手里转着白板笔停住，只问一句。",
+   "performance": {
+    "man": "tilts her head slightly, mild tone, a real question"
+   },
+   "dialogue": [
+    {
+     "who": "man",
+     "zh": "铁总，数据库只存一份吗？",
+     "en": "Director, do we keep just one copy?"
+    }
+   ],
+   "narration": null,
+   "sfx": "marker stops tapping",
+   "overlay": null,
+   "gen": {
+    "mode": "live",
+    "prompt_en": "Vertical 9:16 medium close-up, static. Bright glass meeting room, whiteboard behind. {man} sits at frame right holding a whiteboard marker, looks toward camera-left and asks one mild, precise question. Every word is spoken clearly and completely, mouth clearly visible."
+   },
+   "purpose": "REVERSAL 3 begins with a question, not a lecture"
+  },
+  {
+   "id": 11,
+   "location": "meeting_room_day",
+   "shot_size": "CU",
+   "camera": "slow push-in",
+   "seconds": 3,
+   "cast": [
+    "kai"
+   ],
+   "action": "铁柱脱口而出，说到一半自己停住，眼神飘向投影。",
+   "performance": {
+    "kai": "answers at once, scornful; on the last word her eyes slide to the projection and her smile stiffens"
+   },
+   "dialogue": [
+    {
+     "who": "kai",
+     "zh": "当然三份，防机器坏……",
+     "en": "Three, of course, in case one fails…",
+     "say_zh": "当然三份，防机器坏。"
+    }
+   ],
+   "narration": null,
+   "sfx": "projector hum gets louder",
+   "overlay": null,
+   "gen": {
+    "mode": "live",
+    "prompt_en": "Vertical 9:16 close-up, slow push-in. Bright glass meeting room. {kai} answers scornfully toward camera-right, then her eyes slide to the side toward the projector and her smile stiffens as she realises her own mistake. Every word is spoken clearly and completely, mouth clearly visible."
+   },
+   "purpose": "She refutes herself: the 打脸 is in her own answer"
+  },
+  {
+   "id": 12,
+   "location": "meeting_room_day",
+   "shot_size": "MS",
+   "camera": "slow arc",
+   "seconds": 7,
+   "cast": [
+    "man"
+   ],
+   "action": "小满已站在白板（画右）前，写一笔说一句，笔尖敲两下结果。",
+   "performance": {
+    "man": "writes with quick clean strokes, taps the result twice, looks toward 铁柱"
+   },
+   "dialogue": [
+    {
+     "who": "man",
+     "zh": "三份就乘三，索引再翻一倍。",
+     "en": "Three copies: times 3. Indexes: times 2."
+    },
+    {
+     "who": "man",
+     "zh": "一天不是 1 GB，是 6 GB。",
+     "en": "Not 1 GB a day. 6 GB.",
+     "say_zh": "一天不是一个 G，是六个 G。"
+    }
+   ],
+   "narration": null,
+   "sfx": "marker strokes, two taps",
+   "overlay": {
+    "kind": "calc",
+    "content": {
+     "lines": [
+      {
+       "zh": "1 GB × 3 副本 × 2（含索引）",
+       "en": "1 GB × 3 copies × 2 (with indexes)"
+      },
+      {
+       "zh": "= 6 GB/天",
+       "en": "= 6 GB/day"
+      }
+     ],
+     "assumption": {
+      "zh": "假设：索引和数据差不多大",
+      "en": "Assumption: indexes are about as big as the data"
+     }
+    }
+   },
+   "gen": {
+    "mode": "live",
+    "prompt_en": "Vertical 9:16 medium shot, slow arc. Bright glass meeting room, whiteboard on the right wall. {man} writes quick abstract strokes on the whiteboard (no readable text or numbers), taps it twice with the marker and speaks calmly toward camera-left. Every word is spoken clearly and completely, mouth clearly visible."
+   },
+   "purpose": "LESSON: copies and indexes multiply every record"
+  },
+  {
+   "id": 13,
+   "location": "meeting_room_day",
+   "shot_size": "MCU",
+   "camera": "slow push-in",
+   "seconds": 6,
+   "cast": [
+    "man"
+   ],
+   "action": "小满写完最后一行，转身面对铁柱，「咔」合上笔帽。",
+   "performance": {
+    "man": "turns from the board, level voice, caps the marker on the last word"
+   },
+   "dialogue": [
+    {
+     "who": "man",
+     "zh": "一年两个多 TB，留点余量，买 3 TB。",
+     "en": "Over 2 TB a year. Add headroom: buy 3 TB.",
+     "say_zh": "一年两个多 T，留点余量，买三个 T。"
+    },
+    {
+     "who": "man",
+     "zh": "1 TB，撑不到半年。",
+     "en": "1 TB won't last six months.",
+     "say_zh": "一个 T，撑不到半年。"
+    }
+   ],
+   "narration": null,
+   "sfx": "pen cap click",
+   "overlay": {
+    "kind": "calc",
+    "content": {
+     "lines": [
+      {
+       "zh": "6 GB × 365 天 ≈ 2.2 TB/年",
+       "en": "6 GB × 365 days ≈ 2.2 TB/year"
+      },
+      {
+       "zh": "+ 30% 余量 ≈ 2.9 TB → 买 3 TB",
+       "en": "+ 30% headroom ≈ 2.9 TB → buy 3 TB"
+      }
+     ],
+     "compare": {
+      "zh": "1 TB ÷ 6 GB/天 ≈ 166 天就满",
+      "en": "1 TB ÷ 6 GB/day ≈ full in 166 days"
+     },
+     "assumption": {
+      "zh": "三份合计；余量 30% 是假设",
+      "en": "Total for all 3 copies; 30% headroom is assumed"
+     }
+    }
+   },
+   "gen": {
+    "mode": "live",
+    "prompt_en": "Vertical 9:16 medium close-up, slow push-in. Bright glass meeting room, whiteboard behind. {man} turns from the board toward camera-left, speaks with quiet certainty and caps a marker with a small decisive click. Every word is spoken clearly and completely, mouth clearly visible."
+   },
+   "purpose": "REVERSAL 3 lands: a year of storage, and when the wrong answer would fail"
+  },
+  {
+   "id": 14,
+   "location": "meeting_room_day",
+   "shot_size": "MCU",
+   "camera": "static, slight low angle",
+   "seconds": 5,
+   "cast": [
+    "kai"
+   ],
+   "action": "铁柱没去辩那个数。她放下遥控器，往前一步，挑眉反击。",
+   "performance": {
+    "kai": "sets the remote down, one step forward, eyebrow up, silky and sharp"
+   },
+   "dialogue": [
+    {
+     "who": "kai",
+     "zh": "昨晚你只留错误日志，出事怎么查？",
+     "en": "Errors only? How do we debug now?"
+    },
+    {
+     "who": "kai",
+     "zh": "日志，你算了吗？",
+     "en": "Did you count the logs?"
+    }
+   ],
+   "narration": null,
+   "sfx": "remote set down on glass",
+   "overlay": null,
+   "gen": {
+    "mode": "live",
+    "prompt_en": "Vertical 9:16 medium close-up, slight low angle, static. Bright glass meeting room. {kai} sets a slim black remote on the table, steps forward, raises an eyebrow and speaks toward camera-right, silky and sharp. Every word is spoken clearly and completely, mouth clearly visible."
+   },
+   "purpose": "REVERSAL 4: a genuinely valid point; 小满 left out the thing that filled the disk"
+  },
+  {
+   "id": 15,
+   "location": "meeting_room_day",
+   "shot_size": "OTS",
+   "camera": "over 铁柱's shoulder, slow push-in",
+   "seconds": 6,
+   "cast": [
+    "man",
+    "kai"
+   ],
+   "action": "越过铁柱的肩（画左）看小满（画右）。她停一下，点头，拔开笔帽在白板角上另画一个方框。",
+   "performance": {
+    "man": "half-beat pause, honest nod, turns to draw one small separate box",
+    "kai": "blurred shoulder at frame left, still"
+   },
+   "dialogue": [
+    {
+     "who": "man",
+     "zh": "你说得对，日志我漏了。",
+     "en": "You're right. I missed the logs."
+    },
+    {
+     "who": "man",
+     "zh": "它比订单还大，单独放，留七天。",
+     "en": "They're bigger. Own disk, keep 7 days."
+    }
+   ],
+   "narration": null,
+   "sfx": "marker uncaps; one box drawn",
+   "overlay": {
+    "kind": "calc",
+    "content": {
+     "lines": [
+      {
+       "zh": "日志：100 万单 × 50 KB = 50 GB/天",
+       "en": "Logs: 1M orders × 50 KB = 50 GB/day"
+      },
+      {
+       "zh": "只留 7 天 ≈ 350 GB",
+       "en": "Keep only 7 days ≈ 350 GB"
+      }
+     ],
+     "compare": {
+      "zh": "存满一年 ≈ 18 TB，比订单大得多",
+      "en": "A full year ≈ 18 TB, far more than the orders"
+     },
+     "assumption": {
+      "zh": "假设：每单的日志约 50 KB，存一份",
+      "en": "Assumption: ~50 KB of logs per order, one copy"
+     }
+    }
+   },
+   "gen": {
+    "mode": "live",
+    "prompt_en": "Vertical 9:16 over-the-shoulder shot, slow push-in. Bright glass meeting room. Past {kai}'s blurred shoulder and wavy hair at frame left, {man} at frame right pauses, nods honestly and speaks, then draws one small empty box in the corner of a whiteboard (no readable text). Every word is spoken clearly and completely, mouth clearly visible."
+   },
+   "purpose": "The lesson gets deeper: look for the biggest item; 小满 learns from 铁柱"
+  },
+  {
+   "id": 16,
+   "location": "meeting_room_day",
+   "shot_size": "2S",
+   "camera": "static",
+   "seconds": 6,
+   "cast": [
+    "kai",
+    "wang"
+   ],
+   "action": "王总皱眉看手机上投资人的消息。铁柱（画左）俯身递过一张纸，他眼睛一亮，一拍桌子。",
+   "performance": {
+    "kai": "leans in with a silky closed-lip smile, slides one sheet of paper across",
+    "wang": "frown melts into delight, slaps the table"
+   },
+   "dialogue": [
+    {
+     "who": "kai",
+     "zh": "换个远点的机房，硬盘便宜一半。",
+     "en": "Use a data center farther away. Half the price."
+    },
+    {
+     "who": "wang",
+     "zh": "便宜一半？就放那儿！",
+     "en": "Half price? Put it there!"
+    }
+   ],
+   "narration": null,
+   "sfx": "paper slides on glass, palm slap",
+   "overlay": null,
+   "gen": {
+    "mode": "live",
+    "prompt_en": "Vertical 9:16 two-shot, static. Bright glass meeting room. {kai} at frame left leans in and slides a sheet of paper (no readable text) across the glass table to {wang} at frame right, speaking silkily; his frown turns to delight, he slaps the table and answers. Every word is spoken clearly and completely, mouth clearly visible."
+   },
+   "purpose": "REVERSAL 5: 铁柱 wins on cost, and plants the next disaster"
+  },
+  {
+   "id": 17,
+   "location": null,
+   "shot_size": "CARD",
+   "camera": "static",
+   "seconds": 2.5,
+   "cast": [],
+   "action": "黑场字卡。",
+   "performance": {},
+   "dialogue": [],
+   "narration": {
+    "zh": "一周后，数据库搬进了远机房。",
+    "en": "A week later, the database has moved."
+   },
+   "sfx": "low whoosh",
+   "overlay": {
+    "kind": "card",
+    "content": {
+     "zh": "一周后 · 数据库搬进远机房",
+     "en": "A WEEK LATER"
+    }
+   },
+   "gen": {
+    "mode": "card",
+    "prompt_en": null
+   },
+   "purpose": "Time card; states the cause of the cliffhanger"
+  },
+  {
+   "id": 18,
+   "location": "director_office_night",
+   "shot_size": "CU",
+   "camera": "slow push-in",
+   "seconds": 4,
+   "cast": [
+    "kai"
+   ],
+   "action": "深夜，铁柱独自写那晚的事故报告。屏幕光映着脸，她把一张发黄的旧架构图举到屏幕旁边，手停住。",
+   "performance": {
+    "kai": "no smile; eyes move from the screen to the old page and back; breath held"
+   },
+   "dialogue": [
+    {
+     "who": "kai",
+     "zh": "这个签名，我见过。",
+     "en": "I've seen this signature before."
+    }
+   ],
+   "narration": null,
+   "sfx": "desk lamp hum, one low piano note",
+   "overlay": {
+    "kind": "calc",
+    "content": {
+     "lines": [
+      {
+       "zh": "事故记录 20:05 · 执行人：z",
+       "en": "Incident log 20:05 · run by: z"
+      },
+      {
+       "zh": "旧架构图 · 署名：z",
+       "en": "Old design · signed: z"
+      }
+     ]
+    }
+   },
+   "gen": {
+    "mode": "live",
+    "prompt_en": "Vertical 9:16 close-up, slow push-in. Dark private office at night, one warm desk lamp and cold monitor glow. {kai}, alone and unsmiling, holds a yellowed printout of an abstract box-and-arrow diagram (no readable text) beside her monitor, looks from one to the other and whispers. Every word is spoken clearly and completely, mouth clearly visible."
+   },
+   "purpose": "马甲 CLUE 1: 铁柱 connects 小满 with z"
+  },
+  {
+   "id": 19,
+   "location": "director_office_night",
+   "shot_size": "MS",
+   "camera": "handheld, whip to the door",
+   "seconds": 7,
+   "cast": [
+    "kai"
+   ],
+   "action": "门被猛地推开，值班工程师气喘吁吁。铁柱一把将旧图扣在桌上，站起来；听到答案，她僵住。",
+   "performance": {
+    "kai": "flips the page face down, stands, irritated; on his answer her face goes blank"
+   },
+   "dialogue": [
+    {
+     "who": "oncall",
+     "zh": "铁总，订单页要转三秒！",
+     "en": "Director, the order page takes 3 seconds!"
+    },
+    {
+     "who": "kai",
+     "zh": "磁盘又满了？",
+     "en": "Is the disk full again?"
+    },
+    {
+     "who": "oncall",
+     "zh": "没有，磁盘还空着一大半！",
+     "en": "No! The disk is more than half empty!"
+    }
+   ],
+   "narration": null,
+   "sfx": "door bangs open, panting, a phone starts ringing",
+   "overlay": {
+    "kind": "calc",
+    "content": {
+     "lines": [
+      {
+       "zh": "磁盘正常 · CPU 正常",
+       "en": "Disk OK · CPU OK"
+      }
+     ],
+     "compare": {
+      "zh": "订单页要 3 秒 · 上周不到 0.3 秒",
+      "en": "Order page: 3 s · last week under 0.3 s"
+     }
+    }
+   },
+   "gen": {
+    "mode": "live",
+    "prompt_en": "Vertical 9:16 medium shot, handheld. Dark private office at night. The door flies open and {oncall} rushes in at frame right, out of breath, speaking urgently; {kai} at frame left turns a sheet of paper face down, stands and asks sharply, then freezes at his answer. The two speak in turn. Every word is spoken clearly and completely, mouth clearly visible."
+   },
+   "purpose": "CLIFFHANGER: nothing is full, yet everything is slow; the far data center → lesson 5 (latency)"
+  },
+  {
+   "id": 20,
+   "location": null,
+   "shot_size": "CARD",
+   "camera": "static",
+   "seconds": 3,
+   "cast": [],
+   "action": "下集预告卡。",
+   "performance": {},
+   "dialogue": [],
+   "narration": {
+    "zh": "下集：慢了三秒。",
+    "en": "Next: Three Seconds Slow."
+   },
+   "sfx": "sting",
+   "overlay": {
+    "kind": "card",
+    "content": {
+     "zh": "下集 ·《慢了三秒》",
+     "en": "Next · Three Seconds Slow",
+     "sub": {
+      "zh": "硬盘没满，为什么这么慢？",
+      "en": "The disk isn't full. Why so slow?"
+     }
+    }
+   },
+   "gen": {
+    "mode": "card",
+    "prompt_en": null
+   },
+   "purpose": "下集预告 (lesson 5: latency numbers)"
+  },
+  {
+   "id": 21,
+   "location": null,
+   "shot_size": "CARD",
+   "camera": "static",
+   "seconds": 36,
+   "cast": [],
+   "action": "一张图总结，步骤随旁白逐条出现（可收藏）。",
+   "performance": {},
+   "dialogue": [],
+   "narration": [
+    {
+     "zh": "估算存储，记住四步。",
+     "en": "Estimating storage: four steps."
+    },
+    {
+     "zh": "第一步，算每天新增：",
+     "en": "Step one: new data per day."
+    },
+    {
+     "zh": "条数乘以每条的大小。",
+     "en": "Records times the size of each."
+    },
+    {
+     "zh": "一百万单乘 1 KB，一天 1 GB。",
+     "en": "A million orders × 1 KB: 1 GB a day.",
+     "say_zh": "一百万单，乘一 K B，一天一个 G。",
+     "say_en": "A million orders, times one kilobyte: one gigabyte a day."
+    },
+    {
+     "zh": "第二步，乘副本，再乘索引。",
+     "en": "Step two: multiply by copies and indexes."
+    },
+    {
+     "zh": "三份乘三，索引再翻一倍，",
+     "en": "Three copies, then double for indexes:"
+    },
+    {
+     "zh": "一天就变成 6 GB。",
+     "en": "that makes 6 GB a day.",
+     "say_zh": "一天就变成六个 G。",
+     "say_en": "that makes six gigabytes a day."
+    },
+    {
+     "zh": "第三步，乘三百六十五天，",
+     "en": "Step three: times 365 days,",
+     "say_en": "times three hundred sixty-five days,"
+    },
+    {
+     "zh": "一年大约 2.2 TB。",
+     "en": "about 2.2 TB a year.",
+     "say_zh": "一年大约二点二 T。",
+     "say_en": "about two point two terabytes a year."
+    },
+    {
+     "zh": "第四步，多留三成余量，",
+     "en": "Step four: add 30% headroom,",
+     "say_en": "Step four: add thirty percent headroom,"
+    },
+    {
+     "zh": "所以要买 3 TB。",
+     "en": "so buy 3 TB.",
+     "say_zh": "所以要买三个 T。",
+     "say_en": "so buy three terabytes."
+    },
+    {
+     "zh": "日志另外算，它常常更大，",
+     "en": "Count logs separately. They're often bigger,"
+    },
+    {
+     "zh": "所以单独放，到期自动删。",
+     "en": "so give them their own disk and auto-delete."
+    }
+   ],
+   "sfx": "camera shutter",
+   "overlay": {
+    "kind": "card",
+    "content": {
+     "title": {
+      "zh": "一张图：存储估算四步",
+      "en": "Estimating storage in 4 steps"
+     },
+     "steps": [
+      {
+       "zh": "① 每天新增 = 条数 × 每条大小：100 万 × 1 KB = 1 GB",
+       "en": "1. New per day = records × size: 1M × 1 KB = 1 GB"
+      },
+      {
+       "zh": "② 乘副本和索引：1 GB × 3 × 2 = 6 GB/天",
+       "en": "2. × copies × indexes: 1 GB × 3 × 2 = 6 GB/day"
+      },
+      {
+       "zh": "③ 乘 365 天：6 GB × 365 ≈ 2.2 TB/年",
+       "en": "3. × 365 days: 6 GB × 365 ≈ 2.2 TB/year"
+      },
+      {
+       "zh": "④ 多留 30% 余量：≈ 2.9 TB，买 3 TB",
+       "en": "4. + 30% headroom: ≈ 2.9 TB, so buy 3 TB"
+      },
+      {
+       "zh": "＋ 日志另外算：单独放，到期自动删",
+       "en": "+ Logs: size separately, own disk, auto-delete"
+      }
+     ],
+     "footnote": {
+      "zh": "假设：每单 1 KB；索引和数据一样大；1 TB 按 1,000 GB 算",
+      "en": "Assumptions: 1 KB per order; indexes as big as the data; 1 TB = 1,000 GB"
+     }
+    }
+   },
+   "gen": {
+    "mode": "card",
+    "prompt_en": null
+   },
+   "purpose": "THE LESSON, narrated step by step",
+   "step_cap": {
+    "0": 1,
+    "1": 4,
+    "2": 7,
+    "3": 9,
+    "4": 11
+   }
+  },
+  {
+   "id": 22,
+   "location": null,
+   "shot_size": "CARD",
+   "camera": "static",
+   "seconds": 12,
+   "cast": [],
+   "action": "考考你卡（用步骤卡画：引擎的 quiz 样式写死了第 1 集的题目和选项）。",
+   "performance": {},
+   "dialogue": [],
+   "narration": [
+    {
+     "zh": "考考你：每天一千万条消息，",
+     "en": "Quick quiz: ten million messages a day,"
+    },
+    {
+     "zh": "每条 1 KB，存三份，不算索引，",
+     "en": "1 KB each, 3 copies, no indexes.",
+     "say_zh": "每条一 K B，存三份，不算索引，",
+     "say_en": "one kilobyte each, three copies, no indexes."
+    },
+    {
+     "zh": "一年大约要多少硬盘？",
+     "en": "How much disk per year?"
+    },
+    {
+     "zh": "A 3.7 TB，B 11 TB？评论区告诉我。",
+     "en": "A: 3.7 TB, or B: 11 TB? Tell me in the comments.",
+     "say_zh": "A，三点七 T；B，十一 T？评论区告诉我。",
+     "say_en": "A, three point seven terabytes, or B, eleven terabytes? Tell me in the comments."
+    }
+   ],
+   "sfx": "quiz chime",
+   "overlay": {
+    "kind": "card",
+    "content": {
+     "title": {
+      "zh": "考考你",
+      "en": "Quick quiz"
+     },
+     "steps": [
+      {
+       "zh": "每天新增 1,000 万条消息，每条 1 KB",
+       "en": "10M new messages a day, 1 KB each"
+      },
+      {
+       "zh": "存三份，不算索引",
+       "en": "3 copies, no indexes"
+      },
+      {
+       "zh": "一年大约要多少硬盘？",
+       "en": "How much disk per year?"
+      },
+      {
+       "zh": "A · 3.7 TB",
+       "en": "A · 3.7 TB"
+      },
+      {
+       "zh": "B · 11 TB",
+       "en": "B · 11 TB"
+      }
+     ],
+     "footnote": {
+      "zh": "答案评论区见",
+      "en": "Answer in the comments"
+     }
+    }
+   },
+   "gen": {
+    "mode": "card",
+    "prompt_en": null
+   },
+   "purpose": "考考你 quiz",
+   "step_cap": {
+    "0": 0,
+    "1": 1,
+    "2": 2,
+    "3": 3,
+    "4": 3
+   }
+  }
+ ]
+}

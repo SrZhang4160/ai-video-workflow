@@ -1,0 +1,56 @@
+{
+  "date": "2026-12-28",
+  "track": "sd",
+  "format": "drama",
+  "lesson": 4,
+  "topic_zh": "《逆袭架构师》第2集：磁盘满了（存储估算）",
+  "topic_en": "The Comeback Architect, Ep. 2: The disk is full (estimating storage)",
+  "captions": {
+    "xhs": {
+      "title": "逆袭架构师02｜日志删了磁盘还是满的",
+      "body": "查询日志全删了，磁盘怎么还是满的？因为数据库还开着那个文件，空间不会释放。\n救完火，老板问：一天 100 万单，硬盘买多大？\n总监：一单 1 KB，一年 365 GB，买 1 TB 够了。\n实习生：三份副本乘 3，索引再翻一倍，一天就是 6 GB，一年约 2.2 TB，留三成余量，买 3 TB。\n日志另外算，它常常比订单还大。四步表建议收藏～（数字都是假设，按自己的业务换）\n考考你：每天新增 1,000 万条消息，每条 1 KB，存三份，不算索引，一年大约要多少硬盘？A 3.7 TB，B 11 TB？评论区告诉我～\n逆袭架构师第 2 集，合集里可以按顺序看。",
+      "tags": [
+        "系统设计",
+        "后端",
+        "程序员面试",
+        "碎片时间学AI工程师",
+        "逆袭架构师"
+      ]
+    },
+    "douyin": {
+      "title": "日志全删了，磁盘怎么还是满的？",
+      "body": "一天 100 万单，硬盘买 1 TB 够吗？别忘了副本、索引和日志。\n考考你：每天新增 1,000 万条消息，每条 1 KB，存三份，不算索引，一年大约要多少硬盘？A 3.7 TB，B 11 TB？评论区告诉我～",
+      "tags": [
+        "系统设计",
+        "后端开发",
+        "程序员",
+        "短剧"
+      ]
+    },
+    "tiktok": {
+      "body": "She deleted the logs. The disk is still full. Then the boss asks how much storage to buy for a year.\nQuiz: 10M new messages a day, 1 KB each, 3 copies, no indexes. How much disk per year? A) 3.7 TB or B) 11 TB?",
+      "tags": [
+        "systemdesign",
+        "softwareengineering",
+        "coding",
+        "techinterview"
+      ]
+    },
+    "linkedin": {
+      "title": "1 GB of orders a day is not 1 GB of disk a day.",
+      "body": "A million orders a day at 1 KB each is 1 GB a day, or 365 GB a year. So buy 1 TB?\nThat counts one bare copy. With 3 replicas and indexes about as big as the data, it's 6 GB a day: about 2.2 TB a year. Add 30% headroom and buy 3 TB. (All assumptions; use your own.)\nThen size the logs separately. At 50 KB per order they are 50 GB a day, far more than the orders, so give them their own disk and a retention limit.\nQuick quiz: 10M new messages a day, 1 KB each, 3 copies, no indexes. How much disk per year? A) 3.7 TB or B) 11 TB?",
+      "tags": [
+        "SystemDesign",
+        "SoftwareEngineering",
+        "DistributedSystems",
+        "Backend"
+      ]
+    }
+  },
+  "quiz": {
+    "q_zh": "每天新增 1,000 万条消息，每条 1 KB，存三份，不算索引，一年大约要多少硬盘？A 3.7 TB，B 11 TB",
+    "q_en": "10M new messages a day, 1 KB each, 3 copies, no indexes. How much disk per year? A) 3.7 TB or B) 11 TB?",
+    "answer_zh": "答案：B。1,000 万 × 1 KB = 每天 10 GB；× 365 ≈ 3.65 TB；再 × 3 份 ≈ 11 TB。选 A 就是忘了乘副本（按 1 TB = 1,000 GB 估算）。",
+    "answer_en": "Answer: B. 10M × 1 KB = 10 GB a day; × 365 ≈ 3.65 TB; × 3 copies ≈ 11 TB. A forgets the copies (using 1 TB = 1,000 GB)."
+  }
+}

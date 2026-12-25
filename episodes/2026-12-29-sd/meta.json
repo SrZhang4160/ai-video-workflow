@@ -1,0 +1,56 @@
+{
+  "date": "2026-12-29",
+  "track": "sd",
+  "format": "drama",
+  "lesson": 5,
+  "topic_zh": "《逆袭架构师》第3集：慢了三秒（延迟数字）",
+  "topic_en": "The Comeback Architect, Ep. 3: Three seconds slow (latency numbers)",
+  "captions": {
+    "xhs": {
+      "title": "逆袭架构师03｜硬盘没满却慢了三秒",
+      "body": "硬盘没满，CPU 也闲着，订单页怎么要等三秒？\n总监：便宜硬盘太慢，换最快的。\n实习生：换了只能快 3 毫秒。时间都花在路上，数据库在海外，来回一趟约 100 毫秒，这页要跑 30 趟，就是 3 秒。\n光速有上限，加钱也快不了，所以要少跑几趟：30 次查询合成 1 次，热门数据放进内存。\n内存约 100 纳秒，SSD 约 100 微秒，同机房来回约 0.5 毫秒，跨洲来回约 100 毫秒。这张表建议收藏～（都是数量级，看硬件和距离会变）\n考考你：一个页面跨洲查 20 次数据库，一次接一次，每次来回 100 毫秒。硬盘换成快 10 倍的，大约还要等多久？A 0.2 秒，B 2 秒？评论区告诉我～\n逆袭架构师第 3 集，合集里可以按顺序看。",
+      "tags": [
+        "系统设计",
+        "后端",
+        "程序员面试",
+        "碎片时间学AI工程师",
+        "逆袭架构师"
+      ]
+    },
+    "douyin": {
+      "title": "硬盘没满，页面为什么慢了三秒？",
+      "body": "换最快的硬盘，只能快 3 毫秒。时间都花在路上了。\n考考你：一个页面跨洲查 20 次数据库，一次接一次，每次来回 100 毫秒。硬盘换成快 10 倍的，大约还要等多久？A 0.2 秒，B 2 秒？评论区告诉我～",
+      "tags": [
+        "系统设计",
+        "后端开发",
+        "程序员",
+        "短剧"
+      ]
+    },
+    "tiktok": {
+      "body": "The disk is fine. The CPU is idle. The page still takes 3 seconds. Faster disks would save 3 milliseconds.\nQuiz: A page makes 20 overseas database queries, one after another, 100 ms per round trip. The disks get 10× faster. About how long is the wait? A) 0.2 s or B) 2 s?",
+      "tags": [
+        "systemdesign",
+        "softwareengineering",
+        "coding",
+        "techinterview"
+      ]
+    },
+    "linkedin": {
+      "title": "Faster disks would have saved 3 milliseconds of a 3-second wait.",
+      "body": "The database moved overseas and the order page went from under 0.3 s to 3 s. The disks look guilty, but 30 SSD reads at about 100 µs each are only 3 ms.\nThe rest is travel: 30 sequential queries × about 100 ms per overseas round trip = 3 s. In the same data center it was 30 × 0.5 ms = 15 ms.\nMoney doesn't fix that. Light in fiber needs about 80 ms for a 16,000 km round trip. So make fewer trips (merge the 30 queries into one) and keep hot data in memory, at about 100 ns a read. The cost: memory is expensive, and cached data may be stale. (All rough orders of magnitude.)\nQuick quiz: A page makes 20 overseas database queries, one after another, 100 ms per round trip. The disks get 10× faster. About how long is the wait? A) 0.2 s or B) 2 s?",
+      "tags": [
+        "SystemDesign",
+        "SoftwareEngineering",
+        "DistributedSystems",
+        "Backend"
+      ]
+    }
+  },
+  "quiz": {
+    "q_zh": "一个页面跨洲查 20 次数据库，一次接一次，每次来回 100 毫秒。硬盘换成快 10 倍的，大约还要等多久？A 0.2 秒，B 2 秒",
+    "q_en": "A page makes 20 overseas database queries, one after another, 100 ms per round trip. The disks get 10× faster. About how long is the wait? A) 0.2 s or B) 2 s?",
+    "answer_zh": "答案：B。20 次 × 100 毫秒 = 2 秒，时间都花在路上。读 20 次 SSD 一共才约 2 毫秒，硬盘再快也省不了多少。要变快，就把 20 次查询合成 1 次，或者把数据放近一点。",
+    "answer_en": "Answer: B. 20 × 100 ms = 2 s, all of it travel. 20 SSD reads take only about 2 ms in total, so faster disks barely help. Merge the 20 queries into one, or move the data closer."
+  }
+}
