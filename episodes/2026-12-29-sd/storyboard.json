@@ -187,9 +187,10 @@
    "dialogue": [
     {
      "who": "man",
-     "zh": "换了硬盘，只能快三毫秒。",
-     "en": "New disks would save just 3 ms.",
-     "say_en": "New disks would save just three milliseconds."
+     "zh": "换了硬盘，最多快三毫秒。",
+     "en": "New disks would save 3 ms at most.",
+     "say_zh": "换了硬盘，最多快三毫秒。",
+     "say_en": "New disks would save three milliseconds at most."
     }
    ],
    "narration": null,
@@ -328,23 +329,23 @@
    "cast": [
     "man"
    ],
-   "action": "小满用笔尖点了点玻璃，点在两个圆圈中间的空白上。",
+   "action": "小满先在玻璃上画两个圆圈，再用笔尖点了点中间的空白。",
    "performance": {
-    "man": "taps the empty gap between two circles, eyes on 铁柱"
+    "man": "draws two circles, then points the marker at the empty gap between them, eyes on 铁柱"
    },
    "dialogue": [
     {
      "who": "man",
      "zh": "不在硬盘里，在路上。",
-     "en": "Not on the disk. On the road."
+     "en": "It's not the disk. It's the trip."
     }
    ],
    "narration": null,
-   "sfx": "two taps on glass",
+   "sfx": "two quick marker strokes, two taps on glass",
    "overlay": null,
    "gen": {
     "mode": "live",
-    "prompt_en": "Vertical 9:16 close-up, slow push-in. Dark tech office at night. {man} stands beside a glass partition with two hand-drawn circles on it, taps the empty gap between them with a marker and speaks quietly toward camera-left. Every word is spoken clearly and completely, mouth clearly visible."
+    "prompt_en": "Vertical 9:16 close-up, slow push-in. Dark tech office at night. {man} first draws two circles side by side on a glass partition with a white marker, then points at the empty gap between them and speaks quietly toward camera-left. Every word is spoken clearly and completely, mouth clearly visible."
    },
    "purpose": "Turns the problem from storage to distance"
   },
@@ -835,8 +836,8 @@
      "style": "alarm",
      "lines": [
       {
-       "zh": "处理一单 0.1 秒 · 正常",
-       "en": "One order: 0.1 s · OK"
+       "zh": "处理一单 0.1 秒 · 同时处理 10 单",
+       "en": "One order: 0.1 s · 10 at a time"
       },
       {
        "zh": "每秒涌进 1,000 单 · 只处理得了 100 单",
@@ -951,7 +952,7 @@
     },
     {
      "zh": "代价是内存贵，数据可能不是最新。",
-     "en": "The cost: pricey memory, stale data."
+     "en": "The cost: pricey memory, maybe stale data."
     }
    ],
    "sfx": "camera shutter",
@@ -964,24 +965,24 @@
      },
      "steps": [
       {
-       "zh": "① 读内存：约 100 纳秒",
-       "en": "1. Memory read: ~100 ns"
+       "zh": "① 内存约 100 纳秒，SSD 约 100 微秒（慢约 1,000 倍）",
+       "en": "1. Memory ~100 ns; SSD ~100 µs (~1,000× slower)"
       },
       {
-       "zh": "② 读 SSD：约 100 微秒（内存的约 1,000 倍）",
-       "en": "2. SSD read: ~100 µs (~1,000× memory)"
+       "zh": "② 同机房来回：约 0.5 毫秒（SSD 的约 5 倍）",
+       "en": "2. Same data center round trip: ~0.5 ms (~5× SSD)"
       },
       {
-       "zh": "③ 同机房来回：约 0.5 毫秒（SSD 的约 5 倍）",
-       "en": "3. Same data center round trip: ~0.5 ms (~5× SSD)"
+       "zh": "③ 跨洲来回：约 100 毫秒（内存的约 100 万倍）",
+       "en": "3. Overseas round trip: ~100 ms (~1,000,000× memory)"
       },
       {
-       "zh": "④ 跨洲来回：约 100 毫秒（内存的约 100 万倍）",
-       "en": "4. Overseas round trip: ~100 ms (~1,000,000× memory)"
+       "zh": "④ 总等待 = 次数 × 每次：30 × 100 毫秒 = 3 秒",
+       "en": "4. Total wait = trips × each: 30 × 100 ms = 3 s"
       },
       {
-       "zh": "⑤ 总等待 = 次数 × 每次：30 × 100 毫秒 = 3 秒",
-       "en": "5. Total wait = trips × each: 30 × 100 ms = 3 s"
+       "zh": "⑤ 变快：查询合成 1 次，常用数据放内存",
+       "en": "5. Fix: merge queries, keep hot data in memory"
       }
      ],
      "footnote": {
@@ -997,10 +998,10 @@
    "purpose": "THE LESSON, narrated step by step",
    "step_cap": {
     "0": 1,
-    "1": 2,
-    "2": 4,
-    "3": 5,
-    "4": 7
+    "1": 4,
+    "2": 5,
+    "3": 7,
+    "4": 9
    }
   },
   {
