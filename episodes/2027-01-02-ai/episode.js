@@ -55,7 +55,7 @@ print(enc.encode("strawberry"))`)}</div>`);
       } },
 
     { title: ['那它怎么数？', 'So how does it count?'],
-      cap: [{zh: '那它怎么知道，每块里有几个 r？', en: "So how does it know how many r's are in each piece?", say_zh: '那它怎么知道，每块里有几个 R？', say_en: "So how does it know how many R's are in each piece?"},
+      cap: [{zh: '那它怎么知道，每块里有几个 r？', en: "So how does it know how many r's are in each piece?", say_zh: '那它怎么知道每块里有几个 R？', say_en: "So how does it know how many R's are in each piece?"},
             {zh: '只能靠训练时学到的拼写，去推测。', en: 'It has to infer that from spelling it picked up in training.'},
             {zh: '推测就可能出错，词越长越容易错。', en: 'Inference can go wrong, and longer words go wrong more often.'}],
       build() {
@@ -102,7 +102,7 @@ print(word.count("r"))`)}</div>`);
 
     { title: ['还有哪些活会踩坑', 'Where else it bites'],
       cap: [{zh: '踩这个坑的，还有别的活。', en: 'Other jobs fall into the same trap.'},
-            {zh: '比如倒着拼单词，限定字数写文案，', en: 'Spelling a word backwards, or writing to a length limit:'},
+            {zh: '比如倒着拼单词，限定字数写文案，', say_zh: '比如倒着拼单词、限定字数写文案，', en: 'Spelling a word backwards, or writing to a length limit:'},
             {zh: '都要看清字符，也都该交给代码。', en: 'both depend on characters, so leave both to code.'}],
       build() {
         H(`<div class="r card center" data-cap="0" style="left:0;right:0;top:30px;height:120px;border-color:var(--red)"><span class="red" style="font-size:38px;font-weight:800">${T('要精确到字符的活，容易出错', 'Exact, character-level jobs are risky')}</span></div>`);
@@ -143,7 +143,7 @@ print(word.count("r"))`)}</div>`);
 
     { title: ['考考你', 'Quick quiz'],
       cap: [{zh: '考考你，blueberry 切成了两块。', en: 'Quick quiz: blueberry is cut into two tokens.', say_zh: '考考你，蓝莓的英文，切成了两块。', say_en: 'Quick quiz. Blueberry is cut into two tokens.'},
-            {zh: '模型收到的，是 9 个字母还是 2 个编号？', en: 'Does the model get 9 letters or 2 numbers?', say_zh: '模型收到的，是九个字母，还是两个编号？', say_en: 'Does the model get nine letters, or two numbers?'},
+            {zh: '模型收到的，是 9 个字母还是 2 个编号？', en: 'Does the model get 9 letters or 2 numbers?', say_zh: '模型收到的是九个字母，还是两个编号？', say_en: 'Does the model get nine letters, or two numbers?'},
             {zh: '选 A 还是选 B？评论区告诉我。', en: 'A or B? Tell me in the comments.'}],
       build() {
         H(`<div class="r card center" data-cap="0" data-in="pop" style="left:0;right:0;top:40px;height:280px;flex-direction:column;gap:30px;border-color:var(--yel)">

@@ -7,7 +7,7 @@ window.EPISODE = {
   n: 2,
   scenes: [
     { title: ['AI 答错了，先别换模型', "Don't swap the model yet"],
-      cap: [{zh: 'AI 应用答错了，先别急着换模型。', en: "Your AI app got it wrong? Don't swap the model yet.", say_zh: 'A I 应用答错了，先别急着换模型。', say_en: "Your A I app got it wrong? Don't swap the model yet."},
+      cap: [{zh: 'AI 应用答错了，先别急着换模型。', en: "Your AI app got it wrong? Don't swap the model yet.", say_zh: 'A I 应用答错了先别急着换模型。', say_en: "Your A I app got it wrong? Don't swap the model yet."},
             ['因为模型只是其中一层，上面还有四层。', 'The model is just one layer. Four more sit on top.'],
             ['认清这五层，你就知道该改哪一层。', "Know all five, and you'll know which one to fix."]],
       build() {
@@ -34,7 +34,7 @@ window.EPISODE = {
       } },
 
     { title: ['提示：把要求写清楚', 'Prompt: spell out the rules'],
-      cap: [['所以先加一层提示，把要求写清楚。', 'So first add a prompt that spells out what you want.'],
+      cap: [{zh: '所以先加一层提示，把要求写清楚。', en: 'So first add a prompt that spells out what you want.', say_zh: '所以先加一层提示把要求写清楚。'},
             ['只按店里的规定答，不确定就直说。', "Answer only from store policy. If unsure, say so."],
             ['这样它会少乱编，可规定还是没看到。', "It makes up less, but it still can't see the policy."]],
       build() {
@@ -67,7 +67,7 @@ window.EPISODE = {
     { title: ['工具：让它真的能办事', 'Tools: let it get things done'],
       cap: [['用户接着说，那你帮我退了吧。', 'Then the customer says: great, just refund it for me.'],
             ['模型只会输出内容，自己动不了订单。', "A model only produces output. It can't touch the order."],
-            ['所以要给它工具，比如一个退款函数。', 'So you give it tools, such as a refund function.'],
+            {zh: '所以要给它工具，比如一个退款函数。', en: 'So you give it tools, such as a refund function.', say_zh: '所以要给它工具比如一个退款函数。'},
             ['模型提出要调用，真正执行的是你的程序。', 'The model asks for the call. Your program runs it.']],
       build() {
         ask(20, 0, '那你帮我退了吧。', 'Great, just refund it for me.');
@@ -103,7 +103,7 @@ window.EPISODE = {
 
     { title: ['一张图：答错了查哪层', 'One picture: which layer to check'], camera: false,
       cap: [['下次答错了，就照这张图一层层查。', 'Next time it gets one wrong, check this layer by layer.'],
-            ['要求没讲清，改提示；缺资料，查检索。', 'Unclear ask? Fix the prompt. Missing facts? Retrieval.'],
+            {zh: '要求没讲清，改提示；缺资料，查检索。', en: 'Unclear ask? Fix the prompt. Missing facts? Retrieval.', say_zh: '要求没讲清改提示，缺资料查检索。'},
             ['事情没办成，就去查工具。', "The task didn't get done? Look at the tools."],
             ['这些都没问题，再考虑换模型。', 'If all of those are fine, then consider a new model.'],
             ['改完以后，再用评测跑一遍。', "After any change, rerun your evals."]],
@@ -121,7 +121,7 @@ window.EPISODE = {
       } },
 
     { title: ['下一课', 'Next lesson'],
-      cap: [['从你点下发送，到看见回答，隔着好几步。', "Between hitting send and seeing a reply, a lot happens."],
+      cap: [{zh: '从你点下发送，到看见回答，隔着好几步。', en: "Between hitting send and seeing a reply, a lot happens.", say_zh: '从你点下发送到看见回答，隔着好几步。'},
             ['下一课，我们来看这中间发生了什么。', "Next lesson, we'll look at what goes on in between."]],
       build() {
         H(`<div class="r card center h" data-cap="0" data-in="left" style="left:0;width:300px;top:60px;height:160px">${T('点下发送', 'Hit send')}</div>`);
@@ -133,8 +133,8 @@ window.EPISODE = {
       } },
 
     { title: ['考考你', 'Quick quiz'],
-      cap: [['考考你，退货规定昨天刚改过。', 'Quick quiz: the store changed its return policy yesterday.'],
-            ['提示里没写，也没接检索和工具。', "It's not in the prompt. No retrieval, no tools."],
+      cap: [{zh: '考考你，退货规定昨天刚改过。', en: 'Quick quiz: the store changed its return policy yesterday.', say_zh: '考考你：退货规定昨天刚改过。'},
+            {zh: '提示里没写，也没接检索和工具。', en: "It's not in the prompt. No retrieval, no tools.", say_zh: '提示里没写也没接检索和工具。'},
             ['只换个更强的模型，它能知道新规定吗？', 'You only swap in a stronger model. Can it know the new rule?'],
             ['能还是不能？评论区告诉我。', 'Yes or no? Tell me in the comments.']],
       build() {

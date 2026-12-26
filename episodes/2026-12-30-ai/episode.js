@@ -6,7 +6,7 @@ window.EPISODE = {
   scenes: [
     { title: ['调一次大模型，慢在哪？', 'Why are LLM calls slow?'],
       cap: [['大模型写长回答很慢，通常不怪网络。', "Long LLM answers are slow, and it's usually not the network."],
-            ['时间主要花在，把答案一点点写出来。', 'Most of the time goes into writing the answer bit by bit.'],
+            {zh: '时间主要花在，把答案一点点写出来。', en: 'Most of the time goes into writing the answer bit by bit.', say_zh: '时间主要花在把答案一点点写出来。'},
             ['咱们跟着一次请求，从头走到尾。', "Let's follow one request from start to finish."]],
       build() {
         H(`<div class="r card" data-cap="0" style="left:0;right:0;top:20px;height:250px;padding:30px 36px">
@@ -46,7 +46,7 @@ window.EPISODE = {
       cap: [['请求到了服务商那边，要先过检查。', 'At the provider, the request has to pass checks first.'],
             {zh: '密钥不对，就直接返回 401。', en: 'A bad key gets a 401 right away.', say_zh: '密钥不对，就直接返回四零一。', say_en: 'A bad key gets a four oh one right away.'},
             {zh: '发得太多太快，就返回 429。', en: 'Too many requests too fast gets a 429.', say_zh: '发得太多太快，就返回四二九。', say_en: 'Too many requests too fast gets a four twenty nine.'},
-            ['这两种情况，模型都还没开始干活。', 'In both cases, the model never even started.']],
+            {zh: '这两种情况，模型都还没开始干活。', en: 'In both cases, the model never even started.', say_zh: '这两种情况模型都还没开始干活。'}],
       build() {
         H(`<div class="r card center h" data-cap="0" data-in="left" style="left:0;width:230px;top:40px;height:150px;font-size:36px;border-color:var(--blue)">${T('请求', 'Request')}</div>`);
         H(`<svg class="r" data-cap="0" data-delay="0.4" data-draw="0.6" style="left:240px;top:90px" width="100" height="50"><path d="M5 25 H90 M68 6 L92 25 L68 44" stroke="#6EA8FF" stroke-width="6" fill="none"/></svg>`);
@@ -63,7 +63,7 @@ window.EPISODE = {
 
     { title: ['第三步：文字变成数字', 'Step 3: text becomes numbers'],
       cap: [['检查通过了，可模型只会算数字。', 'It passed. But a model can only compute with numbers.'],
-            ['所以要先把文字切成小块，叫 token。', 'So the text is cut into small pieces called tokens.'],
+            {zh: '所以要先把文字切成小块，叫 token。', en: 'So the text is cut into small pieces called tokens.', say_zh: '所以要先把文字切成小块叫 token。'},
             ['每一块换成一个编号，再交给模型。', 'Each piece becomes an ID number, then goes to the model.']],
       build() {
         const P = LANG === 'zh' ? ['天', '为什么', '是', '蓝', '的', '？'] : ['Why', ' is', ' the', ' sky', ' blue', '?'];
@@ -82,7 +82,7 @@ window.EPISODE = {
       cap: [['模型读问题的时候，可以很多块一起算。', 'Reading your question, it can process many tokens at once.'],
             ['写答案就不行，只能一块接一块地写。', "Writing can't work that way. It goes one token at a time."],
             ['因为写下一块，得先看前面写了什么。', 'Each new token depends on the ones already written.'],
-            ['所以回答越长，等的时间就越久。', 'So the longer the answer, the longer you wait.']],
+            {zh: '所以回答越长，等的时间就越久。', en: 'So the longer the answer, the longer you wait.', say_zh: '所以回答越长等的时间就越久。'}],
       build() {
         const cells = (n, c, w) => Array.from({length: n}, () => `<div style="width:${w}px;height:70px;border-radius:12px;background:${c}"></div>`).join('');
         H(`<div class="r card" data-cap="0" data-in="left" style="left:0;right:0;top:20px;height:230px;padding:26px 34px;border-color:var(--blue)">
@@ -134,7 +134,7 @@ window.EPISODE = {
       } },
 
     { title: ['一张图总结', 'The whole trip in one picture'], camera: false,
-      cap: [['打包、检查、切成 token、生成、送回。', 'Pack, check, tokenize, generate, send back.'],
+      cap: [{zh: '打包、检查、切成 token、生成、送回。', en: 'Pack, check, tokenize, generate, send back.', say_zh: '打包检查，切成 token，生成送回。'},
             ['下次慢了或者报错，就看卡在哪一步。', 'Next time it is slow or fails, find the step it is stuck on.']],
       build() {
         [['打包请求', 'Pack', '模型名 + 问题 + 密钥', 'model + question + key', 'var(--blue)'],

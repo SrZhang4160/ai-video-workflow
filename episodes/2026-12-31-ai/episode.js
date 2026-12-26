@@ -5,7 +5,7 @@ window.EPISODE = {
   n: 4,
   scenes: [
     { title: ['它每次只写一小块字', 'It writes one small piece at a time'],
-      cap: [['大模型写文章，每次只算一小块字。', 'An AI model writes just one small piece at a time.'],
+      cap: [{zh: '大模型写文章，每次只算一小块字。', en: 'An AI model writes just one small piece at a time.', say_zh: '大模型写文章每次只算一小块字。'},
             ['再长的文章，也是一块块接出来的。', 'Even a long article is built piece by piece.'],
             ['这一小块字，就叫一个 token。', 'That small piece of text is called a token.']],
       build() {
@@ -50,7 +50,7 @@ window.EPISODE = {
 
     { title: ['接上去，再算下一个', 'Add it, then compute the next'],
       cap: [['挑中的字，会接到这句话的后面。', 'The pick is added to the end of the sentence.'],
-            ['然后整句话再进模型，算下一个。', 'The longer text goes back in, to get the next one.'],
+            {zh: '然后整句话再进入模型，算下一个。', en: 'The longer text goes back in, to get the next one.', say_zh: '然后整句话再进入模型，算下一个。'},
             ['直到它选中结束标记，才停下来。', 'It repeats until it picks an end marker.']],
       build() {
         const row = (y, n, z, e, add, c, cap, d) => H(`<div class="r card" data-cap="${cap}" data-delay="${d}" data-in="left" style="left:0;right:0;top:${y}px;height:140px;padding:20px 30px;border-color:${c}">
@@ -85,8 +85,8 @@ window.EPISODE = {
       } },
 
     { title: ['概率高，不等于是真的', 'Likely does not mean true'],
-      cap: [['可是它算的是概率，不是真假。', 'But it computes what is likely, not what is true.'],
-            ['你问它，我的订单送到哪了？', 'Suppose you ask it: where is my order?'],
+      cap: [{zh: '可是它算的是概率，不是真假。', en: 'But it computes what is likely, not what is true.', say_zh: '可是它算的是概率不是真假。'},
+            {zh: '你问它，我的订单送到哪了？', en: 'Suppose you ask it: where is my order?', say_zh: '你问它我的订单送到哪了？'},
             ['它没见过你的订单，查不到真相。', 'It has never seen your order, so it cannot know.'],
             ['可它照样能接出一句很顺的话。', 'Yet it can still produce a smooth sentence.']],
       build() {
@@ -99,7 +99,7 @@ window.EPISODE = {
       } },
 
     { title: ['把资料放进提示词', 'Put the facts in the prompt'],
-      cap: [['所以你要把订单资料，写进提示词。', 'So put the order record into your prompt.'],
+      cap: [{zh: '所以你要把订单资料，写进提示词。', en: 'So put the order record into your prompt.', say_zh: '所以你要把订单资料写进提示词。'},
             ['前面的文字变了，概率也会跟着变。', 'When the text in front changes, so do the odds.'],
             ['资料里的城市，一下排到了第一。', 'The city in the record jumps to first place.']],
       build() {
@@ -117,7 +117,7 @@ window.EPISODE = {
       } },
 
     { title: ['一张图总结', 'The whole idea in one picture'],
-      cap: [['总结一下：算概率，挑一个，接上去。', 'To sum up: compute the odds, pick one, add it.'],
+      cap: [{zh: '总结一下：算概率，挑一个，接上去。', en: 'To sum up: compute the odds, pick one, add it.', say_zh: '总结一下，算概率挑一个接上去。'},
             ['这样一圈一圈，就写出了整篇文章。', 'Round after round, that writes the whole article.'],
             ['想让它答得准，就先把资料给它。', 'For accurate answers, give it the facts first.']],
       build() {
@@ -145,7 +145,7 @@ window.EPISODE = {
     { title: ['考考你', 'Quick quiz'],
       cap: [['考考你：它算第二个 token 的时候，', 'Quick quiz: when it computes the second token,'],
             ['能不能看到，自己刚写的第一个？', 'can it see the first one it just wrote?'],
-            ['选 A 还是选 B？评论区告诉我。', 'A or B? Tell me in the comments.']],
+            {zh: '选 A 还是选 B？评论区告诉我。', en: 'A or B? Tell me in the comments.', say_zh: '选 A 还是选 B，评论区告诉我。'}],
       build() {
         H(`<div class="r card" data-cap="0" data-in="pop" style="left:0;right:0;top:30px;height:300px;padding:34px 40px">
           <div class="s" style="font-size:30px">${T('模型正在写回答', 'The model is writing its answer')}</div>

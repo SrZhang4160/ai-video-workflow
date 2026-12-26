@@ -8,7 +8,7 @@ window.EPISODE = {
     { title: ['只改一个字，“它”指的就变了', 'Change one word, and "it" flips'],
       cap: [{zh: '只改一个字，“它”指的东西就变了。', en: 'Change one word, and "it" means something else.', say_zh: '只改一个字，它指的东西就变了。'},
             {zh: '小猫没跳上桌子，因为它太高。', en: "The cat didn't jump on the table because it was too tall.", say_zh: '小猫没跳上桌子，因为它太高。'},
-            {zh: '把“高”改成“累”，它就成了小猫。', en: 'Swap "tall" for "tired", and now "it" is the cat.', say_zh: '把高改成累，它就成了小猫。'},
+            {zh: '把“高”改成“累”，它就成了小猫。', en: 'Swap "tall" for "tired", and now "it" is the cat.', say_zh: '把高改成累它就成了小猫。'},
             ['模型能分清，靠的就是注意力。', 'Models can tell the two apart thanks to attention.']],
       build() {
         const line = (y, cap, w, c, who, d) => {
@@ -25,7 +25,7 @@ window.EPISODE = {
 
     { title: ['单看一个字，分不清', 'One word alone is not enough'],
       cap: [{zh: '单看一个“它”，谁也不知道指什么。', en: 'Look at "it" alone, and nobody knows what it means.', say_zh: '单看一个它，谁也不知道指什么。'},
-            ['线索都在别的词里，得去看上下文。', 'The clues are in the other words, in the context.'],
+            {zh: '线索都在别的词里，得去看上下文。', en: 'The clues are in the other words, in the context.', say_zh: '线索都在别的词里得去看上下文。'},
             ['注意力做的，也是从上下文里取信息。', 'Attention does the same: it pulls information from context.']],
       build() {
         H(`<div class="r card center" data-cap="0" data-in="pop" style="left:360px;width:240px;top:300px;height:200px;border-color:var(--yel);border-width:4px"><span class="h yel" style="font-size:100px">${T('它', 'it')}</span></div>`);
@@ -53,8 +53,8 @@ window.EPISODE = {
       } },
 
     { title: ['分数是怎么算的', 'Where the score comes from'],
-      cap: [['其实每个词，都会先生成三组数字。', 'Each word first produces three sets of numbers.'],
-            ['查询代表在找什么，键用来被匹配，', 'The query is what it looks for; the key is what gets matched.'],
+      cap: [{zh: '其实每个词，都会先生成三组数字。', en: 'Each word first produces three sets of numbers.', say_zh: '其实每个词都会先生成三组数字。'},
+            {zh: '查询代表在找什么，键用来被匹配，', en: 'The query is what it looks for; the key is what gets matched.', say_zh: '查询代表在找什么、键用来被匹配，'},
             ['值，是匹配之后真正交出去的信息。', 'The value is the information it actually hands over.'],
             ['拿查询和每个键做点积，就得到分数。', 'The dot product of the query and each key is the score.']],
       build() {
@@ -106,7 +106,7 @@ window.EPISODE = {
       cap: [['真实的模型，会同时做很多遍注意力。', 'Real models run attention many times in parallel.'],
             ['每一遍叫一个头，能学到不同的关系。', 'Each run is a head, and can learn a different relation.'],
             ['可是每个词，都要跟前面的词比一遍。', 'But every word is compared with the words before it.'],
-            ['所以文本长一倍，比较次数约是四倍。', 'So twice the text means about four times the comparisons.']],
+            {zh: '所以文本长一倍，比较次数约是四倍。', en: 'So twice the text means about four times the comparisons.', say_zh: '所以文本长一倍比较次数约是四倍。'}],
       build() {
         const g = (x, y, n, s, c, cap, d) => { let r = ''; for (let i = 0; i < n; i++) for (let j = 0; j <= i; j++) r += `<rect x="${j * s}" y="${i * s}" width="${s - 4}" height="${s - 4}" rx="3" fill="${c}"/>`;
           H(`<svg class="r" data-cap="${cap}" data-delay="${d}" data-in="zoom" style="left:${x}px;top:${y}px" width="${n * s}" height="${n * s}">${r}</svg>`); };
@@ -121,7 +121,7 @@ window.EPISODE = {
 
     { title: ['一张图记住注意力', 'Attention in one picture'],
       cap: [['所以注意力，其实就是连着做三步。', 'So attention is really three steps in a row.'],
-            ['先打分，再换成权重，最后按权重混合。', 'Score, turn scores into weights, then mix by weight.']],
+            {zh: '先打分，再换成权重，最后按权重混合。', en: 'Score, turn scores into weights, then mix by weight.', say_zh: '先打分再换成权重，最后按权重混合。'}],
       build() {
         [['打分', 'Score', '查询和每个键做点积', 'query · each key', 'var(--yel)'], ['换成权重', 'Weights', '都是正数，加起来等于 1', 'positive, adding up to 1', 'var(--acc)'], ['混合', 'Mix', '按权重把值加起来', 'weighted sum of values', 'var(--acc2)']].forEach(([z, e, dz, de, c], i) => {
           H(`<div class="r card" data-cap="0" data-delay="${i * 0.3}" data-hl="1" style="left:0;right:0;top:${20 + i * 215}px;height:165px;display:grid;grid-template-columns:80px 290px 1fr;align-items:center;gap:20px;padding:0 36px;border-color:${c};border-width:3px">
@@ -131,7 +131,7 @@ window.EPISODE = {
       } },
 
     { title: ['下一课', 'Next lesson'],
-      cap: [{zh: '下一课，我们聊聊模型怎么“学乖”。', en: 'Next lesson: how a model learns to behave.', say_zh: '下一课，我们聊聊模型怎么学乖。'}],
+      cap: [{zh: '下一课，我们聊聊模型怎么“学乖”。', en: 'Next lesson: how a model learns to behave.', say_zh: '下一课我们聊聊模型怎么学乖。'}],
       build() {
         H(`<div class="r card" data-cap="0" data-in="pop" style="left:40px;right:40px;top:120px;height:560px;border-color:var(--acc);border-width:3px;text-align:center;padding-top:60px">
           <div style="font-size:34px;font-weight:800">${T('第 8 课', 'Lesson 8')}</div>
@@ -141,7 +141,7 @@ window.EPISODE = {
 
     { title: ['考考你', 'Quick quiz'],
       cap: [['考考你，注意力一共看了三个词。', 'Quick quiz: attention looks at three words in total.'],
-            {zh: '前两个权重是 0.6 和 0.3，', en: 'The first two weights are 0.6 and 0.3.', say_zh: '前两个权重，是零点六和零点三，', say_en: 'The first two weights are zero point six and zero point three.'},
+            {zh: '前两个权重是 0.6 和 0.3，', en: 'The first two weights are 0.6 and 0.3.', say_zh: '前两个权重是零点六和零点三，', say_en: 'The first two weights are zero point six and zero point three.'},
             ['那第三个是多少？评论区告诉我。', 'So what is the third? Tell me in the comments.']],
       build() {
         [['0.6', 'var(--acc)', 1], ['0.3', 'var(--blue)', 1], ['?', 'var(--yel)', 2]].forEach(([v, c, k], i) => {

@@ -20,7 +20,7 @@ window.EPISODE = {
       } },
 
     { title: ['token 是什么', 'What a token is'],
-      cap: [['模型读文字，不是一个字一个字读的。', "A model doesn't read text character by character."],
+      cap: [{zh: '模型读文字，不是一个字一个字读的。', en: "A model doesn't read text character by character.", say_zh: '模型读文字不是一个字一个字读的。'},
             {zh: '它先把文字切成小块，一块就是一个 token。', en: 'It cuts text into pieces. Each piece is a token.', say_zh: '它先把文字切成小块，一块，就是一个 token。'},
             ['一块可以是一个字，也可以是一个词。', 'A piece can be one character or a whole word.']],
       build() {
@@ -46,10 +46,10 @@ window.EPISODE = {
       } },
 
     { title: ['为什么有的算 10 个', 'Why one of them says 10'],
-      cap: [['负责切块的程序，叫分词器。', 'The program that does the cutting is a tokenizer.'],
+      cap: [{zh: '负责切块的程序，叫分词器。', en: 'The program that does the cutting is a tokenizer.', say_zh: '负责切块的程序叫分词器。'},
             ['它手里有张词表，只能切成表里有的块。', 'It can only cut into pieces listed in its vocabulary.'],
             ['老词表里没有苹果，这个词只能拆成三块。', "The older list lacks this word for apple, so it's three pieces."],
-            ['新词表里有苹果，所以整个词，只算一块。', "The newer list has the whole word, so it's just one piece."]],
+            {zh: '新词表里有苹果，所以整个词，只算一块。', en: "The newer list has the whole word, so it's just one piece.", say_zh: '新词表里有苹果，所以整个词只算一块。'}],
       build() {
         H(`<div class="r card center" data-cap="0" data-in="pop" style="left:0;right:0;top:10px;height:130px;gap:26px;border-color:var(--acc)"><span class="h" style="font-size:36px">${T('文字', 'text')}</span><span class="h acc">→</span><span class="h acc" style="font-size:44px">${T('分词器', 'tokenizer')}</span><span class="h acc">→</span><span class="h" style="font-size:36px">token</span></div>`);
         H(`<div class="r center" data-cap="1" data-in="pop" style="left:0;right:0;top:160px;height:70px"><span class="chip" style="font-size:30px;border-color:var(--yel)">${T('只能用词表里有的块', 'only pieces from its vocabulary')}</span></div>`);
@@ -63,7 +63,7 @@ window.EPISODE = {
       } },
 
     { title: ['数字数，估不准', "Counting characters won't work"],
-      cap: [['所以光看字数，是估不准的。', "So you can't estimate tokens from length."],
+      cap: [{zh: '所以光看字数，是估不准的。', en: "So you can't estimate tokens from length.", say_zh: '所以光看字数是估不准的。'},
             ['哪怕用同一个分词器，同样都是六个字，', 'Take one tokenizer and two six-character sentences.'],
             {zh: '吃苹果是 4 个，喝咖啡就要 6 个。', en: 'The apple one is 4 tokens. The coffee one is 6.', say_zh: '吃苹果是四个，喝咖啡，就要六个。', say_en: 'The apple one is four tokens. The coffee one is six.'}],
       build() {
@@ -101,7 +101,7 @@ window.EPISODE = {
     { title: ['怎么数，怎么省', 'How to count and cut tokens'],
       cap: [['发请求之前，用官方的计数工具数一遍。', "Before sending, count with the provider's own tool."],
             ['发完以后，看返回结果里的用量。', 'Afterwards, read the usage in the response.'],
-            ['想省钱，就删掉没用的输入，', 'To spend less, drop input the model does not need,'],
+            {zh: '想省钱，就删掉没用的输入，', en: 'To spend less, drop input the model does not need,', say_zh: '想省钱就删掉没用的输入，'},
             ['再要求模型，回答短一点。', 'and ask the model for a shorter answer.']],
       build() {
         H(`<div class="r card mono" data-cap="0" data-type="1.5" style="left:0;right:0;top:10px;padding:24px 32px;font-size:28px;line-height:1.7;border-color:var(--blue)">${code(`import tiktoken  # ${T('OpenAI 的计数工具', "OpenAI's tokenizer")}
@@ -114,8 +114,8 @@ print(len(enc.encode("我喜欢吃苹果")))  # 4`)}</div>`);
       } },
 
     { title: ['一张图记住 token', 'Tokens in one picture'], camera: false,
-      cap: [{zh: '记住，换个模型，token 数就可能变。', en: 'Remember: a different model can mean a different count.'},
-            ['输入和输出都要计算，所以都要花钱。', 'Input and output both take compute, so you pay for both.']],
+      cap: [{zh: '记住，换个模型，token 数就可能变。', say_zh: '记住，换个模型 token 数就可能变。', en: 'Remember: a different model can mean a different count.'},
+            {zh: '输入和输出都要计算，所以都要花钱。', en: 'Input and output both take compute, so you pay for both.', say_zh: '输入和输出都要计算所以都要花钱。'}],
       build() {
         const row = (y, cap, c, z, e, z2, e2) => H(`<div class="r card" data-cap="${cap}" data-delay="${y === 270 ? 0.8 : 0}" data-in="left" style="left:0;right:0;top:${y}px;height:220px;padding:0 40px;border-color:${c};display:flex;flex-direction:column;justify-content:center;gap:16px"><div class="h" style="font-size:42px;color:${c}">${T(z, e)}</div><div style="font-size:32px;font-weight:600">${T(z2, e2)}</div></div>`);
         row(20, 0, 'var(--acc)', 'token = 切出来的一小块', 'token = one piece of text', '可以是一个字、一个词，也可以是字的一部分', 'a word, a character, or part of one');
@@ -135,7 +135,7 @@ print(len(enc.encode("我喜欢吃苹果")))  # 4`)}</div>`);
 
     { title: ['考考你', 'Quick quiz'],
       cap: [{zh: '考考你：输入 10 个 token，输出 200 个，', en: 'Quick quiz: 10 tokens in, 200 tokens out.', say_zh: '考考你，输入十个 token，输出两百个，', say_en: 'Quick quiz: ten tokens in, two hundred tokens out.'},
-            ['算钱时，是只算输出，还是都算？', 'Do you pay for the output only, or for both?'],
+            {zh: '算钱时，是只算输出，还是都算？', en: 'Do you pay for the output only, or for both?', say_zh: '算钱时是只算输出还是都算？'},
             {zh: '选 A 还是 B？评论区告诉我。', en: 'A or B? Tell me in the comments.'}],
       build() {
         H(`<div class="r card center" data-cap="0" data-in="left" data-count="0.6" style="left:0;width:465px;top:30px;height:270px;flex-direction:column;border-color:var(--blue)"><span class="h blue" style="font-size:120px;line-height:1.1">10</span><span class="h" style="font-size:34px">${T('输入 token', 'input tokens')}</span></div>`);

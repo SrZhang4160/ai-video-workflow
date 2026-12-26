@@ -4,7 +4,7 @@ window.EPISODE = {
   n: 1,
   scenes: [
     { title: ['AI 工程师，多数不训练模型', "Few AI engineers train models"],
-      cap: [{zh: 'AI 工程师，多数并不训练模型。', en: "Most AI engineers don't train models.", say_zh: 'A I 工程师，多数并不训练模型。', say_en: "Most A I engineers don't train models."},
+      cap: [{zh: 'AI 工程师，多数并不训练模型。', en: "Most AI engineers don't train models.", say_zh: 'A I 工程师多数并不训练模型。', say_en: "Most A I engineers don't train models."},
             ['模型是现成的，那他们在忙什么？', 'The model already exists. So what do they do?'],
             ['拿一个客服机器人，看看分工。', "Let's use a customer support bot to see who does what."]],
       build() {
@@ -15,7 +15,7 @@ window.EPISODE = {
 
     { title: ['算法工程师：练出模型', 'ML engineer: trains the model'],
       cap: [['算法工程师，负责把模型练出来。', 'The machine learning engineer trains the model.'],
-            ['他准备数据，训练，再看效果涨没涨。', 'They prepare data, train, and check if it got better.'],
+            {zh: '他准备数据，训练，再看效果涨没涨。', en: 'They prepare data, train, and check if it got better.', say_zh: '他准备数据、训练，再看效果涨没涨。'},
             ['所以他交出来的，是一个模型。', 'So what they deliver is a model.']],
       build() {
         const s = (y, z, e, d) => H(`<div class="r card center" data-cap="1" data-delay="${d}" data-in="left" style="left:0;width:400px;top:${y}px;height:150px"><span class="h">${T(z, e)}</span></div>`);
@@ -40,7 +40,7 @@ window.EPISODE = {
       } },
 
     { title: ['直接接上模型，会怎样？', 'Just plug the model in?'],
-      cap: [['那把模型直接接上来，不就行了？', "So can't we just plug the model in?"],
+      cap: [{zh: '那把模型直接接上来，不就行了？', en: "So can't we just plug the model in?", say_zh: '那把模型直接接上来不就行了？'},
             {zh: '客户问：订单 A102 的耳机，能退吗？', en: 'A customer asks: can I return the headphones from order A102?', say_zh: '客户问：订单 A 一零二的耳机，能退吗？', say_en: 'A customer asks: can I return the headphones from order A one oh two?'},
             ['模型没见过订单，也不知道退货规定，', "The model hasn't seen the order or the return policy,"],
             ['所以它很可能，会编一个答案。', 'so it may well make up an answer.']],
@@ -69,7 +69,7 @@ window.EPISODE = {
     { title: ['答对一次，还不够', 'One right answer is not enough'],
       cap: [['可同一个问题，模型每次答的可能不同。', 'But the same question can get a different answer each time.'],
             ['试一次答对了，不代表次次都对。', "One right answer doesn't mean it's always right."],
-            ['所以他会准备一批考题，每题多测几次，', 'So they build a set of test questions and run each one several times.'],
+            {zh: '所以他会准备一批考题，每题多测几次，', en: 'So they build a set of test questions and run each one several times.', say_zh: '所以他会准备一批考题、每题多测几次，'},
             ['改一次提示，就看答对的多了没有。', 'After each prompt change, they check if more are right.']],
       build() {
         const a = (x, z, e, ok, d) => H(`<div class="r card center" data-cap="0" data-delay="${d}" data-in="drop" style="left:${x}px;width:300px;top:20px;height:190px;flex-direction:column;gap:16px;border-color:var(--${ok ? 'acc2' : 'red'})"><span class="h" style="font-size:36px">${T(z, e)}</span>${icon(ok ? 'check' : 'cross', 54, `var(--${ok ? 'acc2' : 'red'})`)}</div>`);
@@ -106,7 +106,7 @@ window.EPISODE = {
       } },
 
     { title: ['考考你', 'Quick quiz'],
-      cap: [{zh: '考考你：退货期从 7 天改成 14 天，', en: 'Quick quiz: the return window went from 7 days to 14.', say_zh: '考考你：退货期从七天，改成十四天，', say_en: 'Quick quiz: the return window went from seven days to fourteen.'},
+      cap: [{zh: '考考你：退货期从 7 天改成 14 天，', en: 'Quick quiz: the return window went from 7 days to 14.', say_zh: '考考你：退货期从七天改成十四天，', say_en: 'Quick quiz: the return window went from seven days to fourteen.'},
             ['想让它按新规定答，必须重新训练吗？', 'Must you retrain the model so the bot uses the new rule?'],
             ['选 A 还是 B？评论区告诉我。', 'A or B? Tell me in the comments.']],
       build() {
