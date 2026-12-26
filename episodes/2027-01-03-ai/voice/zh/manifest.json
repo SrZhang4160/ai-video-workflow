@@ -3,8 +3,8 @@
   "s29": "dian \u2192 (missing); dian \u2192 (missing)"
  },
  "_groups": {
-  "s12": "4de361c8c126b366",
-  "s29": "0cf75a4733ab05c5"
+  "s12": "b71f03ab79630b3c",
+  "s29": "3edfae228bed50dc"
  },
  "_lex": {
   "s01": "",
@@ -41,16 +41,16 @@
  "_sample": "feae26ce9565",
  "s01": "ce8a3fafae94ea5a",
  "s02": "4a84a0c324169ea6",
- "s03": "90a44b45fd0cd277",
+ "s03": "272388bf9ebfb805",
  "s04": "305043a297246af8",
  "s05": "b9996c9222d4cef4",
- "s06": "0eb7eeab33eff0de",
+ "s06": "026c84dd27b5db90",
  "s07": "9a271823bd6cc866",
  "s08": "b62f64a5579ecc37",
  "s09": "171833d4f5bc915e",
  "s10": "d16ae1e93dd35c3f",
- "s11": "12bfffa0bc7f465c",
- "s12": "b860897b9c838b35",
+ "s11": "08b453fe50f61e61",
+ "s12": "7ee841b4ac6bc0a2",
  "s13": "c63535dc3a93ab4b",
  "s14": "6daceb5e48f24b85",
  "s15": "5c88813d5f8279bf",
@@ -62,11 +62,11 @@
  "s21": "bd63f2b1af105b5a",
  "s22": "7d1fcfbfd96c0c7b",
  "s23": "963bdd3ef22261bf",
- "s24": "a2decef1c0d49951",
+ "s24": "3e7df3552761beaa",
  "s25": "d14df1e918b5fc53",
- "s26": "52150064aaea9269",
- "s27": "358027a16dd76026",
+ "s26": "efa96cac4fe289da",
+ "s27": "b9d5312ea84186ac",
  "s28": "d6827ce350ab4a8e",
- "s29": "0bd7131a630266c3",
+ "s29": "8579b398ed69da16",
  "s30": "4b8e5eee479800cd"
 }
