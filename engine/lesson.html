@@ -246,7 +246,7 @@ function typeOn(e, p) {
 function drawOn(e, p) {
   e.querySelectorAll('path,line,polyline,polygon,circle,rect,ellipse').forEach(g => {
     const cs = getComputedStyle(g), stroked = cs.stroke !== 'none' && parseFloat(cs.strokeWidth) > 0, dashed = cs.strokeDasharray !== 'none';
-    if (stroked && !dashed && g.getTotalLength) {
+    if (g.dataset.len || (stroked && !dashed && g.getTotalLength)) {   // len set = already ours: our own dasharray must not read as "dashed"
       if (!g.dataset.len) g.dataset.len = g.getTotalLength();
       const L = +g.dataset.len; g.style.strokeDasharray = L; g.style.strokeDashoffset = L * (1 - p);
     } else g.style.opacity = clamp01((p - 0.7) / 0.3);
