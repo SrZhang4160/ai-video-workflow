@@ -1,0 +1,1164 @@
+{
+ "episode": 10,
+ "title_zh": "图片堵门",
+ "title_en": "Pictures at the Gate",
+ "lesson": 12,
+ "runtime_target_s": 148,
+ "budget": {
+  "live_shots": 18,
+  "live_seconds": 90,
+  "est_cost_usd": 14.04,
+  "note": "90 s x $0.14 + 18 first frames x $0.08"
+ },
+ "voices": "All dialogue is spoken on camera (Kling lip-sync, one voice per character). Narration only on cards, in the AI narrator voice.",
+ "continuity": {
+  "wardrobe": "Same outfits as ep 9, also in the morning shots (nobody went home).",
+  "axis": "kai frame LEFT, man / wang frame RIGHT in every face-off.",
+  "prop": "man's silver laptop is open in front of her on her tech-floor desk (2, 4, 8, 14, 16, 19). A separate open black laptop on the same desk is the one kai uses (2, 8, 12, 13, 16). One plain water bottle: in man's hand in 5, in kai's hand in 6."
+ },
+ "locations": {
+  "tech_floor_night": "Open-plan tech department late at night: most lights off, rows of empty desks, a few monitors glowing with calm green abstract graphs (no readable text), one warm desk lamp, a large glass partition, dark city windows behind.",
+  "store_night": "Small 24-hour convenience store on the ground floor at night: bright white light, a glass-door drinks fridge full of plain unlabelled bottles, neat shelves. No readable labels or signs.",
+  "tech_floor_morning": "The same open-plan tech department in the early morning: soft daylight through the city windows, rows of desks, a few monitors with calm green abstract graphs (no readable text), a large glass partition.",
+  "pantry_morning": "Small office pantry next to the tech floor in the early morning: soft daylight, a clean empty counter, a fridge, a water dispenser. No readable labels."
+ },
+ "shots": [
+  {
+   "id": 1,
+   "location": "tech_floor_night",
+   "shot_size": "CU",
+   "camera": "fast push-in",
+   "seconds": 4,
+   "cast": [
+    "wang"
+   ],
+   "action": "技术部。王总（画右）站在工位中间，举着手机，又急又委屈。",
+   "performance": {
+    "wang": "phone held up, panicked and hurt at once"
+   },
+   "dialogue": [
+    {
+     "who": "wang",
+     "zh": "我就换了几张图，订单全卡了？",
+     "en": "I changed a few pictures, and orders froze?"
+    }
+   ],
+   "narration": null,
+   "sfx": "order chimes cut out, one alarm beep",
+   "overlay": {
+    "kind": "card",
+    "content": {
+     "style": "alarm",
+     "lines": [
+      {
+       "zh": "01:21 · 王总把首页全换成了高清大图，买家下不了单",
+       "en": "01:21 · Wang put huge pictures on the homepage. Orders are stuck"
+      }
+     ]
+    }
+   },
+   "gen": {
+    "mode": "live",
+    "prompt_en": "Vertical 9:16 close-up, fast push-in. Open-plan tech office late at night, a few monitors with calm green abstract graphs (no readable text). {wang} stands at frame right among the desks, holding up his phone with the screen facing himself, and asks in panic and disbelief. Every word is spoken clearly and completely, mouth clearly visible."
+   },
+   "purpose": "HOOK: a harmless change stops the money"
+  },
+  {
+   "id": 2,
+   "location": "tech_floor_night",
+   "shot_size": "2S",
+   "camera": "static",
+   "seconds": 6,
+   "cast": [
+    "kai",
+    "man"
+   ],
+   "action": "小满（画右）坐在打开的银色笔记本前，抬头说明原因。铁柱（画左）站在桌上另一台打开的黑色笔记本前，立刻决定，按下一个键。",
+   "performance": {
+    "man": "states the cause, level",
+    "kai": "decides at once, one firm key press"
+   },
+   "dialogue": [
+    {
+     "who": "man",
+     "zh": "图和订单，走同一根网线。",
+     "en": "Pictures and orders share one line."
+    },
+    {
+     "who": "kai",
+     "zh": "先换回小图，让订单过去！",
+     "en": "Small pictures back! Let orders through!"
+    }
+   ],
+   "narration": null,
+   "sfx": "one firm key press",
+   "overlay": {
+    "kind": "calc",
+    "content": {
+     "lines": [],
+     "title": {
+      "zh": "3,000 张 × 500 KB = 每秒 1,500 MB",
+      "en": "3,000 × 500 KB = 1,500 MB every second"
+     },
+     "compare": {
+      "zh": "网线每秒最多送 1,250 MB，挤满了",
+      "en": "The line carries 1,250 MB/s at most. Full"
+     },
+     "assumption": {
+      "zh": "假设：每秒发 3,000 张图，网线 10 Gbps",
+      "en": "Assumed: 3,000 pictures a second, a 10 Gbps line"
+     }
+    }
+   },
+   "gen": {
+    "mode": "live",
+    "prompt_en": "Vertical 9:16 two-shot, static. Open-plan tech office late at night, a few monitors with calm green abstract graphs (no readable text). {man} sits at a desk at frame right behind an open silver laptop, looks up and explains calmly; {kai} stands at frame left in front of an open black laptop on the same desk, answers with resolve and presses one key. The two speak in turn. Every word is spoken clearly and completely, mouth clearly visible."
+   },
+   "purpose": "Cause, and 铁柱 is right: smaller pictures first"
+  },
+  {
+   "id": 3,
+   "location": "tech_floor_night",
+   "shot_size": "MS",
+   "camera": "handheld",
+   "seconds": 4,
+   "cast": [
+    "wang"
+   ],
+   "action": "王总（画右）站在工位中间，低头看着手机，刚露出笑，又皱起眉抬头。",
+   "performance": {
+    "wang": "a grin that turns into worry"
+   },
+   "dialogue": [
+    {
+     "who": "wang",
+     "zh": "订单动了！可明早八点要高清！",
+     "en": "Orders are back! But at 8 a.m. we need HD!",
+     "say_en": "Orders are back! But at eight a.m. we need H D!"
+    }
+   ],
+   "narration": null,
+   "sfx": "order chimes return, then a phone ping",
+   "overlay": {
+    "kind": "calc",
+    "content": {
+     "lines": [
+      {
+       "zh": "3,000 × 200 KB = 每秒 600 MB，送得完",
+       "en": "3,000 × 200 KB = 600 MB/s. It fits"
+      }
+     ],
+     "title": {
+      "zh": "01:25 · 换回 200 KB 的小图",
+      "en": "01:25 · Back to 200 KB pictures"
+     },
+     "assumption": {
+      "zh": "品牌方合同：明早 8 点直播，首页要用高清图",
+      "en": "Brand contract: HD homepage for the 8 a.m. stream"
+     }
+    }
+   },
+   "gen": {
+    "mode": "live",
+    "prompt_en": "Vertical 9:16 medium shot, handheld. Open-plan tech office late at night, a few monitors with calm green abstract graphs (no readable text). {wang} stands at frame right among the desks, looking down at the phone in his hand with a grin, then looks up with a worried frown and speaks. Every word is spoken clearly and completely, mouth clearly visible."
+   },
+   "purpose": "REVERSAL 1: the quick fix only lasts until morning"
+  },
+  {
+   "id": 4,
+   "location": "tech_floor_night",
+   "shot_size": "2S",
+   "camera": "slow push-in",
+   "seconds": 6,
+   "cast": [
+    "kai",
+    "man"
+   ],
+   "action": "铁柱（画左）站在桌边，手一挥下命令。小满（画右）坐在银色笔记本前，摇了摇头。",
+   "performance": {
+    "kai": "sweeping order, money is no object",
+    "man": "a small shake of the head"
+   },
+   "dialogue": [
+    {
+     "who": "kai",
+     "zh": "要十二根网线？现在就拉！",
+     "en": "Twelve lines? Get them now!"
+    },
+    {
+     "who": "man",
+     "zh": "拉一根，就要等半个月。",
+     "en": "Even one takes two weeks."
+    }
+   ],
+   "narration": null,
+   "sfx": "low hum",
+   "overlay": {
+    "kind": "calc",
+    "content": {
+     "lines": [
+      {
+       "zh": "30,000 张 × 500 KB = 每秒 15,000 MB",
+       "en": "30,000 × 500 KB = 15,000 MB/s"
+      },
+      {
+       "zh": "15,000 ÷ 1,250 = 12 根网线",
+       "en": "15,000 ÷ 1,250 = 12 lines"
+      }
+     ],
+     "title": {
+      "zh": "明早 8 点，看图的人是现在的 10 倍",
+      "en": "8 a.m.: ten times as many people"
+     },
+     "assumption": {
+      "zh": "假设：每秒发 30,000 张图，拉一根网线要半个月",
+      "en": "Assumed: 30,000 pictures a second, two weeks per line"
+     }
+    }
+   },
+   "gen": {
+    "mode": "live",
+    "prompt_en": "Vertical 9:16 two-shot, slow push-in. Open-plan tech office late at night, a few monitors with calm green abstract graphs (no readable text). {kai} stands at frame left beside a desk, sweeps one hand and gives an order; {man} sits at the desk at frame right behind an open silver laptop, shakes her head slightly and answers calmly. The two speak in turn. Every word is spoken clearly and completely, mouth clearly visible."
+   },
+   "purpose": "The common wrong idea: just buy more bandwidth"
+  },
+  {
+   "id": 5,
+   "location": "store_night",
+   "shot_size": "2S",
+   "camera": "static",
+   "seconds": 6,
+   "cast": [
+    "kai",
+    "man"
+   ],
+   "action": "楼下便利店。铁柱（画左）站在饮料柜前，烦躁地抱怨。小满（画右）站在她对面，手里拿着一瓶水，递到她面前。",
+   "performance": {
+    "kai": "tired, irritated, arms crossed",
+    "man": "holds out the bottle, a dry question"
+   },
+   "dialogue": [
+    {
+     "who": "kai",
+     "zh": "这么多人要图，谁扛得住？",
+     "en": "So many people. Who can serve them all?"
+    },
+    {
+     "who": "man",
+     "zh": "买水的更多，谁去水厂买？",
+     "en": "More buy water. Who goes to the factory?"
+    }
+   ],
+   "narration": null,
+   "sfx": "fridge hum, door chime",
+   "overlay": {
+    "kind": "calc",
+    "content": {
+     "lines": [
+      {
+       "zh": "离早上 8 点，还有 6 个多小时",
+       "en": "Just over 6 hours until 8 a.m."
+      }
+     ],
+     "title": {
+      "zh": "01:45 · 订单稳住了，两人下楼买水",
+      "en": "01:45 · Orders are steady. A water break"
+     }
+    }
+   },
+   "gen": {
+    "mode": "live",
+    "prompt_en": "Vertical 9:16 two-shot, static. Small 24-hour convenience store at night, bright white light, a glass-door drinks fridge full of plain unlabelled bottles, neat shelves (no readable text). {kai} stands at frame left beside the drinks fridge with her arms crossed and complains; {man} stands facing her at frame right with a plain bottle of water in one hand, holds it out to her and asks dryly. The two speak in turn. Every word is spoken clearly and completely, mouth clearly visible."
+   },
+   "purpose": "小满 answers with a question; the store is the concept"
+  },
+  {
+   "id": 6,
+   "location": "store_night",
+   "shot_size": "CU",
+   "camera": "slow push-in",
+   "seconds": 6,
+   "cast": [
+    "kai"
+   ],
+   "action": "铁柱（画左）站在饮料柜前，低头看着手里的那瓶水，慢慢抬起头，眼睛亮了。",
+   "performance": {
+    "kai": "stares at the bottle, then it clicks"
+   },
+   "dialogue": [
+    {
+     "who": "kai",
+     "zh": "水厂那么远，可楼下就有货……",
+     "en": "The factory is far, but the shop has it..."
+    },
+    {
+     "who": "kai",
+     "zh": "把图，也放到买家楼下！",
+     "en": "Put the pictures near the buyers too!"
+    }
+   ],
+   "narration": null,
+   "sfx": "fridge hum fades, light pluck",
+   "overlay": null,
+   "gen": {
+    "mode": "live",
+    "prompt_en": "Vertical 9:16 close-up, slow push-in. Small 24-hour convenience store at night, bright white light, a glass-door drinks fridge full of plain unlabelled bottles, neat shelves (no readable text). {kai} stands at frame left beside the drinks fridge, looking down at a plain bottle of water in her hand, thinks aloud, then raises her eyes with a sudden idea. Every word is spoken clearly and completely, mouth clearly visible."
+   },
+   "purpose": "REVERSAL 2: 铁柱 gets to the edge idea herself"
+  },
+  {
+   "id": 7,
+   "location": "store_night",
+   "shot_size": "MCU",
+   "camera": "slow push-in",
+   "seconds": 5,
+   "cast": [
+    "man"
+   ],
+   "action": "小满（画右）站在饮料柜旁，嘴角一抬，点头。",
+   "performance": {
+    "man": "a nod of respect, quick and plain"
+   },
+   "dialogue": [
+    {
+     "who": "man",
+     "zh": "这就叫 CDN。",
+     "en": "That is called a CDN.",
+     "say_zh": "这就叫 C D N。",
+     "say_en": "That is called a C D N."
+    },
+    {
+     "who": "man",
+     "zh": "很多城市，都有它的机器。",
+     "en": "It has machines in many cities."
+    }
+   ],
+   "narration": null,
+   "sfx": "light pluck",
+   "overlay": {
+    "kind": "calc",
+    "content": {
+     "lines": [
+      {
+       "zh": "买家 → 去最近的机器拿图",
+       "en": "Buyer → picture from the nearest machine"
+      },
+      {
+       "zh": "那台没有，才回我们这儿拿一次，存下",
+       "en": "Not there? It fetches ours once, keeps it"
+      }
+     ],
+     "title": {
+      "zh": "CDN：替我们在各地发图",
+      "en": "CDN: delivers our pictures locally"
+     }
+    }
+   },
+   "gen": {
+    "mode": "live",
+    "prompt_en": "Vertical 9:16 medium close-up, slow push-in. Small 24-hour convenience store at night, bright white light, a glass-door drinks fridge full of plain unlabelled bottles, neat shelves (no readable text). {man} stands at frame right beside the drinks fridge with both hands in her hoodie pocket, nods with a faint smile and explains toward camera-left. Every word is spoken clearly and completely, mouth clearly visible."
+   },
+   "purpose": "LESSON 1: what a CDN is"
+  },
+  {
+   "id": 8,
+   "location": "tech_floor_night",
+   "shot_size": "2S",
+   "camera": "static",
+   "seconds": 6,
+   "cast": [
+    "kai",
+    "man"
+   ],
+   "action": "回到技术部。小满（画右）坐在银色笔记本前，皱眉提醒。铁柱（画左）站在黑色笔记本前，下巴一抬，不当回事。",
+   "performance": {
+    "man": "one careful question",
+    "kai": "chin up, waves it away"
+   },
+   "dialogue": [
+    {
+     "who": "man",
+     "zh": "存三十天？图要是改了呢？",
+     "en": "Thirty days? What if a picture changes?"
+    },
+    {
+     "who": "kai",
+     "zh": "品牌方定的稿，改不了！",
+     "en": "The brand signed it off. It won't!"
+    }
+   ],
+   "narration": null,
+   "sfx": "keyboard clatter",
+   "overlay": {
+    "kind": "calc",
+    "content": {
+     "lines": [
+      {
+       "zh": "铁柱的设置：存 30 天",
+       "en": "Tiezhu's setting: keep for 30 days"
+      },
+      {
+       "zh": "各地机器和买家手机，都照这个存",
+       "en": "CDN machines and phones both follow it"
+      }
+     ],
+     "title": {
+      "zh": "02:10 · 租好 CDN，图片改用它的网址",
+      "en": "02:10 · CDN rented, pictures moved to it"
+     }
+    }
+   },
+   "gen": {
+    "mode": "live",
+    "prompt_en": "Vertical 9:16 two-shot, static. Open-plan tech office late at night, a few monitors with calm green abstract graphs (no readable text). {man} sits at a desk at frame right behind an open silver laptop, frowns slightly and asks; {kai} stands at frame left in front of an open black laptop on the same desk, lifts her chin and dismisses the worry. The two speak in turn. Every word is spoken clearly and completely, mouth clearly visible."
+   },
+   "purpose": "Plants the mistake: long storage, no plan for changes"
+  },
+  {
+   "id": 9,
+   "location": null,
+   "shot_size": "CARD",
+   "camera": "static",
+   "seconds": 2,
+   "cast": [],
+   "action": "黑场字卡。",
+   "performance": {},
+   "dialogue": [],
+   "narration": {
+    "zh": "早上八点，直播开始。",
+    "en": "Eight a.m. The stream begins."
+   },
+   "sfx": "clock tick",
+   "overlay": {
+    "kind": "card",
+    "content": {
+     "zh": "08:00 · 直播开始",
+     "en": "08:00 · The stream begins"
+    }
+   },
+   "gen": {
+    "mode": "card",
+    "prompt_en": null
+   },
+   "purpose": "Time card"
+  },
+  {
+   "id": 10,
+   "location": "tech_floor_morning",
+   "shot_size": "MS",
+   "camera": "static",
+   "seconds": 3,
+   "cast": [],
+   "action": "天亮了。值班工程师坐在电脑前，双手一举，笑着喊。",
+   "performance": {
+    "oncall": "both hands up, grinning after a night without sleep"
+   },
+   "dialogue": [
+    {
+     "who": "oncall",
+     "zh": "人多了十倍，图全是秒开！",
+     "en": "Ten times the people, and it's instant!"
+    }
+   ],
+   "narration": null,
+   "sfx": "order chimes pour in",
+   "overlay": {
+    "kind": "calc",
+    "content": {
+     "lines": [
+      {
+       "zh": "回来拿的 1%：300 张 × 500 KB",
+       "en": "The 1% we send: 300 × 500 KB"
+      },
+      {
+       "zh": "= 每秒 150 MB，一根网线就够",
+       "en": "= 150 MB/s. One line is plenty"
+      }
+     ],
+     "title": {
+      "zh": "每秒 30,000 张，CDN 发掉 99%",
+      "en": "30,000 a second. The CDN sends 99%"
+     },
+     "assumption": {
+      "zh": "假设：99% 的图，各地机器上已经存了",
+      "en": "Assumed: CDN machines already hold 99%"
+     }
+    }
+   },
+   "gen": {
+    "mode": "live",
+    "prompt_en": "Vertical 9:16 medium shot, static. Open-plan tech office in the early morning, soft daylight through large windows, a few monitors with calm green abstract graphs (no readable text). {oncall} sits at a desk in front of a monitor, throws both hands up and shouts with joy. Every word is spoken clearly and completely, mouth clearly visible."
+   },
+   "purpose": "Payoff of the first half"
+  },
+  {
+   "id": 11,
+   "location": "tech_floor_morning",
+   "shot_size": "MS",
+   "camera": "handheld",
+   "seconds": 4,
+   "cast": [
+    "wang"
+   ],
+   "action": "王总（画右）站在工位中间，举着手机，声音都变了。",
+   "performance": {
+    "wang": "phone held up, voice cracking"
+   },
+   "dialogue": [
+    {
+     "who": "wang",
+     "zh": "九十九的鞋，图上写九块九？",
+     "en": "99-yuan shoes, and it says 9.9?",
+     "say_en": "Ninety-nine yuan shoes, and it says nine point nine?"
+    }
+   ],
+   "narration": null,
+   "sfx": "chimes stop, one alarm beep",
+   "overlay": {
+    "kind": "card",
+    "content": {
+     "style": "alarm",
+     "lines": [
+      {
+       "zh": "08:06 · 品牌方定的稿，把 99 元印成了 9.9 元",
+       "en": "08:06 · The brand's signed-off picture says 9.9, not 99"
+      }
+     ]
+    }
+   },
+   "gen": {
+    "mode": "live",
+    "prompt_en": "Vertical 9:16 medium shot, handheld. Open-plan tech office in the early morning, soft daylight through large windows, a few monitors with calm green abstract graphs (no readable text). {wang} stands at frame right among the desks, holding up his phone with the screen facing himself, and cries out in horror. Every word is spoken clearly and completely, mouth clearly visible."
+   },
+   "purpose": "REVERSAL 3: the picture that would never change must change"
+  },
+  {
+   "id": 12,
+   "location": "tech_floor_morning",
+   "shot_size": "2S",
+   "camera": "static",
+   "seconds": 5,
+   "cast": [
+    "kai",
+    "wang"
+   ],
+   "action": "铁柱（画左）站在黑色笔记本前，头也不抬。王总（画右）站在她旁边，用手指使劲划手机。",
+   "performance": {
+    "kai": "brisk, sure it is solved",
+    "wang": "swipes down on his phone, more and more upset"
+   },
+   "dialogue": [
+    {
+     "who": "kai",
+     "zh": "原图改好了，你刷新！",
+     "en": "I replaced the original. Refresh!"
+    },
+    {
+     "who": "wang",
+     "zh": "刷了，还是九块九！",
+     "en": "I did. Still 9.9!",
+     "say_en": "I did. Still nine point nine!"
+    }
+   ],
+   "narration": null,
+   "sfx": "one key press, then alarm beep",
+   "overlay": {
+    "kind": "calc",
+    "content": {
+     "lines": [
+      {
+       "zh": "买家 → 去最近的机器拿图",
+       "en": "Buyer → picture from the nearest machine"
+      }
+     ],
+     "title": {
+      "zh": "08:09 · 原图换成了 99 元，文件名没变",
+      "en": "08:09 · Original fixed, same file name"
+     },
+     "compare": {
+      "zh": "那台存着旧图，30 天内不会回来拿",
+      "en": "It keeps the old one for up to 30 days"
+     }
+    }
+   },
+   "gen": {
+    "mode": "live",
+    "prompt_en": "Vertical 9:16 two-shot, static. Open-plan tech office in the early morning, soft daylight through large windows, a few monitors with calm green abstract graphs (no readable text). {kai} stands at frame left in front of an open black laptop on a desk, eyes on its screen, and gives a brisk instruction; {wang} stands beside her at frame right with his phone in one hand, swipes on it with a finger and answers, upset. The two speak in turn. Every word is spoken clearly and completely, mouth clearly visible."
+   },
+   "purpose": "The cost of a CDN: stale copies"
+  },
+  {
+   "id": 13,
+   "location": "tech_floor_morning",
+   "shot_size": "2S",
+   "camera": "handheld",
+   "seconds": 5,
+   "cast": [
+    "kai",
+    "wang"
+   ],
+   "action": "铁柱（画左）站在黑色笔记本前，按下一个键，松了口气。王总（画右）站在旁边，把手机举到她眼前。",
+   "performance": {
+    "kai": "presses a key, exhales",
+    "wang": "thrusts the phone toward her, spooked"
+   },
+   "dialogue": [
+    {
+     "who": "kai",
+     "zh": "各地的旧图，全清了！",
+     "en": "Old copies cleared, everywhere!"
+    },
+    {
+     "who": "wang",
+     "zh": "还是九块九！见鬼了！",
+     "en": "Still 9.9! It's haunted!",
+     "say_en": "Still nine point nine! It's haunted!"
+    }
+   ],
+   "narration": null,
+   "sfx": "one key press, a beat, alarm beep",
+   "overlay": {
+    "kind": "calc",
+    "content": {
+     "lines": [
+      {
+       "zh": "各地的机器：旧图都删了",
+       "en": "CDN machines: old picture deleted"
+      }
+     ],
+     "title": {
+      "zh": "08:11 · 通知 CDN 清掉旧图",
+      "en": "08:11 · CDN told to clear the old picture"
+     }
+    }
+   },
+   "gen": {
+    "mode": "live",
+    "prompt_en": "Vertical 9:16 two-shot, handheld. Open-plan tech office in the early morning, soft daylight through large windows, a few monitors with calm green abstract graphs (no readable text). {kai} stands at frame left in front of an open black laptop on a desk, presses one key and announces it with relief; {wang} stands beside her at frame right with his phone in one hand, holds the phone out toward her and cries out. The two speak in turn. Every word is spoken clearly and completely, mouth clearly visible."
+   },
+   "purpose": "REVERSAL 4: clearing the CDN is not enough"
+  },
+  {
+   "id": 14,
+   "location": "tech_floor_morning",
+   "shot_size": "MCU",
+   "camera": "slow push-in",
+   "seconds": 3,
+   "cast": [
+    "man"
+   ],
+   "action": "小满（画右）坐在银色笔记本前，抬头，看向画外王总的手机。",
+   "performance": {
+    "man": "quiet, precise"
+   },
+   "dialogue": [
+    {
+     "who": "man",
+     "zh": "他手机里，也存了一份。",
+     "en": "His phone kept a copy too."
+    }
+   ],
+   "narration": null,
+   "sfx": "alarm cuts to silence",
+   "overlay": {
+    "kind": "calc",
+    "content": {
+     "lines": [
+      {
+       "zh": "CDN 只能清自己的机器",
+       "en": "A CDN can only clear its own machines"
+      }
+     ],
+     "title": {
+      "zh": "看过旧图的手机，也会存 30 天",
+      "en": "Phones that saw it keep it 30 days too"
+     }
+    }
+   },
+   "gen": {
+    "mode": "live",
+    "prompt_en": "Vertical 9:16 medium close-up, slow push-in. Open-plan tech office in the early morning, soft daylight through large windows, a few monitors with calm green abstract graphs (no readable text). {man} sits at a desk at frame right behind an open silver laptop, looks up toward camera-left and explains quietly. Every word is spoken clearly and completely, mouth clearly visible."
+   },
+   "purpose": "The hidden copy"
+  },
+  {
+   "id": 15,
+   "location": "tech_floor_morning",
+   "shot_size": "CU",
+   "camera": "slow push-in",
+   "seconds": 5,
+   "cast": [
+    "kai"
+   ],
+   "action": "铁柱（画左）站着，咬住嘴唇想了一下，猛地抬头。",
+   "performance": {
+    "kai": "bites her lip, then a flash of certainty"
+   },
+   "dialogue": [
+    {
+     "who": "kai",
+     "zh": "手机，我清不了……",
+     "en": "I can't clear their phones..."
+    },
+    {
+     "who": "kai",
+     "zh": "那就改名！新名字没人存过！",
+     "en": "So rename it! No one has the new name!"
+    }
+   ],
+   "narration": null,
+   "sfx": "heartbeat, then light pluck",
+   "overlay": null,
+   "gen": {
+    "mode": "live",
+    "prompt_en": "Vertical 9:16 close-up, slow push-in. Open-plan tech office in the early morning, soft daylight through large windows, a few monitors with calm green abstract graphs (no readable text). {kai} stands at frame left beside a desk, bites her lip in thought, then raises her head and speaks with sudden certainty. Every word is spoken clearly and completely, mouth clearly visible."
+   },
+   "purpose": "铁柱 solves it: a new name has no old copies"
+  },
+  {
+   "id": 16,
+   "location": "tech_floor_morning",
+   "shot_size": "2S",
+   "camera": "static",
+   "seconds": 7,
+   "cast": [
+    "kai",
+    "man"
+   ],
+   "action": "小满（画右）坐在银色笔记本前，补上一条。铁柱（画左）站在黑色笔记本前，一边敲键盘，一边接上另一条。",
+   "performance": {
+    "man": "adds the missing half",
+    "kai": "typing, finishes the rule without being asked"
+   },
+   "dialogue": [
+    {
+     "who": "man",
+     "zh": "首页每次都来问，就能拿到新名字。",
+     "en": "Check the page every time for the new name."
+    },
+    {
+     "who": "kai",
+     "zh": "改不了名的，就存短点。",
+     "en": "Can't rename it? Store it briefly."
+    }
+   ],
+   "narration": null,
+   "sfx": "steady typing",
+   "overlay": {
+    "kind": "calc",
+    "content": {
+     "lines": [
+      {
+       "zh": "首页从没存过：每次打开都来问图叫什么",
+       "en": "Homepage: never stored, asks for names each time"
+      },
+      {
+       "zh": "改不了名的文件：只存 5 分钟",
+       "en": "Can't be renamed: keep 5 minutes"
+      }
+     ],
+     "title": {
+      "zh": "图片：shoes-v1.jpg → shoes-v2.jpg",
+      "en": "Picture: shoes-v1.jpg → shoes-v2.jpg"
+     },
+     "assumption": {
+      "zh": "代价：最多旧 5 分钟，还要多回来拿几次",
+      "en": "Cost: up to 5 minutes old, and more trips to us"
+     }
+    }
+   },
+   "gen": {
+    "mode": "live",
+    "prompt_en": "Vertical 9:16 two-shot, static. Open-plan tech office in the early morning, soft daylight through large windows, a few monitors with calm green abstract graphs (no readable text). {man} sits at a desk at frame right behind an open silver laptop, looks up and adds a rule calmly; {kai} stands at frame left typing on an open black laptop on the same desk and answers with confidence. The two speak in turn. Every word is spoken clearly and completely, mouth clearly visible."
+   },
+   "purpose": "LESSON 2: version in the name, or a short expiry"
+  },
+  {
+   "id": 17,
+   "location": "tech_floor_morning",
+   "shot_size": "MS",
+   "camera": "handheld",
+   "seconds": 3,
+   "cast": [
+    "wang"
+   ],
+   "action": "王总（画右）站在工位中间，把手机贴到胸口，长出一口气。",
+   "performance": {
+    "wang": "hugs the phone, weak with relief"
+   },
+   "dialogue": [
+    {
+     "who": "wang",
+     "zh": "变了！九十九，一分不少！",
+     "en": "It changed! 99, every cent!",
+     "say_en": "It changed! Ninety-nine, every cent!"
+    }
+   ],
+   "narration": null,
+   "sfx": "order chimes return",
+   "overlay": {
+    "kind": "calc",
+    "content": {
+     "lines": [
+      {
+       "zh": "CDN 按流量收钱，发得多，付得多",
+       "en": "CDNs bill by traffic: send more, pay more"
+      }
+     ],
+     "title": {
+      "zh": "08:20 · 一刷新，就是 99 元",
+      "en": "08:20 · Refresh, and it says 99"
+     }
+    }
+   },
+   "gen": {
+    "mode": "live",
+    "prompt_en": "Vertical 9:16 medium shot, handheld. Open-plan tech office in the early morning, soft daylight through large windows, a few monitors with calm green abstract graphs (no readable text). {wang} stands at frame right among the desks with his phone in one hand, presses the phone to his chest and cries out with relief. Every word is spoken clearly and completely, mouth clearly visible."
+   },
+   "purpose": "Payoff, with the money cost on screen"
+  },
+  {
+   "id": 18,
+   "location": "pantry_morning",
+   "shot_size": "2S",
+   "camera": "slow push-in",
+   "seconds": 6,
+   "cast": [
+    "kai",
+    "man"
+   ],
+   "action": "茶水间。铁柱（画左）靠着台面，两根手指在手机上放大照片，抬眼看小满。小满（画右）端着纸杯站在旁边，手停了一下。铁柱没有笑，一直看着她。",
+   "performance": {
+    "kai": "zooms in, then looks up; does not smile, does not look away",
+    "man": "the cup stops halfway; an even, polite answer"
+   },
+   "dialogue": [
+    {
+     "who": "kai",
+     "zh": "放大看，最后一排是你吧？",
+     "en": "Zoom in. Last row. Is that you?"
+    },
+    {
+     "who": "man",
+     "zh": "图太大了，我帮你压小点。",
+     "en": "Big file. Let me shrink it for you."
+    }
+   ],
+   "narration": null,
+   "sfx": "room goes quiet, one low piano note",
+   "overlay": {
+    "kind": "calc",
+    "content": {
+     "lines": [
+      {
+       "zh": "台上：铁柱在讲她成名的架构图",
+       "en": "On stage: Tiezhu and her famous design"
+      },
+      {
+       "zh": "台下最后一排：一个扎马尾的人",
+       "en": "Last row: someone with a ponytail"
+      }
+     ],
+     "title": {
+      "zh": "王总翻出一张当年的大会照片，高清",
+      "en": "Wang found an old conference photo, in HD"
+     },
+     "assumption": {
+      "zh": "那张架构图，署名是 z",
+      "en": "That design is signed z"
+     }
+    }
+   },
+   "gen": {
+    "mode": "live",
+    "prompt_en": "Vertical 9:16 two-shot, slow push-in. Small office pantry in the early morning, soft daylight, a clean empty counter, a fridge, a water dispenser (no readable text). {kai} leans against the counter at frame left with her phone in one hand, screen facing herself, spreads two fingers on it, then looks up and asks without smiling; {man} stands at frame right holding a plain paper cup, goes still and answers evenly. The two speak in turn. Every word is spoken clearly and completely, mouth clearly visible."
+   },
+   "purpose": "马甲 clue (bigger): the HD photo; no confirmation"
+  },
+  {
+   "id": 19,
+   "location": "tech_floor_morning",
+   "shot_size": "2S",
+   "camera": "slow push-in",
+   "seconds": 6,
+   "cast": [
+    "kai",
+    "man"
+   ],
+   "action": "技术部。铁柱（画左）站着，低头看手机，皱眉。小满（画右）坐在银色笔记本前，抬起头。",
+   "performance": {
+    "kai": "frowns at her phone",
+    "man": "looks up slowly from the screen"
+   },
+   "dialogue": [
+    {
+     "who": "kai",
+     "zh": "图秒开了，页面怎么还慢？",
+     "en": "Pictures are instant. Why is the page slow?"
+    },
+    {
+     "who": "man",
+     "zh": "要三样，程序给了两百样。",
+     "en": "It needs 3 things and gets 200.",
+     "say_en": "It needs three things and gets two hundred."
+    }
+   ],
+   "narration": null,
+   "sfx": "one alarm beep, then silence",
+   "overlay": {
+    "kind": "calc",
+    "content": {
+     "lines": [
+      {
+       "zh": "要用的：名字、价格、库存",
+       "en": "It needs: name, price, stock"
+      }
+     ],
+     "title": {
+      "zh": "08:40 · 手机打开一个商品页",
+      "en": "08:40 · A phone opens a product page"
+     },
+     "compare": {
+      "zh": "收到的：200 项资料，一次全发来",
+      "en": "It gets: all 200 fields, every time"
+     }
+    }
+   },
+   "gen": {
+    "mode": "live",
+    "prompt_en": "Vertical 9:16 two-shot, slow push-in. Open-plan tech office in the early morning, soft daylight through large windows, a few monitors with calm green abstract graphs (no readable text). {kai} stands at frame left looking down at her phone with a frown and asks; {man} sits at a desk at frame right behind an open silver laptop, looks up slowly and answers gravely. The two speak in turn. Every word is spoken clearly and completely, mouth clearly visible."
+   },
+   "purpose": "CLIFFHANGER → lesson 13 (REST, gRPC, GraphQL)"
+  },
+  {
+   "id": 20,
+   "location": null,
+   "shot_size": "CARD",
+   "camera": "static",
+   "seconds": 3,
+   "cast": [],
+   "action": "下集预告卡。",
+   "performance": {},
+   "dialogue": [],
+   "narration": {
+    "zh": "下集：给得太多。",
+    "en": "Next: Way Too Much."
+   },
+   "sfx": "sting",
+   "overlay": {
+    "kind": "card",
+    "content": {
+     "zh": "下集 ·《给得太多》",
+     "en": "Next · Way Too Much",
+     "sub": {
+      "zh": "手机要什么，能不能就给什么？",
+      "en": "Can a phone get only what it asks for?"
+     }
+    }
+   },
+   "gen": {
+    "mode": "card",
+    "prompt_en": null
+   },
+   "purpose": "下集预告 (lesson 13: REST, gRPC, GraphQL)"
+  },
+  {
+   "id": 21,
+   "location": null,
+   "shot_size": "CARD",
+   "camera": "static",
+   "seconds": 38,
+   "cast": [],
+   "action": "一张图总结，步骤随旁白逐条出现（可收藏）。",
+   "performance": {},
+   "dialogue": [],
+   "narration": [
+    {
+     "zh": "图片谁来看都一样，这叫静态文件。",
+     "en": "A picture is the same for everyone: a static file."
+    },
+    {
+     "zh": "都从自己的机房发，网线很快就满。",
+     "en": "Send them all yourself, and your line fills up."
+    },
+    {
+     "zh": "所以交给 CDN，它在很多城市有机器。",
+     "en": "So use a CDN, with machines in many cities.",
+     "say_zh": "所以交给 C D N，它在很多城市有机器。",
+     "say_en": "So use a C D N, with machines in many cities."
+    },
+    {
+     "zh": "买家去最近的那台拿，又近又快。",
+     "en": "Buyers get it from the nearest one. It's faster."
+    },
+    {
+     "zh": "那台没有，才回我们这儿拿一次，",
+     "en": "If that one lacks it, it asks us once,"
+    },
+    {
+     "zh": "拿到就存下，后面的人直接给。",
+     "en": "then keeps a copy for everyone after."
+    },
+    {
+     "zh": "代价是，图改了，外面存的还是旧的。",
+     "en": "The cost: you change it, but old copies remain."
+    },
+    {
+     "zh": "各地的机器能清，买家的手机清不到。",
+     "en": "You can clear the CDN, but not buyers' phones."
+    },
+    {
+     "zh": "所以图一改，名字也跟着改。",
+     "en": "So when a picture changes, change its name."
+    },
+    {
+     "zh": "新名字没人存过，就会去拿新图。",
+     "en": "No one has that name stored, so they fetch it."
+    },
+    {
+     "zh": "首页要每次来问，才知道新名字。",
+     "en": "The homepage must be checked every time."
+    },
+    {
+     "zh": "改不了名的文件，就只存几分钟，",
+     "en": "If a name can't change, store it for minutes."
+    },
+    {
+     "zh": "时间一过，就会回来拿新的。",
+     "en": "When time is up, the new one is fetched."
+    }
+   ],
+   "sfx": "camera shutter",
+   "overlay": {
+    "kind": "card",
+    "content": {
+     "title": {
+      "zh": "一张图：CDN 怎么用",
+      "en": "How to use a CDN"
+     },
+     "steps": [
+      {
+       "zh": "① 静态文件：图片、视频，谁看都一样，适合放 CDN",
+       "en": "1. Static files: pictures and videos, the same for everyone. Good for a CDN"
+      },
+      {
+       "zh": "② CDN：买家去最近的机器拿；那台没有，才回来拿一次，再存下",
+       "en": "2. CDN: buyers use the nearest machine. If it lacks the file, it fetches it once and keeps it"
+      },
+      {
+       "zh": "③ 代价：图改了，各地机器和手机里还是旧图",
+       "en": "3. Cost: after a change, CDN machines and phones still hold the old copy"
+      },
+      {
+       "zh": "④ 文件名带版本：图一改就换名字。首页每次打开都先来问，图叫什么",
+       "en": "4. Version in the name: new picture, new name. The homepage is checked every time"
+      },
+      {
+       "zh": "⑤ 改不了名的：只存 5 分钟，最多旧 5 分钟",
+       "en": "5. Can't rename it? Keep it 5 minutes: 5 minutes old at most"
+      }
+     ],
+     "footnote": {
+      "zh": "购物车、订单每个人都不一样，不能这样存。CDN 按流量收钱",
+      "en": "Carts and orders differ per person: don't share copies. CDNs bill by traffic"
+     }
+    }
+   },
+   "gen": {
+    "mode": "card",
+    "prompt_en": null
+   },
+   "purpose": "THE LESSON, narrated step by step",
+   "step_cap": {
+    "0": 0,
+    "1": 2,
+    "2": 6,
+    "3": 8,
+    "4": 11
+   }
+  },
+  {
+   "id": 22,
+   "location": null,
+   "shot_size": "CARD",
+   "camera": "static",
+   "seconds": 14,
+   "cast": [],
+   "action": "考考你卡（用步骤卡画，同第 9 集）。",
+   "performance": {},
+   "dialogue": [],
+   "narration": [
+    {
+     "zh": "考考你：店标的图，手机会存一天。",
+     "en": "Quick quiz: phones keep a shop logo for a day."
+    },
+    {
+     "zh": "中午换了新店标，文件名没改。",
+     "en": "At noon the logo changes, but not its file name."
+    },
+    {
+     "zh": "有人上午十一点看过，下午三点又来。",
+     "en": "Someone saw it at 11 a.m. and returns at 3 p.m.",
+     "say_en": "Someone saw it at eleven a.m. and returns at three p.m."
+    },
+    {
+     "zh": "他看到的，是旧店标还是新店标？",
+     "en": "Do they see the old logo or the new one?"
+    },
+    {
+     "zh": "A 旧的，B 新的？评论区告诉我。",
+     "en": "A: old, or B: new? Tell me in the comments.",
+     "say_zh": "A，旧的；B，新的？评论区告诉我。"
+    }
+   ],
+   "sfx": "quiz chime",
+   "overlay": {
+    "kind": "card",
+    "content": {
+     "title": {
+      "zh": "考考你",
+      "en": "Quick quiz"
+     },
+     "steps": [
+      {
+       "zh": "店标的图叫 logo.png，手机看过一次，就存 1 天，这 1 天里不再重新下载",
+       "en": "The shop logo is logo.png. Once seen, a phone keeps it for 1 day without downloading it again"
+      },
+      {
+       "zh": "中午 12 点换了新店标，文件名没改。有人上午 11 点看过，下午 3 点又打开",
+       "en": "At noon the logo changes, same file name. Someone saw it at 11 a.m. and opens the page again at 3 p.m."
+      },
+      {
+       "zh": "他看到的是哪个店标？",
+       "en": "Which logo do they see?"
+      },
+      {
+       "zh": "A · 旧的",
+       "en": "A · The old one"
+      },
+      {
+       "zh": "B · 新的",
+       "en": "B · The new one"
+      }
+     ],
+     "footnote": {
+      "zh": "答案评论区见",
+      "en": "Answer in the comments"
+     }
+    }
+   },
+   "gen": {
+    "mode": "card",
+    "prompt_en": null
+   },
+   "purpose": "考考你 quiz",
+   "step_cap": {
+    "0": 0,
+    "1": 1,
+    "2": 3,
+    "3": 4,
+    "4": 4
+   }
+  }
+ ]
+}

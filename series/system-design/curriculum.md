@@ -23,7 +23,7 @@ AI-specific designs (客服机器人, 代码审查 agent) are in the AI series (
 - [x] 9. 负载均衡：轮询、最少连接、哈希
 - [x] 10. 四层和七层负载均衡有什么区别
 - [x] 11. 反向代理和 API 网关
-- [ ] 12. CDN：静态文件为什么要放边缘
+- [x] 12. CDN：静态文件为什么要放边缘
 - [ ] 13. REST、gRPC、GraphQL：怎么选
 - [ ] 14. 轮询、长轮询、WebSocket、SSE
 

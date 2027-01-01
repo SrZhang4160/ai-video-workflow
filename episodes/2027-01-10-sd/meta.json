@@ -1,0 +1,56 @@
+{
+  "date": "2027-01-10",
+  "track": "sd",
+  "format": "drama",
+  "lesson": 12,
+  "topic_zh": "《逆袭架构师》第10集：图片堵门（CDN）",
+  "topic_en": "The Comeback Architect, Ep. 10: Pictures at the Gate (CDN)",
+  "captions": {
+    "xhs": {
+      "title": "逆袭架构师10｜图改了为啥还是旧价格",
+      "body": "九十九块的鞋，首页的图上印成了九块九。原图马上改好了，可不少买家刷新以后，看到的还是九块九。\n因为图片交给了 CDN：它在很多城市都有机器，买家去最近的那台拿图，又近又快，我们自己的网线也不会被挤满。\n代价是，图会被存下来。原图改了，各地的机器上还是旧图。把这些都清掉也不够，因为买家的手机里也存了一份，我们从外面清不到。\n办法是文件名带上版本：图一改，就换个新名字。新名字没人存过，大家就会去拿新图。首页要每次都来问，才知道新名字。\n改不了名的文件，就把存的时间设短，比如 5 分钟，这样最多旧 5 分钟。\n考考你：店标的图叫 logo.png，手机看过一次就存 1 天，这 1 天里不再重新下载。中午 12 点换了新店标，文件名没改。有人上午 11 点看过，下午 3 点又打开，看到的是哪个店标？A 旧的，B 新的？评论区告诉我～\n逆袭架构师第 10 集，合集里可以按顺序看。",
+      "tags": [
+        "系统设计",
+        "后端",
+        "程序员面试",
+        "碎片时间学AI工程师",
+        "逆袭架构师"
+      ]
+    },
+    "douyin": {
+      "title": "图改好了，买家看到的怎么还是九块九？",
+      "body": "图片交给 CDN，打开很快，可各地的机器和买家的手机里，都存着旧图。图一改，文件名也要跟着改。\n考考你：店标的图叫 logo.png，手机看过一次就存 1 天，这 1 天里不再重新下载。中午 12 点换了新店标，文件名没改。有人上午 11 点看过，下午 3 点又打开，看到的是哪个店标？A 旧的，B 新的？评论区告诉我～",
+      "tags": [
+        "系统设计",
+        "后端开发",
+        "程序员",
+        "短剧"
+      ]
+    },
+    "tiktok": {
+      "body": "The shoes cost 99. The homepage picture says 9.9. They fix the picture, and buyers still see 9.9.\nQuiz: The shop logo is logo.png. Once seen, a phone keeps it for 1 day without downloading it again. At noon the logo changes but the file name stays. Someone saw it at 11 a.m. and opens the page again at 3 p.m. Which logo do they see? A) The old one or B) The new one?",
+      "tags": [
+        "systemdesign",
+        "softwareengineering",
+        "coding",
+        "techinterview"
+      ]
+    },
+    "linkedin": {
+      "title": "They fixed the price on the homepage picture. Buyers kept seeing the old one.",
+      "body": "Huge homepage pictures had filled the company's network line, and orders were stuck behind them. So they moved the pictures to a CDN: machines in many cities, each buyer served by the nearest one.\nIt worked, until a picture showed 9.9 instead of 99. They replaced the original, but the CDN still held the old copy. They cleared the CDN, and phones that had already loaded the picture still showed 9.9. Clearing the CDN doesn't touch those copies.\nThe fix is to put a version in the file name. A new picture gets a new name, and nobody has an old copy of that. The homepage itself is checked on every visit, so it always points to the current name.\nFor files that can't be renamed, use a short expiry. Five minutes means at most five minutes out of date, at the price of more requests to your own servers. (The setup is from the story.)\nQuick quiz: The shop logo is logo.png. Once seen, a phone keeps it for 1 day without downloading it again. At noon the logo changes but the file name stays. Someone saw it at 11 a.m. and opens the page again at 3 p.m. Which logo do they see? A) The old one or B) The new one?",
+      "tags": [
+        "SystemDesign",
+        "SoftwareEngineering",
+        "DistributedSystems",
+        "Backend"
+      ]
+    }
+  },
+  "quiz": {
+    "q_zh": "店标的图叫 logo.png，手机看过一次就存 1 天，这 1 天里不再重新下载。中午 12 点换了新店标，文件名没改。有人上午 11 点看过，下午 3 点又打开，看到的是哪个店标？A 旧的，B 新的？",
+    "q_en": "The shop logo is logo.png. Once seen, a phone keeps it for 1 day without downloading it again. At noon the logo changes but the file name stays. Someone saw it at 11 a.m. and opens the page again at 3 p.m. Which logo do they see? A) The old one or B) The new one?",
+    "answer_zh": "答案：A，旧的。从上午 11 点到下午 3 点才 4 个小时，没到 1 天，手机会直接用自己存的那张，不会来问有没有新的。想让他马上看到新店标，就要给图换个文件名，再让页面用这个新名字。",
+    "answer_en": "Answer: A, the old one. Only 4 hours have passed, less than 1 day, so the phone uses its own copy and never asks for a new one. To show the new logo right away, give the file a new name and point the page to it."
+  }
+}
