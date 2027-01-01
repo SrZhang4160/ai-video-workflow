@@ -1,0 +1,56 @@
+{
+  "date": "2027-01-06",
+  "track": "sd",
+  "format": "drama",
+  "lesson": 8,
+  "topic_zh": "《逆袭架构师》第6集：打不开的首页（DNS、TCP、TLS、HTTP）",
+  "topic_en": "The Comeback Architect, Ep. 6: Page Won't Open (DNS, TCP, TLS, HTTP)",
+  "captions": {
+    "xhs": {
+      "title": "逆袭架构师06｜我能打开，买家打不开",
+      "body": "总监的手机能打开首页，买家的却一直转圈，服务器里也查不到他们的请求。\n打开一个网页要走四步：DNS 查地址，TCP 连接，TLS 加密，最后 HTTP 才发请求。\n总监刚给网站换了新地址，清了公司的缓存，测试没问题，就把旧机器关了。\n可买家那边的网络还存着旧地址，连过去没人应答，卡在第二步，请求根本发不出来。\n所以换地址要按顺序来：先提前把有效期改短，再换地址，等旧记录全部过期，才关旧机器。代价是查地址更频繁，新旧两个地址要同时开一阵。\n考考你：地址记录的有效期是 1 小时。10:00 换成新地址，10:30 关掉旧机器，旧地址就没人接了。10:30 以后，还可能有人打不开吗？A 不会，B 会？评论区告诉我～\n逆袭架构师第 6 集，合集里可以按顺序看。",
+      "tags": [
+        "系统设计",
+        "后端",
+        "程序员面试",
+        "碎片时间学AI工程师",
+        "逆袭架构师"
+      ]
+    },
+    "douyin": {
+      "title": "我手机能打开，为什么买家打不开？",
+      "body": "网站换了新地址，测试也没问题，旧机器一关，好多买家就进不来了。\n考考你：地址记录的有效期是 1 小时。10:00 换成新地址，10:30 关掉旧机器，旧地址就没人接了。10:30 以后，还可能有人打不开吗？A 不会，B 会？评论区告诉我～",
+      "tags": [
+        "系统设计",
+        "后端开发",
+        "程序员",
+        "短剧"
+      ]
+    },
+    "tiktok": {
+      "body": "The homepage opens on her phone but not on the buyers'. She tested it, then shut off the old machine. And then the boss sold it.\nQuiz: An address (DNS) record lasts 1 hour. You switch to a new address at 10:00 and shut the old machine off at 10:30, so the old address no longer answers. After 10:30, could some people still fail to open the page? A) No or B) Yes?",
+      "tags": [
+        "systemdesign",
+        "softwareengineering",
+        "coding",
+        "techinterview"
+      ]
+    },
+    "linkedin": {
+      "title": "\"It opens on my phone\" doesn't mean it opens for your users",
+      "body": "The homepage worked in the office. Many buyers couldn't open it, and the servers showed no trace of their requests.\nOpening a page takes four steps: DNS finds the address, TCP connects, TLS encrypts, and only then does HTTP send the request.\nThe team had moved the site to a new address, cleared the office DNS cache, tested it, and shut the old machine off. Buyers' networks still had the old address cached, so they got stuck at TCP. No connection, so no request to log.\nThe quick fix: put the old address on the new machine, so both addresses answer.\nThe safer order next time: shorten the record's expiry (TTL) at least one old TTL ahead, switch, and keep the old address up until old records expire.\nThe cost: more DNS lookups, and two addresses to run for a while. (The setup is from the story.)\nQuick quiz: An address (DNS) record lasts 1 hour. You switch to a new address at 10:00 and shut the old machine off at 10:30, so the old address no longer answers. After 10:30, could some people still fail to open the page? A) No or B) Yes?",
+      "tags": [
+        "SystemDesign",
+        "SoftwareEngineering",
+        "DistributedSystems",
+        "Backend"
+      ]
+    }
+  },
+  "quiz": {
+    "q_zh": "地址记录的有效期是 1 小时。10:00 换成新地址，10:30 关掉旧机器，旧地址就没人接了。10:30 以后，还可能有人打不开吗？A 不会，B 会",
+    "q_en": "An address (DNS) record lasts 1 hour. You switch to a new address at 10:00 and shut the old machine off at 10:30, so the old address no longer answers. After 10:30, could some people still fail to open the page? A) No or B) Yes?",
+    "answer_zh": "答案：B，会。9:59 查到旧地址的人，会一直用到 10:59。10:30 旧机器关了，他们就连不上了。",
+    "answer_en": "Answer: B. Anyone who looked it up at 9:59 keeps the old address until 10:59. With the old machine off at 10:30, they can't connect."
+  }
+}
