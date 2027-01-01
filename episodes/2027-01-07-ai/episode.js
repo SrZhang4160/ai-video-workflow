@@ -26,7 +26,7 @@ window.EPISODE = {
     { title: ['为什么要先想？', 'Why think first?'],
       cap: [['推理模型在回答前，会先写一段思考。', 'A reasoning model writes out its thinking before it answers.'],
             {zh: '因为模型是一个 token 接一个 token 写的。', en: 'Why? Because a model writes one token after another.', say_zh: '因为模型是一个 token，接一个 token 写的。'},
-            ['要是直接答，一开口就得给出结论。', 'If it answers directly, it must commit from the first words.'],
+            {zh: '要是直接答，一开口就得给出结论。', en: 'If it answers directly, it must commit from the first words.', say_zh: '要是直接答一开口就得给出结论。'},
             ['中间的步骤都没算过，就容易答错。', 'With no steps worked out, it can easily get things wrong.']],
       build() {
         const box = (x, w, y, cap, d, t, col, fill) => H(`<div class="r card center" data-cap="${cap}" data-delay="${d}" data-in="left" style="left:${x}px;width:${w}px;top:${y}px;height:130px;border-width:3px;border-color:${col};${fill ? `background:${col}` : ''}"><span class="h" style="font-size:${T(40, 32)}px;color:${fill ? '#0E1015' : 'var(--ink)'}">${t}</span></div>`);
@@ -45,9 +45,9 @@ window.EPISODE = {
       } },
 
     { title: ['最晚几点出门？', 'When must you leave?'],
-      cap: [{zh: '比如九点要开会，路上得花四十分钟。', en: 'Say you have a meeting at 9:00, and the trip takes 40 minutes.', say_en: 'Say you have a meeting at nine, and the trip takes forty minutes.'},
+      cap: [{zh: '比如九点要开会，路上得花四十分钟。', say_zh: '比如九点要开会路上得花四十分钟。', en: 'Say you have a meeting at 9:00, and the trip takes 40 minutes.', say_en: 'Say you have a meeting at nine, and the trip takes forty minutes.'},
             {zh: '到了还要准备一刻钟，最晚几点出门？', en: 'You need 15 minutes to set up there. When must you leave?', say_en: 'You need fifteen minutes to set up there. When must you leave?'},
-            {zh: '推理模型会先倒着算，八点四十五要到。', en: 'A reasoning model first works backward: arrive by 8:45.', say_en: 'A reasoning model first works backward: arrive by eight forty-five.'},
+            {zh: '推理模型会先倒着算，八点四十五要到。', say_zh: '推理模型会先倒着算八点四十五要到。', en: 'A reasoning model first works backward: arrive by 8:45.', say_en: 'A reasoning model first works backward: arrive by eight forty-five.'},
             {zh: '再减去路上的时间，才回答八点零五。', en: 'Then it takes off the trip, and only then answers 8:05.', say_en: 'Then it takes off the trip, and only then answers eight oh five.'}],
       build() {
         [['开会', 'Meeting', '9:00', '9:00', 'var(--blue)', 0, 0], ['路上', 'Trip', '40 分钟', '40 min', 'var(--acc)', 0, 0.8], ['到了准备', 'Setup', '15 分钟', '15 min', 'var(--acc)', 1, 0]].forEach(([z, e, vz, ve, c, k, d], i) =>
@@ -108,10 +108,10 @@ window.EPISODE = {
       } },
 
     { title: ['什么时候值得多想？', 'When is it worth it?'],
-      cap: [['那什么时候，值得让它多想？', 'So when is it worth letting it think more?'],
+      cap: [{zh: '那什么时候，值得让它多想？', en: 'So when is it worth letting it think more?', say_zh: '那什么时候值得让它多想？'},
             ['要分好几步的任务，比如查复杂的错误。', 'Tasks with several steps, like tracking down a tricky bug.'],
             ['只是查个事实、分个类，少想点就够了。', 'To look up a fact or sort items, a little is enough.'],
-            ['很多模型能设思考强度，不够再加。', 'Many models let you set the effort. Raise it if needed.']],
+            {zh: '很多模型能设思考强度，不够再加。', en: 'Many models let you set the effort. Raise it if needed.', say_zh: '很多模型能设思考强度、不够再加。'}],
       build() {
         [['多想一会儿', 'Think more', [['查复杂的错误', 'Tricky bugs'], ['多步计算', 'Multi-step math'], ['做多步规划', 'Multi-step plans']], 'var(--acc2)', 1], ['少想一点', 'Think less', [['查一个事实', 'Look up a fact'], ['给内容分类', 'Sort into classes']], 'var(--blue)', 2]].forEach(([z, e, l, c, k], i) => {
           H(`<div class="r card" data-cap="0" data-delay="${i * 0.3}" data-hl="${k}" style="left:${i * 490}px;width:470px;top:20px;height:480px;border-width:4px;border-color:${c};text-align:center;padding-top:34px"><div class="h" style="font-size:${T(48, 44)}px;color:${c}">${T(z, e)}</div></div>`);
@@ -122,8 +122,8 @@ window.EPISODE = {
       } },
 
     { title: ['先想再答，多花三样', 'Thinking first costs three things'],
-      cap: [['所以先想再答，多花的是三样东西。', 'So thinking first costs you three things.'],
-            ['要多付钱，要多等，还会占输出上限。', 'More money, more waiting, and part of your output limit.']],
+      cap: [{zh: '所以先想再答，多花的是三样东西。', en: 'So thinking first costs you three things.', say_zh: '所以先想再答多花的是三样东西。'},
+            {zh: '要多付钱，要多等，还会占输出上限。', en: 'More money, more waiting, and part of your output limit.', say_zh: '要多付钱、要多等，还会占输出上限。'}],
       build() {
         [['钱', 'Money', '思考也按输出 token 计费', 'thinking bills as output', 'var(--acc)'], ['时间', 'Time', '思考写完，答案才出现', 'answer comes after thinking', 'var(--yel)'], ['输出上限', 'Limit', '思考和答案共用', 'shared with the answer', 'var(--blue)']].forEach(([z, e, dz, de, c], i) =>
           H(`<div class="r card" data-cap="0" data-delay="${i * 0.3}" data-hl="1" style="left:0;right:0;top:${20 + i * 200}px;height:165px;display:grid;grid-template-columns:80px 220px 1fr;align-items:center;gap:20px;padding:0 36px;border-color:${c};border-width:3px">

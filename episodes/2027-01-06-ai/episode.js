@@ -12,7 +12,7 @@ window.EPISODE = {
     { title: ['没见过你的生日，它也敢编', 'Never saw it, still answered'],
       cap: [['模型没见过你的生日，也可能报一个。', 'A model that never saw your birthday may still name one.'],
             ['日子是编的，语气却像真的一样。', 'The date is made up, but it sounds like the truth.'],
-            ['这种听着像真的错话，就叫幻觉。', 'A false statement that sounds true is called a hallucination.']],
+            {zh: '这种听着像真的错话，就叫幻觉。', en: 'A false statement that sounds true is called a hallucination.', say_zh: '这种听着像真的错话就叫幻觉。'}],
       build() {
         H(`<div class="r card center" data-cap="0" data-in="right" style="left:330px;width:630px;top:20px;height:130px;border-color:var(--blue);border-width:3px"><span class="h" style="font-size:${T(46, 40)}px">${T('我的生日是哪天？', 'When is my birthday?')}</span></div>`);
         H(`<div class="r card" data-cap="0" data-delay="0.9" data-in="left" data-hl="1" style="left:0;width:800px;top:200px;height:250px;border-color:var(--acc);border-width:4px;padding:34px 40px">
@@ -25,7 +25,7 @@ window.EPISODE = {
     { title: ['它学的是接下文', 'It learns to continue text'],
       cap: [['预训练时，模型学的是接下文。', 'In pretraining, a model learns to continue text.'],
             ['它读到的文字，大多没有标明真假。', 'Most of the text it reads carries no true or false label.'],
-            ['所以它直接学的是像不像人话，不是真假。', 'So what it directly learns is what sounds likely, not what is true.']],
+            {zh: '所以它直接学的是像不像人话，不是真假。', en: 'So what it directly learns is what sounds likely, not what is true.', say_zh: '所以它直接学的是，像不像人话，不是真假。'}],
       build() {
         H(`<div class="r card center" data-cap="0" style="left:0;width:590px;top:20px;height:140px;border-color:var(--blue);border-width:3px"><span class="h" style="font-size:${T(46, 40)}px">${T('他的生日是', 'His birthday is')}</span></div>`);
         H(`<svg class="r" data-cap="0" data-delay="0.5" data-draw="0.5" style="left:600px;top:60px" width="100" height="60"><path d="M 5 30 L 88 30 M 62 8 L 88 30 L 62 52" stroke="var(--acc)" stroke-width="7" stroke-linecap="round" fill="none"/></svg>`);
@@ -41,7 +41,7 @@ window.EPISODE = {
       } },
 
     { title: ['有规律的能学会，没规律的呢', 'No pattern? It has to guess'],
-      cap: [['像括号配对有规律，看多了就能学会。', 'Matching brackets follow a pattern, so a model can learn them.'],
+      cap: [{zh: '像括号配对有规律，看多了就能学会。', en: 'Matching brackets follow a pattern, so a model can learn them.', say_zh: '比如括号配对有规律，看多了就能学会。'},
             ['可生日没规律，没见过就推不出来。', "Birthdays don't. If it never saw yours, it can't work it out."],
             ['这时还要往下写，就只能靠猜。', 'If it still has to keep writing, all it can do is guess.']],
       build() {
@@ -57,7 +57,7 @@ window.EPISODE = {
 
     { title: ['为什么不直接说“不知道”', 'Why not just say "I don\'t know"?'],
       cap: [{zh: '那为什么不直接说“不知道”呢？', en: 'So why doesn\'t it just say "I don\'t know"?', say_zh: '那为什么不直接说不知道呢？'},
-            ['一个原因是，很多测评只算答对的分。', 'One reason: many benchmarks only give points for right answers.'],
+            {zh: '一个原因是，很多测评只算答对的分。', en: 'One reason: many benchmarks only give points for right answers.', say_zh: '一个原因是很多测评只算答对的分。'},
             ['说不知道是零分，猜一个还可能得分。', "\"I don't know\" scores zero, while a guess might score."],
             ['一直照这个分数去优化，模型就更爱猜。', 'Tune a model for that score, and it leans toward guessing.']],
       build() {
@@ -72,7 +72,7 @@ window.EPISODE = {
       cap: [['那能彻底消除吗？研究者也有争论。', 'So can we remove it entirely? Researchers disagree.'],
             ['只答固定题库，别的都说不知道，能做到。', 'For a fixed question set, with "I don\'t know" for the rest: yes.'],
             ['可要它什么都答，就得自己判断把握。', 'But to answer anything, it has to judge how sure it is.'],
-            ['判断也会错，所以目前没法保证零幻觉。', "That judgment can fail too, so today zero can't be guaranteed."]],
+            {zh: '判断也会错，所以目前没法保证零幻觉。', en: "That judgment can fail too, so today zero can't be guaranteed.", say_zh: '判断也会错所以目前没法保证零幻觉。'}],
       build() {
         H(`<div class="r card center" data-cap="0" data-in="pop" style="left:0;right:0;top:20px;height:130px;border-color:var(--yel);border-width:3px"><span class="h yel" style="font-size:${T(50, 44)}px">${T('零幻觉，做得到吗？', 'Zero hallucinations: possible?')}</span></div>`);
         const col = (x, k, c, z, e, rows) => { H(`<div class="r card" data-cap="${k}" style="left:${x}px;width:465px;top:195px;height:590px;border-color:${c};border-width:3px;text-align:center;padding-top:34px"><div class="h" style="font-size:${T(46, 38)}px;color:${c}">${T(z, e)}</div></div>`);
@@ -84,7 +84,7 @@ window.EPISODE = {
       } },
 
     { title: ['工程师能做的三件事', 'Three fixes for engineers'],
-      cap: [['所以先把资料给它，让它照原文回答。', 'So first, give it the source and have it answer from that text.'],
+      cap: [{zh: '所以先把资料给它，让它照原文回答。', en: 'So first, give it the source and have it answer from that text.', say_zh: '所以先把资料给它让它照原文回答。'},
             ['再写明资料里没有，就说不知道。', 'Then tell it: if it\'s not in there, just say "I don\'t know".'],
             ['关键事实，还要让代码或人来核对。', 'Key facts still need a check, by code or by a person.']],
       build() {
@@ -115,8 +115,8 @@ window.EPISODE = {
       } },
 
     { title: ['一张图记住幻觉', 'Hallucination in one picture'], camera: false,
-      cap: [['很多幻觉，都来自没学到却还在猜。', "Many hallucinations come from guessing what it didn't learn."],
-            ['给资料，准它说不知道，关键处再核对。', 'Give sources, allow "I don\'t know", and check what matters.']],
+      cap: [{zh: '很多幻觉，都来自没学到却还在猜。', en: "Many hallucinations come from guessing what it didn't learn.", say_zh: '很多幻觉都来自没学到却还在猜。'},
+            {zh: '给资料，准它说不知道，关键处再核对。', en: 'Give sources, allow "I don\'t know", and check what matters.', say_zh: '给资料、准它说不知道，关键处再核对。'}],
       build() {
         const box = (i, x, z, e, c) => H(`<div class="r card center" data-cap="0" data-delay="${i * 0.45}" data-in="pop" style="left:${x}px;width:280px;top:20px;height:180px;border-color:${c};border-width:3px"><span class="h" style="font-size:${T(42, 36)}px;color:${c};text-align:center;line-height:1.35">${T(z, e)}</span></div>`);
         box(0, 0, '没学到', 'Not learned', 'var(--blue)'); box(1, 340, '还在猜', 'Still guesses', 'var(--yel)'); box(2, 680, '幻觉', 'Halluci-<br>nation', 'var(--red)');
@@ -135,7 +135,7 @@ window.EPISODE = {
     { title: ['考考你', 'Quick quiz'],
       cap: [['考考你，答对加一分，答错扣一分。', 'Quick quiz: plus one if right, minus one if wrong.'],
             ['说不知道是零分，你只有三成把握。', '"I don\'t know" scores zero, and you are only 30% sure.'],
-            ['想让平均分最高，该猜还是说不知道？', 'For the best average score: guess, or say "I don\'t know"?'],
+            {zh: '想让平均分最高，该猜还是说不知道？', en: 'For the best average score: guess, or say "I don\'t know"?', say_zh: '想让平均分最高该猜还是说不知道？'},
             ['评论区告诉我你的答案。', 'Tell me your answer in the comments.']].map((c, i) => i === 1 ? { zh: c[0], en: c[1], say_en: '"I don\'t know" scores zero, and you are only thirty percent sure.' } : c),
       build() {
         [['答对', 'Right', '+1', 'var(--acc2)', 0, 0.3], ['答错', 'Wrong', '−1', 'var(--red)', 0, 0.9], ['说不知道', '"I don\'t know"', '0', 'var(--blue)', 1, 0]].forEach(([z, e, v, c, k, d], i) =>

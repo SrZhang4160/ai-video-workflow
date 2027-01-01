@@ -22,7 +22,7 @@ window.EPISODE = {
     { title: ['图片也要先变成 token', 'Images become tokens too'],
       cap: [['语言模型处理的，是一个个 token。', 'A language model works on tokens.'],
             ['所以图片也得先变成 token。', 'So an image has to become tokens first.'],
-            ['常见的做法分三步，先从切块开始。', 'The common way takes three steps, starting with cutting it up.']],
+            {zh: '常见的做法分三步，先从切块开始。', en: 'The common way takes three steps, starting with cutting it up.', say_zh: '常见的做法分三步先从切块开始。'}],
       build() {
         H(`<div class="r card center" data-cap="0" data-in="pop" data-hl="1" style="left:600px;width:360px;top:130px;height:250px;border-color:var(--acc);border-width:4px"><span class="h acc" style="font-size:${T(48, 42)}px;text-align:center">${T('语言模型', 'Language<br>model')}</span></div>`);
         ['var(--yel)', 'var(--yel)', 'var(--yel)'].forEach((c, i) => H(`<div class="r card center mono" data-cap="0" data-delay="${0.3 + i * 0.2}" data-in="left" style="left:${i * 165}px;width:150px;top:40px;height:90px;border-color:${c};border-width:3px;font-size:34px;font-weight:800;color:${c}">token</div>`));
@@ -69,7 +69,7 @@ window.EPISODE = {
       } },
 
     { title: ['第三步：和文字一起读', 'Step 3: read it with the text'],
-      cap: [['第三步，图和你的问题排成一队送进去。', 'Step three: the image and your question go in as one sequence.'],
+      cap: [{zh: '第三步，图和你的问题排成一队送进去。', en: 'Step three: the image and your question go in as one sequence.', say_zh: '第三步，图片和你的问题排成一队送进去。'},
             ['语言模型会把这一整队，放在一起看。', 'The language model looks at the whole sequence together.'],
             ['然后一个接一个地，写出回答的 token。', 'Then it writes the answer, one token after another.']],
       build() {
@@ -88,7 +88,7 @@ window.EPISODE = {
     { title: ['小字为什么会看错', 'Why small text goes wrong'],
       cap: [['小字会看错，常常是因为图太大。', 'Small text is often misread because the image is too big.'],
             ['超过模型的上限，图往往先缩小再切。', "Past the model's limit, it is usually shrunk first, then cut."],
-            ['一缩小，小字的笔画就挤在了一起。', 'Once shrunk, the strokes of small text run together.'],
+            {zh: '一缩小，小字的笔画就挤在了一起。', en: 'Once shrunk, the strokes of small text run together.', say_zh: '这么一缩小，小字的笔画就挤在了一起。'},
             ['模型拿到的字已经糊了，自然容易认错。', 'The text reaches the model blurred, so mistakes come easily.']],
       build() {
         H(`<div class="r card center" data-cap="0" data-in="pop" style="left:0;width:520px;top:20px;height:292px;flex-direction:column;border-color:var(--blue);border-width:3px"><span class="h" style="font-size:${T(38, 34)}px">${T('原来的截图', 'Original screenshot')}</span><span class="mono blue" style="font-size:54px;font-weight:800;margin-top:20px">3840×2160</span></div>`);
@@ -101,7 +101,7 @@ window.EPISODE = {
       } },
 
     { title: ['要看小字，就先裁再发', 'For small text, crop first'],
-      cap: [['所以想让它看小字，就先裁剪再发送。', 'So if the small text matters, crop before you send.'],
+      cap: [{zh: '所以想让它看小字，就先裁剪再发送。', en: 'So if the small text matters, crop before you send.', say_zh: '所以想让它看小字就先裁剪再发送。'},
             ['图小了就不用再缩，笔画也保住了。', 'A small image is not shrunk, so the strokes survive.'],
             ['切的块也更少，还能省 token。', 'It also makes fewer patches, which saves tokens.']],
       build() {
@@ -119,9 +119,9 @@ window.EPISODE = {
       } },
 
     { title: ['一张图记住模型怎么看图', 'How a model sees: recap'],
-      cap: [['所以模型看图，就分三步。', 'So for a model, seeing an image is three steps in a row.'],
-            ['先切成小块，再变成数字，和文字一起读。', 'Cut it into patches, turn them into numbers, read with the text.'],
-            ['要看小字，就先裁出来再发。', 'To get small text read, crop it out before you send.']],
+      cap: [{zh: '所以模型看图，就分三步。', en: 'So for a model, seeing an image is three steps in a row.', say_zh: '所以模型看图就分三步。'},
+            {zh: '先切成小块，再变成数字，和文字一起读。', en: 'Cut it into patches, turn them into numbers, read with the text.', say_zh: '先切成小块、再变成数字，和文字一起读。'},
+            {zh: '要看小字，就先裁出来再发。', en: 'To get small text read, crop it out before you send.', say_zh: '要看小字就先裁出来再发。'}],
       build() {
         [['切成小块', 'Cut', '一块对应一个图像 token', 'one patch, one image token', 'var(--yel)'], ['变成数字', 'Encode', '视觉编码器，带上位置', 'vision encoder, with position', 'var(--blue)'], ['一起读', 'Read', '图像和文字排成一队', 'image and text in one sequence', 'var(--acc)']].forEach(([z, e, dz, de, c], i) =>
           H(`<div class="r card" data-cap="0" data-delay="${i * 0.3}" style="left:0;right:0;top:${20 + i * 205}px;height:165px;display:grid;grid-template-columns:70px 250px 1fr;align-items:center;gap:20px;padding:0 32px;border-color:${c};border-width:3px">${num(i + 1, c)}<div class="h" style="font-size:46px;color:${c}">${T(z, e)}</div><div style="font-size:${T(34, 30)}px;font-weight:800">${T(dz, de)}</div></div>`));
@@ -141,7 +141,7 @@ window.EPISODE = {
       } },
 
     { title: ['考考你', 'Quick quiz'],
-      cap: [{zh: '考考你，模型按 28 像素见方来切块。', en: 'Quick quiz: a model cuts images into 28 by 28 pixel patches.', say_zh: '考考你，模型按二十八像素见方来切块。', say_en: 'Quick quiz: a model cuts images into twenty-eight by twenty-eight pixel patches.'},
+      cap: [{zh: '考考你，模型按 28 像素见方来切块。', en: 'Quick quiz: a model cuts images into 28 by 28 pixel patches.', say_zh: '考考你模型按二十八像素见方来切块。', say_en: 'Quick quiz: a model cuts images into twenty-eight by twenty-eight pixel patches.'},
             {zh: '一张正方形的图，边长 280 像素，', en: 'You send a square image, 280 pixels on each side.', say_zh: '一张正方形的图，边长二百八十像素，', say_en: 'You send a square image, two hundred eighty pixels on each side.'},
             {zh: '一共 10 块，还是 100 块？评论区告诉我。', en: 'Is that 10 patches or 100 in total? Tell me in the comments.', say_zh: '一共十块，还是一百块？评论区告诉我。', say_en: 'Is that ten patches or one hundred in total? Tell me in the comments.'}],
       build() {

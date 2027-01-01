@@ -53,9 +53,9 @@ window.EPISODE = {
 
     { title: ['第二步：拿示范来教', 'Step 2: teach with examples'],
       cap: [['所以第二步，是拿人写的示范来教。', 'So step two teaches it with examples written by people.'],
-            ['人写好问题，再写理想的回答。', 'People write a question, then the ideal answer.'],
+            {zh: '人写好问题，再写理想的回答。', en: 'People write a question, then the ideal answer.', say_zh: '人写好问题再写理想的回答。'},
             ['模型照着这些例子练，就学会了回答。', 'The model trains on these examples and learns to answer.'],
-            {zh: '这一步叫监督微调，英文简称 SFT。', en: 'This step is called supervised fine-tuning, or SFT.', say_zh: '这一步叫监督微调，英文简称 S F T。', say_en: 'This step is called supervised fine-tuning, or S F T.'}],
+            {zh: '这一步叫监督微调，英文简称 SFT。', en: 'This step is called supervised fine-tuning, or SFT.', say_zh: '这一步叫监督微调英文简称 S F T。', say_en: 'This step is called supervised fine-tuning, or S F T.'}],
       build() {
         H(`<div class="r card" data-cap="0" data-hl="1" style="left:0;right:0;top:20px;height:400px;padding:28px 36px;border-width:3px;border-color:var(--yel)"><div style="display:flex;align-items:center;gap:16px">${icon('user', 48, 'var(--yel)')}<span class="h yel" style="font-size:38px">${T('人写的示范', 'Written by a person')}</span></div></div>`);
         H(`<div class="r" data-cap="1" data-in="left" style="left:36px;top:125px;width:${T(420, 520)}px;background:#2A3550;border-radius:18px;padding:20px 28px;font-size:${T(38, 34)}px;font-weight:800">${T('问：怎么煮鸡蛋？', 'Q: How do I boil an egg?')}</div>`);
@@ -69,7 +69,7 @@ window.EPISODE = {
     { title: ['第三步：请人来比较', 'Step 3: ask people to compare'],
       cap: [['可是示范写不完，好坏也很难说清。', "But you can't write every example, or spell out what good means."],
             ['不过让人比较几个回答，就容易多了。', 'Comparing a few answers is much easier for people.'],
-            ['所以第三步，先请人给回答排个先后。', 'So step three starts with people ranking answers.']],
+            {zh: '所以第三步，先请人给回答排个先后。', en: 'So step three starts with people ranking answers.', say_zh: '所以第三步先请人给回答排个先后。'}],
       build() {
         H(`<div class="r card center" data-cap="0" style="left:0;right:0;top:20px;height:130px;border-width:3px"><span class="h" style="font-size:${T(44, 36)}px">${T('问题：怎么安慰失眠的朋友？', 'Q: How do I comfort a friend who can\'t sleep?')}</span></div>`);
         H(`<div class="r h red" data-cap="0" data-delay="1.2" data-in="stamp" style="left:0;right:0;top:172px;text-align:center;font-size:${T(38, 32)}px">${T('标准答案？很难只写一个', 'One correct answer? Hard to write')}</div>`);
@@ -85,7 +85,7 @@ window.EPISODE = {
       cap: [['再用这些排序，训练一个打分模型。', 'Those rankings are used to train a scoring model.'],
             ['主模型每次作答，都由它来打分。', 'Each time the main model answers, it gives a score.'],
             ['训练会让高分的回答，以后更常出现。', 'Training makes high-scoring answers more likely.'],
-            {zh: '这就是 RLHF，用人类反馈做强化学习。', en: 'This is RLHF: reinforcement learning from human feedback.', say_zh: '这就是 R L H F，用人类反馈做强化学习。', say_en: 'This is R L H F: reinforcement learning from human feedback.'}],
+            {zh: '这就是 RLHF，用人类反馈做强化学习。', en: 'This is RLHF: reinforcement learning from human feedback.', say_zh: '这就是 R L H F 用人类反馈做强化学习。', say_en: 'This is R L H F: reinforcement learning from human feedback.'}],
       build() {
         const bx = (x, w, y, c, t, cap, d, hl) => H(`<div class="r card center" data-cap="${cap}" data-delay="${d}" data-in="pop" ${hl ? `data-hl="${hl}"` : ''} style="left:${x}px;width:${w}px;top:${y}px;height:140px;border-width:3px;border-color:${c};text-align:center"><span class="h" style="font-size:${T(42, 36)}px;color:${c}">${t}</span></div>`);
         const ar = (d, cap, dl, c) => H(`<svg class="r" data-cap="${cap}" data-delay="${dl}" data-draw="0.6" style="left:0;top:0" width="960" height="900"><path d="${d}" stroke="${c}" stroke-width="7" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>`);
@@ -107,9 +107,9 @@ window.EPISODE = {
       } },
 
     { title: ['学乖的代价', 'The side effect'],
-      cap: [['但打分学的，是人更喜欢哪个回答。', 'But the score reflects which answer people prefer.'],
+      cap: [{zh: '但打分学的，是人更喜欢哪个回答。', en: 'But the score reflects which answer people prefer.', say_zh: '但打分学的是人更喜欢哪个回答。'},
             ['人喜欢的不一定对，它就可能顺着你说。', "What people like isn't always right, so it may just agree."],
-            ['所以模型态度再好，答案也得自己核对。', 'So however nice the model sounds, check the answer yourself.']],
+            {zh: '所以模型态度再好，答案也得自己核对。', en: 'So however nice the model sounds, check the answer yourself.', say_zh: '所以模型态度再好答案也得自己核对。'}],
       build() {
         H(`<div class="r card center" data-cap="0" data-in="pop" style="left:0;right:0;top:20px;height:150px;gap:30px;border-color:var(--yel);border-width:3px"><span class="h yel" style="font-size:${T(50, 44)}px">${T('人更喜欢', 'Preferred')}</span><span class="h red" style="font-size:64px">≠</span><span class="h" style="font-size:${T(50, 44)}px">${T('一定正确', 'Always correct')}</span></div>`);
         H(`<div class="r" data-cap="1" data-in="right" style="left:${T(330, 250)}px;right:0;top:215px;background:#2A3550;border-radius:22px;padding:26px 32px;font-size:${T(40, 36)}px;font-weight:800;line-height:1.45">${T('我觉得 9.11 比 9.9 大，<br>对吧？', 'I think 9.11 is bigger<br>than 9.9, right?')}</div>`);

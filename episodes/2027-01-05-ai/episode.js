@@ -8,7 +8,7 @@ window.EPISODE = {
   n: 9,
   scenes: [
     { title: ['资料塞太满，回答可能会断', 'Too much input can cut the answer'],
-      cap: [['资料塞得太满，回答可能写一半就停。', 'Pack in too much material, and the answer may stop halfway.'],
+      cap: [{zh: '资料塞得太满，回答可能写一半就停。', en: 'Pack in too much material, and the answer may stop halfway.', say_zh: '资料塞得太满回答可能写一半就停。'},
             ['因为它们共用一个上下文窗口。', 'That is because both share one context window.'],
             ['窗口有上限，模型一次只能处理这么多。', 'The window has a limit: the most a model can handle at once.']],
       build() {
@@ -81,7 +81,7 @@ window.EPISODE = {
       cap: [['如果光输入就超了，接口通常会报错。', 'If the input alone is too long, the API usually returns an error.'],
             ['输入放得下，回答也可能被截断。', 'If the input fits, the answer can still be cut off.'],
             ['有的聊天软件，会先丢掉最早的对话，', 'Some chat apps drop the oldest messages first,'],
-            ['所以聊久了，它可能看不到开头的要求。', 'so in a long chat, it may no longer see your first request.']],
+            {zh: '所以聊久了，它可能看不到开头的要求。', en: 'so in a long chat, it may no longer see your first request.', say_zh: '所以聊得久了，它可能看不到开头的要求。'}],
       build() {
         const card = (y, cap, c, z, e, rz, re, d = 0.7) => {
           H(`<div class="r card" data-cap="${cap}" data-in="left" style="left:0;width:960px;top:${y}px;height:180px;border-color:${c};border-width:3px"></div>`);
@@ -102,7 +102,7 @@ window.EPISODE = {
     { title: ['先留回答，再放资料', 'Reserve the answer first'],
       cap: [{zh: '所以发送之前，先算输入有多少 token。', en: 'So before you send, count the tokens in your input.'},
             ['再给回答留好位置，剩下的才放资料。', 'Then reserve room for the answer. Material gets what is left.'],
-            ['资料放不下，就只挑和问题有关的段落。', 'If it does not fit, keep only the passages that matter.']],
+            {zh: '资料放不下，就只挑和问题有关的段落。', en: 'If it does not fit, keep only the passages that matter.', say_zh: '资料放不下就只挑和问题有关的段落。'}],
       build() {
         const row = (y, cap, d, z, e, v, c, big) => H(`<div class="r card" data-cap="${cap}" data-delay="${d}" data-in="left" style="left:0;right:0;top:${y}px;height:${big ? 120 : 96}px;border-color:${c};border-width:${big ? 5 : 3}px;display:flex;align-items:center;justify-content:space-between;padding:0 40px">
           <span class="h" style="font-size:${T(42, 36)}px;${big ? `color:${c}` : ''}">${T(z, e)}</span><span class="h mono" style="font-size:${big ? 56 : 46}px;color:${c}">${v}</span></div>`);
@@ -118,7 +118,7 @@ window.EPISODE = {
     { title: ['窗口大，也别随便塞', 'Bigger is not a free pass'],
       cap: [['那换个更大的窗口，就能随便塞吗？', 'So with a bigger window, can you throw everything in?'],
             ['也不行，塞得下不等于用得好。', 'No. Fitting it in does not mean using it well.'],
-            ['内容越多，模型越可能漏掉关键信息。', 'The more there is, the more likely it misses key details.']],
+            {zh: '内容越多，模型越可能漏掉关键信息。', en: 'The more there is, the more likely it misses key details.', say_zh: '内容越多模型越可能漏掉关键信息。'}],
       build() {
         const g = (x, y, n, s, key, cap, hl) => { let r = ''; for (let i = 0; i < n * n; i++) r += `<rect x="${(i % n) * s}" y="${Math.floor(i / n) * s}" width="${s - 6}" height="${s - 6}" rx="5" fill="${i === key ? '#FF8A4C' : '#3B5F9E'}"/>`;
           H(`<svg class="r" data-cap="${cap}" data-delay="0.3" data-in="zoom" ${hl ? `data-hl="${hl}"` : ''} style="left:${x}px;top:${y}px" width="${n * s}" height="${n * s}">${r}</svg>`); };
@@ -131,7 +131,7 @@ window.EPISODE = {
       } },
 
     { title: ['一张图记住上下文窗口', 'The context window in one picture'],
-      cap: [['记住，输入加输出不能超过窗口。', 'Remember: input plus output must fit in the window.'],
+      cap: [{zh: '记住，输入加输出不能超过窗口。', en: 'Remember: input plus output must fit in the window.', say_zh: '记住输入加输出不能超过窗口。'},
             ['先留出回答的位置，再挑有用的资料。', 'Reserve room for the answer, then pick useful material.']],
       build() {
         H(`<div class="r" data-cap="0" style="left:0;width:960px;top:20px;height:330px;border:6px solid var(--yel);border-radius:26px"></div>`);
@@ -143,7 +143,7 @@ window.EPISODE = {
       } },
 
     { title: ['下一课', 'Next lesson'],
-      cap: [['下一课，我们聊聊模型为什么会编答案。', 'Next lesson: why models make things up.']],
+      cap: [{zh: '下一课，我们聊聊模型为什么会编答案。', en: 'Next lesson: why models make things up.', say_zh: '下一课我们聊聊模型为什么会编答案。'}],
       build() {
         H(`<div class="r card" data-cap="0" data-in="pop" style="left:40px;right:40px;top:120px;height:560px;border-color:var(--acc);border-width:3px;text-align:center;padding-top:60px">
           <div style="font-size:34px;font-weight:800">${T('第 10 课', 'Lesson 10')}</div>
@@ -152,9 +152,9 @@ window.EPISODE = {
       } },
 
     { title: ['考考你', 'Quick quiz'],
-      cap: [{zh: '考考你，假设窗口一共 10 万 token，', en: 'Quick quiz: say the window is 100,000 tokens in total,', say_zh: '考考你，假设窗口一共十万 token，', say_en: 'Quick quiz: say the window is one hundred thousand tokens in total,'},
+      cap: [{zh: '考考你，假设窗口一共 10 万 token，', en: 'Quick quiz: say the window is 100,000 tokens in total,', say_zh: '考考你假设窗口一共十万 token，', say_en: 'Quick quiz: say the window is one hundred thousand tokens in total,'},
             {zh: '其中输入已经用掉了 8 万。', en: 'and the input already uses 80,000.', say_zh: '其中输入已经用掉了八万。', say_en: 'and the input already uses eighty thousand.'},
-            ['最多还能给回答留多少？评论区告诉我。', 'How much is left for the answer at most? Tell me below.']],
+            {zh: '最多还能给回答留多少？评论区告诉我。', en: 'How much is left for the answer at most? Tell me below.', say_zh: '最多还能给回答留多少，评论区告诉我。'}],
       build() {
         H(`<div class="r h yel" data-cap="0" style="left:0;right:0;top:20px;text-align:center;font-size:${T(50, 42)}px">${T('窗口：10 万 token（示例）', 'Window: 100,000 tokens (example)')}</div>`);
         H(`<div class="r" data-cap="0" data-delay="0.3" data-in="zoom" style="left:0;width:960px;top:115px;height:220px;border:6px solid var(--yel);border-radius:22px"></div>`);
