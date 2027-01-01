@@ -7,7 +7,7 @@ window.EPISODE = {
   scenes: [
     { title: ['刚说完名字，模型转头就忘', 'Told it my name. It forgot.'],
       cap: [['你刚告诉模型名字，它转头就忘了。', 'You just told the model your name, and it already forgot.'],
-            ['你再调一次接口，问它我叫什么，', 'You call the API again and ask for your name.'],
+            {zh: '你再调一次接口，问它我叫什么，', en: 'You call the API again and ask for your name.', say_zh: '你再调一次接口问它我叫什么，'},
             ['它说不知道，因为这次没带前面那句话。', "It doesn't know: this call left out your last message."]],
       build() {
         box(0, 10, 300, ['第 1 次请求', 'Request 1'], 'var(--blue)', 0);
@@ -82,9 +82,9 @@ window.EPISODE = {
       } },
 
     { title: ['历史太长，会有两个问题', 'Long history, two problems'],
-      cap: [{zh: '输入按 token 计费，历史也算在里面。', en: 'Input is billed by the token, and history counts too.', say_zh: '输入按token计费，历史也算在里面。'},
+      cap: [{zh: '输入按 token 计费，历史也算在里面。', en: 'Input is billed by the token, and history counts too.', say_zh: '输入按token计费、历史也算在里面。'},
             ['上下文窗口也有上限，历史不能一直加。', "The context window has a limit, so history can't grow forever."],
-            ['所以聊久了，就得删掉或总结旧消息。', 'So in a long chat, you drop or summarize old messages.']],
+            {zh: '所以聊久了，就得删掉或总结旧消息。', en: 'So in a long chat, you drop or summarize old messages.', say_zh: '所以聊得久了，就得删掉或总结旧消息。'}],
       build() {
         const seg = (x, w, y, c, t, cap, d, tc) => H(`<div class="r center" data-cap="${cap}" data-delay="${d}" data-in="left" style="left:${x}px;width:${w}px;top:${y}px;height:110px;border-radius:14px;background:${c};color:${tc || '#0E1015'};font-size:${T(34, 30)}px;font-weight:800;white-space:nowrap">${t}</div>`);
         H(`<div class="r h" data-cap="0" style="left:0;top:10px;font-size:${T(38, 36)}px">${T('一次请求的输入 token', 'Input tokens in one request')}</div>`);
@@ -122,7 +122,7 @@ window.EPISODE = {
       } },
 
     { title: ['一张图记住', 'The whole idea in one picture'],
-      cap: [['所以模型能接着聊，靠的是重新看历史。', 'So the model can keep chatting because it rereads the history.'],
+      cap: [{zh: '所以模型能接着聊，靠的是重新看历史。', en: 'So the model can keep chatting because it rereads the history.', say_zh: '所以模型能接着聊靠的是重新看历史。'},
             ['带哪些历史、带多少，由你的程序决定。', 'Which history to include, and how much, is up to your app.']],
       build() {
         [['模型', 'Model', '无状态，只看这次的输入', 'stateless, sees only this input', 'var(--blue)'],
