@@ -1,0 +1,56 @@
+{
+  "date": "2027-01-05",
+  "track": "sd",
+  "format": "drama",
+  "lesson": 7,
+  "topic_zh": "《逆袭架构师》第5集：剩下的 0.1%（可用性的几个 9）",
+  "topic_en": "The Comeback Architect, Ep. 5: The Other 0.1% (the nines of availability)",
+  "captions": {
+    "xhs": {
+      "title": "逆袭架构师05｜99.9%可用，照样断线",
+      "body": "合同保证 99.9% 可用，数据库断了，机房却说没违约。\n因为这份合同按全年算：一年有 8,760 小时，它的 0.1% 是 8.76 小时，没断满就不算违约。\n总监：数据有三份，切到另一份！\n可三份都在同一个机房，机房一断线，三份全连不上。\n所以备用的要放到另一个机房，电和网络都不共用，断线后让程序自动切过去。代价是机房费大约翻倍，还没复制过去的订单可能会丢。\n而且下单还要经过程序和支付，各自 99.9% 的话，光这两关一年还能断约 17.5 小时。（数字都是剧情里的假设）\n考考你：合同保证 99.99% 可用，按全年 365 天累计。今年已经断了 1 小时，违约了吗？A 没有，B 违约了？评论区告诉我～\n逆袭架构师第 5 集，合集里可以按顺序看。",
+      "tags": [
+        "系统设计",
+        "后端",
+        "程序员面试",
+        "碎片时间学AI工程师",
+        "逆袭架构师"
+      ]
+    },
+    "douyin": {
+      "title": "保证99.9%可用，为什么断了还不算违约？",
+      "body": "一年的 0.1% 是 8.76 小时。数据存了三份，也没能救回来。\n考考你：合同保证 99.99% 可用，按全年 365 天累计。今年已经断了 1 小时，违约了吗？A 没有，B 违约了？评论区告诉我～",
+      "tags": [
+        "系统设计",
+        "后端开发",
+        "程序员",
+        "短剧"
+      ]
+    },
+    "tiktok": {
+      "body": "The contract says 99.9% uptime. The database is down, and it's still not a breach. Three copies didn't help either.\nQuiz: A contract guarantees 99.99% availability over a 365-day year. It has been down for 1 hour this year. Is that a breach? A) No or B) Yes?",
+      "tags": [
+        "systemdesign",
+        "softwareengineering",
+        "coding",
+        "techinterview"
+      ]
+    },
+    "linkedin": {
+      "title": "99.9% uptime still allows 8.76 hours of downtime a year",
+      "body": "The database went offline mid-sale, and the host was still within its contract, which counts downtime over a full year: 8,760 hours × 0.1% = 8.76 hours a year.\nThere were three copies of the data, all in the same data center. That covers a dead machine. It doesn't cover losing the whole site.\nA second site helps if it shares no power or network with the first and failover is automatic. On paper, both are down only 0.1% × 0.1% of the time, about 32 seconds a year, before counting the time to switch.\nBut an order also needs the app and payments. At 99.9% each, those two alone still allow about 17.5 hours a year.\nThe cost: hosting roughly doubles, and orders not yet copied can be lost in a switch. (Numbers are assumptions from the story.)\nQuick quiz: A contract guarantees 99.99% availability over a 365-day year. It has been down for 1 hour this year. Is that a breach? A) No or B) Yes?",
+      "tags": [
+        "SystemDesign",
+        "SoftwareEngineering",
+        "DistributedSystems",
+        "Backend"
+      ]
+    }
+  },
+  "quiz": {
+    "q_zh": "合同保证 99.99% 可用，按全年 365 天累计。今年已经断了 1 小时，违约了吗？A 没有，B 违约了",
+    "q_en": "A contract guarantees 99.99% availability over a 365-day year. It has been down for 1 hour this year. Is that a breach? A) No or B) Yes?",
+    "answer_zh": "答案：B，违约了。8,760 小时 × 0.01% = 0.876 小时，约 53 分钟。断了 1 小时，已经超过了。很多云服务的合同按月算，签之前先看清楚。",
+    "answer_en": "Answer: B. 8,760 hours × 0.01% = 0.876 hours, about 53 minutes. One hour is already over the limit. Many cloud contracts count by the month, so check before you sign."
+  }
+}

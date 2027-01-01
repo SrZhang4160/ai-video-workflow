@@ -1,0 +1,1063 @@
+{
+ "episode": 5,
+ "title_zh": "剩下的 0.1%",
+ "title_en": "The Other 0.1%",
+ "lesson": 7,
+ "runtime_target_s": 149,
+ "budget": {
+  "live_shots": 18,
+  "live_seconds": 88,
+  "est_cost_usd": 13.76,
+  "note": "88 s x $0.14 + 18 first frames x $0.08"
+ },
+ "voices": "All dialogue is spoken on camera (Kling lip-sync, one voice per character). Narration only on cards, in the AI narrator voice.",
+ "continuity": {
+  "wardrobe": "Same outfits as ep 4; shots 1 to 16 are the same night, straight after ep 4's last shot.",
+  "axis": "kai frame LEFT, man / wang / oncall frame RIGHT in every face-off; only in shot 11 is oncall LEFT (outside the door, kai off screen).",
+  "prop": "Printed hosting contract (3). man carries her silver laptop and three plain folders into the elevator (5, 9, 10). kai carries her heels from 12, stands them on a carton in 14, puts them back on in 16. wang's microphone (13, 16). Paper cups from the backstage coffee table (15)."
+ },
+ "locations": {
+  "war_room_night": "Livestream-sale war room at night: dim room, a whole wall of monitoring screens now black, rows of engineers with headsets at long desks, cold emergency-blue light from a few laptops.",
+  "elevator_lit": "Inside a plain brushed-steel office elevator moving at night: normal white ceiling light, soft reflections on the steel walls, doors shut. No readable numbers or signs.",
+  "elevator_night": "Inside a plain brushed-steel office elevator stopped between errands at night: main light off, one small amber emergency light in the ceiling, soft reflections on the steel walls, doors shut. No readable numbers or signs.",
+  "stairwell_night": "Concrete office stairwell at night: grey steps, metal handrail, battery emergency lamps on the wall throwing long shadows. No readable signs.",
+  "backstage_night": "Backstage of a livestream studio at night: bright ring lights glowing behind a dark curtain, clothing racks, tall stacks of plain cardboard cartons, a folding table with paper coffee cups, cables on the floor, warm light against dark corners.",
+  "tech_floor_night": "Open-plan tech department late at night: most lights off, rows of empty desks, a few monitors glowing with calm green abstract graphs (no readable text), one warm desk lamp, dark city windows behind."
+ },
+ "shots": [
+  {
+   "id": 1,
+   "location": "war_room_night",
+   "shot_size": "CU",
+   "camera": "handheld, fast push-in",
+   "seconds": 5,
+   "cast": [
+    "kai"
+   ],
+   "action": "作战室，大屏全黑。铁柱（画左）举着手机，冲电话那头的海外机房客服吼。",
+   "performance": {
+    "kai": "phone pressed to her ear, free hand slaps the desk on the last word, jaw tight"
+   },
+   "dialogue": [
+    {
+     "who": "kai",
+     "zh": "合同保证 99.9%，凭什么断？",
+     "en": "You guaranteed 99.9%! Why is it down?",
+     "say_zh": "合同保证百分之九十九点九，凭什么断？",
+     "say_en": "You guaranteed ninety-nine point nine percent! Why is it down?"
+    }
+   ],
+   "narration": null,
+   "sfx": "palm hits desk, phones ringing",
+   "overlay": {
+    "kind": "card",
+    "content": {
+     "style": "alarm",
+     "lines": [
+      {
+       "zh": "20:11 · 数据库断线，一单都下不了",
+       "en": "20:11 · Database offline, no orders going in"
+      },
+      {
+       "zh": "机房合同：可用性 99.9%",
+       "en": "Hosting contract: 99.9% availability"
+      }
+     ]
+    }
+   },
+   "gen": {
+    "mode": "live",
+    "prompt_en": "Vertical 9:16 close-up, handheld, fast push-in. Dark livestream war room at night, a wall of black screens. {kai} at frame left holds a phone to her ear and shouts into it in outrage, slapping the desk. Every word is spoken clearly and completely, mouth clearly visible."
+   },
+   "purpose": "HOOK: a 99.9% guarantee, and it is down; one minute after ep 4's last shot"
+  },
+  {
+   "id": 2,
+   "location": "war_room_night",
+   "shot_size": "MCU",
+   "camera": "static",
+   "seconds": 3,
+   "cast": [
+    "kai"
+   ],
+   "action": "电话被挂断。她低头看对方发来的消息，不敢相信。",
+   "performance": {
+    "kai": "lowers the phone, reads, eyebrows shoot up, gives a short disbelieving laugh"
+   },
+   "dialogue": [
+    {
+     "who": "kai",
+     "zh": "断成这样，还不算违约？",
+     "en": "And that's not a breach?"
+    }
+   ],
+   "narration": null,
+   "sfx": "hang-up tone, message ping",
+   "overlay": {
+    "kind": "phone",
+    "content": {
+     "from": {
+      "zh": "海外机房客服",
+      "en": "Overseas host support"
+     },
+     "text": {
+      "zh": "线路故障，正在抢修。今年第一次中断，没有违反合同。",
+      "en": "Network fault, repair under way. First outage this year, so no breach of contract."
+     }
+    }
+   },
+   "gen": {
+    "mode": "live",
+    "prompt_en": "Vertical 9:16 medium close-up, static. Dark livestream war room at night, a wall of black screens. {kai} at frame left lowers her phone, reads it and speaks in disbelief. Every word is spoken clearly and completely, mouth clearly visible."
+   },
+   "purpose": "The vendor's answer raises the question of the lesson"
+  },
+  {
+   "id": 3,
+   "location": "war_room_night",
+   "shot_size": "MS",
+   "camera": "slow push-in",
+   "seconds": 7,
+   "cast": [
+    "man"
+   ],
+   "action": "小满（画右）从门口走进来，把合同翻到那一页，推到铁柱面前。",
+   "performance": {
+    "man": "lays one finger on a line of the page, looks up, flat and exact"
+   },
+   "dialogue": [
+    {
+     "who": "man",
+     "zh": "一年的 0.1%，是八个多小时。",
+     "en": "0.1% of a year is over 8 hours.",
+     "say_zh": "一年的百分之零点一，是八个多小时。",
+     "say_en": "Zero point one percent of a year is over eight hours."
+    },
+    {
+     "who": "man",
+     "zh": "没断满，就不算违约。",
+     "en": "Until then, it's no breach."
+    }
+   ],
+   "narration": null,
+   "sfx": "paper slides on desk",
+   "overlay": {
+    "kind": "calc",
+    "content": {
+     "lines": [
+      {
+       "zh": "一年 365 天 × 24 = 8,760 小时",
+       "en": "1 year: 365 × 24 = 8,760 hours"
+      },
+      {
+       "zh": "8,760 × 0.1% = 8.76 小时",
+       "en": "8,760 × 0.1% = 8.76 hours"
+      }
+     ],
+     "title": {
+      "zh": "合同允许断多久",
+      "en": "Downtime the contract allows"
+     },
+     "assumption": {
+      "zh": "假设：这份合同按全年累计计算",
+      "en": "Assumption: this contract counts the whole year"
+     }
+    }
+   },
+   "gen": {
+    "mode": "live",
+    "prompt_en": "Vertical 9:16 medium shot, slow push-in. Dark livestream war room at night, a wall of black screens. {man} at frame right slides a paper contract across a desk, puts one finger on it and explains calmly toward camera-left. Every word is spoken clearly and completely, mouth clearly visible."
+   },
+   "purpose": "REVERSAL 1 + LESSON 1: the guarantee already includes tonight"
+  },
+  {
+   "id": 4,
+   "location": "war_room_night",
+   "shot_size": "2S",
+   "camera": "whip pan",
+   "seconds": 6,
+   "cast": [
+    "kai"
+   ],
+   "action": "铁柱（画左）把合同一推，转身指向值班工程师（画右）。他敲了两下键盘，又敲两下，摇头。",
+   "performance": {
+    "kai": "snaps her fingers, sure she has it; the hand stays in the air when he answers"
+   },
+   "dialogue": [
+    {
+     "who": "kai",
+     "zh": "数据有三份，切到另一份！",
+     "en": "We keep three copies. Switch to another!"
+    },
+    {
+     "who": "oncall",
+     "zh": "切不了！三份都连不上！",
+     "en": "Can't! All three are unreachable!"
+    }
+   ],
+   "narration": null,
+   "sfx": "finger snap, fast typing",
+   "overlay": null,
+   "gen": {
+    "mode": "live",
+    "prompt_en": "Vertical 9:16 two-shot, whip pan. Dark livestream war room at night, a wall of black screens. {kai} at frame left turns and points, giving an order with total confidence; {oncall} at frame right types on a laptop, shakes his head and answers in panic. The two speak in turn. Every word is spoken clearly and completely, mouth clearly visible."
+   },
+   "purpose": "铁柱's smart mistake: copies exist, but the switch fails"
+  },
+  {
+   "id": 5,
+   "location": "elevator_lit",
+   "shot_size": "2S",
+   "camera": "static, then a sudden jolt",
+   "seconds": 4,
+   "cast": [
+    "kai",
+    "man"
+   ],
+   "action": "电梯里。铁柱（画左）正低头看王总的消息，小满（画右）抱着笔记本和三个文件夹。电梯猛地一顿，灯灭了，只剩一盏应急灯。",
+   "performance": {
+    "kai": "grabs the handrail, hits the door button three times",
+    "man": "one hand on the wall, looks up at the lamp, still"
+   },
+   "dialogue": [
+    {
+     "who": "kai",
+     "zh": "怎么偏偏现在停！",
+     "en": "Why stop now, of all times!"
+    }
+   ],
+   "narration": null,
+   "sfx": "elevator hum, hard clunk, power dies",
+   "overlay": {
+    "kind": "phone",
+    "content": {
+     "from": {
+      "zh": "王总",
+      "en": "Wang"
+     },
+     "text": {
+      "zh": "主播要走了！你们两个马上下楼，到直播间来！",
+      "en": "The streamer is leaving! Both of you, downstairs to the studio, now!"
+     }
+    }
+   },
+   "gen": {
+    "mode": "live",
+    "prompt_en": "Vertical 9:16 two-shot, static, then a sudden jolt. Inside a moving brushed-steel office elevator, normal white ceiling light. {kai} at frame left and {man} at frame right stand side by side; the car jolts to a stop and the light drops to dim amber; {kai} grabs the handrail, jabs a button and snaps in frustration. {man} holds a silver laptop with three plain folders and stays silent. Every word is spoken clearly and completely, mouth clearly visible."
+   },
+   "purpose": "New crisis with a reason to move; the two rivals are locked in"
+  },
+  {
+   "id": 6,
+   "location": "elevator_night",
+   "shot_size": "CU",
+   "camera": "slow push-in",
+   "seconds": 4,
+   "cast": [
+    "kai"
+   ],
+   "action": "物业的消息亮在铁柱脸上。",
+   "performance": {
+    "kai": "reads, then looks at the shut doors as if they had insulted her"
+   },
+   "dialogue": [
+    {
+     "who": "kai",
+     "zh": "三部电梯，怎么全停了？",
+     "en": "Three elevators, and all of them stopped?"
+    }
+   ],
+   "narration": null,
+   "sfx": "message ping, distant thud",
+   "overlay": {
+    "kind": "phone",
+    "content": {
+     "from": {
+      "zh": "大楼物业",
+      "en": "Building services"
+     },
+     "text": {
+      "zh": "直播间加灯，接到了电梯那一路，跳闸了。三部电梯都停了，马上来人开门。",
+      "en": "The studio plugged extra lights into the elevator circuit and tripped it. All 3 are out. Someone is coming."
+     }
+    }
+   },
+   "gen": {
+    "mode": "live",
+    "prompt_en": "Vertical 9:16 close-up, slow push-in. Inside a stopped brushed-steel office elevator, one small amber emergency light. {kai} at frame left, face lit by her phone, looks up at the shut doors and asks in disbelief. Every word is spoken clearly and completely, mouth clearly visible."
+   },
+   "purpose": "Plants the picture of the lesson: three of something, one cause"
+  },
+  {
+   "id": 7,
+   "location": "elevator_night",
+   "shot_size": "CU",
+   "camera": "static",
+   "seconds": 3,
+   "cast": [
+    "man"
+   ],
+   "action": "小满看着应急灯，随口一答。",
+   "performance": {
+    "man": "eyes on the lamp, then slowly turns to kai, letting it sink in"
+   },
+   "dialogue": [
+    {
+     "who": "man",
+     "zh": "三部电梯，同一路电。",
+     "en": "Three elevators, one power line."
+    }
+   ],
+   "narration": null,
+   "sfx": "low hum",
+   "overlay": null,
+   "gen": {
+    "mode": "live",
+    "prompt_en": "Vertical 9:16 close-up, static. Inside a stopped brushed-steel office elevator, one small amber emergency light. {man} at frame right looks up at the amber lamp, answers quietly, then turns her eyes toward camera-left. Every word is spoken clearly and completely, mouth clearly visible."
+   },
+   "purpose": "The key line, said about elevators"
+  },
+  {
+   "id": 8,
+   "location": "elevator_night",
+   "shot_size": "ECU",
+   "camera": "slow push-in",
+   "seconds": 4,
+   "cast": [
+    "kai"
+   ],
+   "action": "铁柱停住。手从按钮上滑下来，她自己想通了。",
+   "performance": {
+    "kai": "lips part, hand slides off the button panel, the last words almost a whisper"
+   },
+   "dialogue": [
+    {
+     "who": "kai",
+     "zh": "三份数据，同一个机房……",
+     "en": "Three copies, one data center..."
+    }
+   ],
+   "narration": null,
+   "sfx": "hum drops out, one low piano note",
+   "overlay": null,
+   "gen": {
+    "mode": "live",
+    "prompt_en": "Vertical 9:16 extreme close-up, slow push-in. Inside a stopped brushed-steel office elevator, one small amber emergency light. {kai} at frame left freezes, her eyes widen as she works something out, and she speaks slowly under her breath. Every word is spoken clearly and completely, mouth clearly visible."
+   },
+   "purpose": "REVERSAL 2: 铁柱 solves it herself"
+  },
+  {
+   "id": 9,
+   "location": "elevator_night",
+   "shot_size": "MS",
+   "camera": "slow arc",
+   "seconds": 6,
+   "cast": [
+    "man"
+   ],
+   "action": "小满蹲下，把三个文件夹并排立在地上，抽走一个；再用手一扫，三个全倒。",
+   "performance": {
+    "man": "removes one folder, the others stand; then sweeps her hand and all fall"
+   },
+   "dialogue": [
+    {
+     "who": "man",
+     "zh": "坏一台机器，还有两份。",
+     "en": "One machine dies, two copies remain."
+    },
+    {
+     "who": "man",
+     "zh": "机房断线，一份都没有。",
+     "en": "Lose the site, lose all three."
+    }
+   ],
+   "narration": null,
+   "sfx": "folders slap the floor",
+   "overlay": {
+    "kind": "calc",
+    "content": {
+     "lines": [
+      {
+       "zh": "坏 1 台机器 → 还剩 2 份，能用",
+       "en": "1 machine fails → 2 copies left, still up"
+      }
+     ],
+     "title": {
+      "zh": "3 份副本，都在海外机房",
+      "en": "3 copies, all in the overseas data center"
+     },
+     "compare": {
+      "zh": "整个机房断线 → 3 份全连不上",
+      "en": "Whole site offline → all 3 unreachable"
+     }
+    }
+   },
+   "gen": {
+    "mode": "live",
+    "prompt_en": "Vertical 9:16 medium shot, slow arc. Inside a stopped brushed-steel office elevator, one small amber emergency light. {man} at frame right crouches beside three plain folders standing upright on the floor, takes one folder away while the other two stay standing, then sweeps them over with one hand and explains calmly toward camera-left. Every word is spoken clearly and completely, mouth clearly visible."
+   },
+   "purpose": "LESSON 2: what copies protect against, and what they don't"
+  },
+  {
+   "id": 10,
+   "location": "elevator_night",
+   "shot_size": "2S",
+   "camera": "slow push-in",
+   "seconds": 5,
+   "cast": [
+    "kai",
+    "man"
+   ],
+   "action": "安静下来。两人靠着对面的轿厢壁。铁柱（画左）打量小满（画右）。",
+   "performance": {
+    "kai": "arms folded, studies her in the amber light",
+    "man": "gathers the folders, does not look up"
+   },
+   "dialogue": [
+    {
+     "who": "kai",
+     "zh": "你怎么一点都不慌？",
+     "en": "How are you so calm?"
+    },
+    {
+     "who": "man",
+     "zh": "断得更久的，我都等过。",
+     "en": "I've waited out longer ones."
+    }
+   ],
+   "narration": null,
+   "sfx": "amber lamp buzz",
+   "overlay": null,
+   "gen": {
+    "mode": "live",
+    "prompt_en": "Vertical 9:16 two-shot, slow push-in. Inside a stopped brushed-steel office elevator, one small amber emergency light. {kai} at frame left leans on the wall with folded arms, studies the other woman and asks quietly; {man} at frame right picks up plain folders and answers lightly without looking up. The two speak in turn. Every word is spoken clearly and completely, mouth clearly visible."
+   },
+   "purpose": "马甲 tension, one small step"
+  },
+  {
+   "id": 11,
+   "location": "elevator_night",
+   "shot_size": "MS",
+   "camera": "static",
+   "seconds": 5,
+   "cast": [
+    "man"
+   ],
+   "action": "电梯门被物业师傅用钥匙打开，和楼面齐平。值班工程师（画左）举着手电往里照。小满（画右）已经迈出去了。",
+   "performance": {
+    "man": "walks past the flashlight without slowing, nods toward the stairs"
+   },
+   "dialogue": [
+    {
+     "who": "oncall",
+     "zh": "门开了！电梯还不能用！",
+     "en": "It's open! The elevators are still out!"
+    },
+    {
+     "who": "man",
+     "zh": "走楼梯。楼梯不用电。",
+     "en": "Take the stairs. Stairs need no power."
+    }
+   ],
+   "narration": null,
+   "sfx": "door scrapes open, footsteps",
+   "overlay": null,
+   "gen": {
+    "mode": "live",
+    "prompt_en": "Vertical 9:16 medium shot, static. Inside a stopped brushed-steel office elevator, one small amber emergency light. The doors slide open level with the floor, opened by a building technician in grey overalls. {oncall} at frame left holds a flashlight and calls in; {man} at frame right steps out and answers calmly. The two speak in turn. Every word is spoken clearly and completely, mouth clearly visible."
+   },
+   "purpose": "The backup that doesn't share the failure, acted"
+  },
+  {
+   "id": 12,
+   "location": "stairwell_night",
+   "shot_size": "MS",
+   "camera": "handheld, leading her down",
+   "seconds": 5,
+   "cast": [
+    "kai"
+   ],
+   "action": "铁柱拎着高跟鞋，光脚往下跑，在转角猛地停住，回头。",
+   "performance": {
+    "kai": "barefoot, heels in one hand, stops dead on the landing and points the shoes at camera-right"
+   },
+   "dialogue": [
+    {
+     "who": "kai",
+     "zh": "那就再租一个机房！",
+     "en": "Then we rent a second data center!"
+    },
+    {
+     "who": "kai",
+     "zh": "电和网络，都不共用。",
+     "en": "Nothing shared: not power, not network."
+    }
+   ],
+   "narration": null,
+   "sfx": "bare feet on concrete, echo",
+   "overlay": null,
+   "gen": {
+    "mode": "live",
+    "prompt_en": "Vertical 9:16 medium shot, handheld, leading her down. Concrete office stairwell at night, battery emergency lamps on the wall. {kai}, barefoot with high heels in one hand, hurries down the steps, stops on the landing, turns toward camera-right and speaks with sudden excitement. Every word is spoken clearly and completely, mouth clearly visible."
+   },
+   "purpose": "铁柱 finds the fix; her win"
+  },
+  {
+   "id": 13,
+   "location": "backstage_night",
+   "shot_size": "MCU",
+   "camera": "handheld",
+   "seconds": 6,
+   "cast": [
+    "wang"
+   ],
+   "action": "直播间后台。王总（画右）满头大汗，领带歪着，手里还攥着话筒，嗓子哑了。",
+   "performance": {
+    "wang": "hoarse, waves the microphone, then jabs it toward the two women"
+   },
+   "dialogue": [
+    {
+     "who": "wang",
+     "zh": "我替主播唱了 21 分钟！",
+     "en": "I sang for 21 minutes to fill the stream!",
+     "say_zh": "我替主播唱了二十一分钟！",
+     "say_en": "I sang for twenty-one minutes to fill the stream!"
+    },
+    {
+     "who": "wang",
+     "zh": "以后，一秒都不许断！",
+     "en": "From now on, not one second down!"
+    }
+   ],
+   "narration": null,
+   "sfx": "applause behind curtain, order chimes return",
+   "overlay": {
+    "kind": "calc",
+    "content": {
+     "lines": [
+      {
+       "zh": "20:31 · 数据库恢复连接",
+       "en": "20:31 · Database is back"
+      },
+      {
+       "zh": "这次断了 21 分钟",
+       "en": "This outage: 21 minutes"
+      }
+     ]
+    }
+   },
+   "gen": {
+    "mode": "live",
+    "prompt_en": "Vertical 9:16 medium close-up, handheld. Livestream backstage at night, ring lights, clothing racks and stacked cardboard cartons. {wang} at frame right, sweating, tie crooked, a microphone in his hand, complains hoarsely toward camera-left and waves the microphone. Every word is spoken clearly and completely, mouth clearly visible."
+   },
+   "purpose": "Comic relief, and the reason for the impossible demand"
+  },
+  {
+   "id": 14,
+   "location": "backstage_night",
+   "shot_size": "MS",
+   "camera": "slow push-in",
+   "seconds": 5,
+   "cast": [
+    "kai"
+   ],
+   "action": "铁柱（画左）把两只高跟鞋并排放在纸箱上，拿起一只，另一只还立着。",
+   "performance": {
+    "kai": "lifts one shoe away, taps the one still standing, chin up"
+   },
+   "dialogue": [
+    {
+     "who": "kai",
+     "zh": "两个机房，一起断才算断。",
+     "en": "With two sites, both must fail."
+    },
+    {
+     "who": "kai",
+     "zh": "一年，只断 32 秒！",
+     "en": "That's 32 seconds a year!",
+     "say_zh": "一年，只断三十二秒！",
+     "say_en": "That's thirty-two seconds a year!"
+    }
+   ],
+   "narration": null,
+   "sfx": "heel set down on carton",
+   "overlay": {
+    "kind": "calc",
+    "content": {
+     "lines": [
+      {
+       "zh": "同时断：0.1% × 0.1% = 0.0001%",
+       "en": "Both down: 0.1% × 0.1% = 0.0001%"
+      },
+      {
+       "zh": "一年 3,153.6 万秒 × 0.0001% ≈ 32 秒",
+       "en": "31,536,000 s × 0.0001% ≈ 32 s a year"
+      }
+     ],
+     "assumption": {
+      "zh": "假设：两边各断各的，一断马上切过去",
+      "en": "Assumption: independent failures, instant switch"
+     }
+    }
+   },
+   "gen": {
+    "mode": "live",
+    "prompt_en": "Vertical 9:16 medium shot, slow push-in. Livestream backstage at night, ring lights, clothing racks and stacked cardboard cartons. {kai} at frame left stands a pair of high heels side by side on a cardboard carton, lifts one away and speaks with pride toward camera-right. Every word is spoken clearly and completely, mouth clearly visible."
+   },
+   "purpose": "LESSON 3 and 铁柱's triumph: a backup multiplies the failures"
+  },
+  {
+   "id": 15,
+   "location": "backstage_night",
+   "shot_size": "MS",
+   "camera": "static",
+   "seconds": 6,
+   "cast": [
+    "man"
+   ],
+   "action": "小满没反驳。她把两个纸杯挨着鞋摆成一排，再用指尖推倒一个。",
+   "performance": {
+    "man": "lines up two paper cups beside the shoe, tips one over, looks at kai, no triumph"
+   },
+   "dialogue": [
+    {
+     "who": "man",
+     "zh": "可下单，还要过程序和支付。",
+     "en": "But an order also needs our app and payments."
+    },
+    {
+     "who": "man",
+     "zh": "断一个，照样下不了单。",
+     "en": "Either one fails, no order."
+    }
+   ],
+   "narration": null,
+   "sfx": "paper cup tips over",
+   "overlay": {
+    "kind": "calc",
+    "content": {
+     "lines": [
+      {
+       "zh": "程序 99.9% × 支付 99.9% ≈ 99.8%",
+       "en": "App 99.9% × payments 99.9% ≈ 99.8%"
+      }
+     ],
+     "title": {
+      "zh": "就算数据库一秒不断",
+      "en": "Even if the database never fails"
+     },
+     "compare": {
+      "zh": "下单一年还能断约 17.5 小时",
+      "en": "Ordering can still be down ~17.5 h a year"
+     },
+     "assumption": {
+      "zh": "假设：程序和支付也各是 99.9%，各断各的",
+      "en": "Assumption: both are 99.9% and fail independently"
+     }
+    }
+   },
+   "gen": {
+    "mode": "live",
+    "prompt_en": "Vertical 9:16 medium shot, static. Livestream backstage at night, ring lights, clothing racks and stacked cardboard cartons. {man} at frame right lines up two paper cups on a cardboard carton, tips one over with a fingertip and explains evenly toward camera-left. Every word is spoken clearly and completely, mouth clearly visible."
+   },
+   "purpose": "REVERSAL 3: one link fixed, the chain still breaks"
+  },
+  {
+   "id": 16,
+   "location": "backstage_night",
+   "shot_size": "2S",
+   "camera": "static",
+   "seconds": 6,
+   "cast": [
+    "kai",
+    "wang"
+   ],
+   "action": "王总（画右）放下话筒，一脸肉疼。铁柱（画左）把鞋穿回去，站直了。",
+   "performance": {
+    "wang": "clutches the microphone to his chest like a wallet",
+    "kai": "steps back into her heels, suddenly taller, not backing down"
+   },
+   "dialogue": [
+    {
+     "who": "wang",
+     "zh": "那第二份机房钱，白花了？",
+     "en": "So the second site is wasted money?"
+    },
+    {
+     "who": "kai",
+     "zh": "不白花。先补今晚断的。",
+     "en": "No. Fix what broke tonight first."
+    }
+   ],
+   "narration": null,
+   "sfx": "heels click down",
+   "overlay": {
+    "kind": "calc",
+    "content": {
+     "lines": [
+      {
+       "zh": "一年能断：约 26 小时 → 约 17.5 小时",
+       "en": "Yearly downtime: ~26 h → ~17.5 h"
+      }
+     ],
+     "title": {
+      "zh": "下单要过三关：程序、支付、数据库",
+      "en": "An order needs: app, payments, database"
+     },
+     "compare": {
+      "zh": "代价：机房费约翻倍",
+      "en": "Cost: hosting roughly doubles"
+     },
+     "assumption": {
+      "zh": "假设：三关各 99.9%；加机房后，数据库几乎不断",
+      "en": "Assumption: 99.9% each; with 2 sites the DB almost never fails"
+     }
+    }
+   },
+   "gen": {
+    "mode": "live",
+    "prompt_en": "Vertical 9:16 two-shot, static. Livestream backstage at night, ring lights, clothing racks and stacked cardboard cartons. {wang} at frame right clutches a microphone to his chest and asks anxiously; {kai} at frame left steps into her high heels, straightens up and answers firmly. The two speak in turn. Every word is spoken clearly and completely, mouth clearly visible."
+   },
+   "purpose": "The decision, with its price: 铁柱 defends a realistic target"
+  },
+  {
+   "id": 17,
+   "location": null,
+   "shot_size": "CARD",
+   "camera": "static",
+   "seconds": 2,
+   "cast": [],
+   "action": "黑场字卡。",
+   "performance": {},
+   "dialogue": [],
+   "narration": {
+    "zh": "两周后，第二个机房上线。",
+    "en": "Two weeks later. The second site goes live."
+   },
+   "sfx": "clock tick",
+   "overlay": {
+    "kind": "card",
+    "content": {
+     "zh": "两周后 · 第二个机房上线",
+     "en": "TWO WEEKS LATER",
+     "sub": {
+      "zh": "一边断线，程序自动切到另一边",
+      "en": "The second site is live, with automatic failover"
+     }
+    }
+   },
+   "gen": {
+    "mode": "card",
+    "prompt_en": null
+   },
+   "purpose": "Time card: the fix exists and switches by itself"
+  },
+  {
+   "id": 18,
+   "location": "tech_floor_night",
+   "shot_size": "MS",
+   "camera": "handheld, whip pan",
+   "seconds": 5,
+   "cast": [
+    "kai"
+   ],
+   "action": "技术部。屏幕一片绿。值班工程师（画右）举着响个不停的客服电话站起来；铁柱（画左）看看绿屏，又看看他。",
+   "performance": {
+    "kai": "looks from the green screens to the phone and back, smile fading"
+   },
+   "dialogue": [
+    {
+     "who": "oncall",
+     "zh": "两个机房都正常！",
+     "en": "Both sites are healthy!"
+    },
+    {
+     "who": "oncall",
+     "zh": "可好多买家打不开首页！",
+     "en": "But lots of buyers can't open the homepage!"
+    }
+   ],
+   "narration": null,
+   "sfx": "phones ringing one after another",
+   "overlay": {
+    "kind": "card",
+    "content": {
+     "style": "alarm",
+     "lines": [
+      {
+       "zh": "客服电话被打爆：好多买家打不开首页",
+       "en": "Support flooded: many buyers can't open the homepage"
+      }
+     ]
+    }
+   },
+   "gen": {
+    "mode": "live",
+    "prompt_en": "Vertical 9:16 medium shot, handheld, whip pan. Open-plan tech office late at night, a few monitors with calm green abstract graphs (no readable text). {oncall} at frame right stands up with a ringing desk phone in his hand and reports, confused and alarmed; {kai} at frame left looks at the green monitors, her smile fading, silent. Every word is spoken clearly and completely, mouth clearly visible."
+   },
+   "purpose": "CLIFFHANGER part 1: everything is up, and nobody can get in"
+  },
+  {
+   "id": 19,
+   "location": "tech_floor_night",
+   "shot_size": "CU",
+   "camera": "slow push-in",
+   "seconds": 3,
+   "cast": [
+    "man"
+   ],
+   "action": "小满盯着屏幕上那条平得不正常的线，慢慢摘下耳机。",
+   "performance": {
+    "man": "takes off her headphones, eyes narrow, half a second of silence first"
+   },
+   "dialogue": [
+    {
+     "who": "man",
+     "zh": "请求，根本没到我们这儿。",
+     "en": "Their requests never reached us."
+    }
+   ],
+   "narration": null,
+   "sfx": "ringing cuts to silence",
+   "overlay": null,
+   "gen": {
+    "mode": "live",
+    "prompt_en": "Vertical 9:16 close-up, slow push-in. Open-plan tech office late at night, a few monitors with calm green abstract graphs (no readable text). {man} at frame right, green monitor light on her face, slowly takes off her headphones and speaks quietly, eyes fixed on the screen. Every word is spoken clearly and completely, mouth clearly visible."
+   },
+   "purpose": "CLIFFHANGER part 2 → lesson 8 (DNS, TCP, HTTP)"
+  },
+  {
+   "id": 20,
+   "location": null,
+   "shot_size": "CARD",
+   "camera": "static",
+   "seconds": 3,
+   "cast": [],
+   "action": "下集预告卡。",
+   "performance": {},
+   "dialogue": [],
+   "narration": {
+    "zh": "下集：打不开的首页。",
+    "en": "Next: Page Won't Open."
+   },
+   "sfx": "sting",
+   "overlay": {
+    "kind": "card",
+    "content": {
+     "zh": "下集 ·《打不开的首页》",
+     "en": "Next · Page Won't Open",
+     "sub": {
+      "zh": "输入网址到看到页面，中间要过几关？",
+      "en": "What happens between typing a URL and seeing the page?"
+     }
+    }
+   },
+   "gen": {
+    "mode": "card",
+    "prompt_en": null
+   },
+   "purpose": "下集预告 (lesson 8: DNS, TCP, HTTP)"
+  },
+  {
+   "id": 21,
+   "location": null,
+   "shot_size": "CARD",
+   "camera": "static",
+   "seconds": 43,
+   "cast": [],
+   "action": "一张图总结，步骤随旁白逐条出现（可收藏）。",
+   "performance": {},
+   "dialogue": [],
+   "narration": [
+    {
+     "zh": "可用性，是一年里能正常用的时间占比。",
+     "en": "Availability: the share of the year a system works."
+    },
+    {
+     "zh": "99.9%，一年也能断八个多小时。",
+     "en": "99.9% still allows over 8 hours down a year.",
+     "say_zh": "百分之九十九点九，一年也能断八个多小时。",
+     "say_en": "Ninety-nine point nine percent still allows over eight hours down a year."
+    },
+    {
+     "zh": "每多一个 9，能断的时间就缩到十分之一。",
+     "en": "Each extra 9 cuts that to a tenth.",
+     "say_zh": "每多一个九，能断的时间就缩到十分之一。",
+     "say_en": "Each extra nine cuts that to a tenth."
+    },
+    {
+     "zh": "下单要过程序、支付和数据库，",
+     "en": "An order needs the app, payments and database."
+    },
+    {
+     "zh": "断一个就下不了单，所以要相乘。",
+     "en": "Any one down stops it, so multiply them."
+    },
+    {
+     "zh": "三个 99.9% 相乘，",
+     "en": "Three at 99.9%, multiplied,",
+     "say_zh": "三个百分之九十九点九相乘，",
+     "say_en": "Three at ninety-nine point nine percent, multiplied,"
+    },
+    {
+     "zh": "只剩 99.7%。",
+     "en": "leave only 99.7%.",
+     "say_zh": "只剩百分之九十九点七。",
+     "say_en": "leave only ninety-nine point seven percent."
+    },
+    {
+     "zh": "想断得更少，就加一个备用机房。",
+     "en": "To cut downtime, add a standby data center."
+    },
+    {
+     "zh": "但它不能共用电和网络，",
+     "en": "But it can't share power or network,"
+    },
+    {
+     "zh": "不然一出事，两边会一起断。",
+     "en": "or one fault takes out both."
+    },
+    {
+     "zh": "切换也要自动，等人来切就太慢了。",
+     "en": "Switch automatically; people are too slow."
+    },
+    {
+     "zh": "代价是，机房费大约要翻倍，",
+     "en": "The cost: hosting roughly doubles,"
+    },
+    {
+     "zh": "还没复制过去的订单，可能会丢。",
+     "en": "and orders not yet copied may be lost."
+    },
+    {
+     "zh": "所以先算能断多久，再决定花多少钱。",
+     "en": "So work out the downtime first, then the budget."
+    }
+   ],
+   "sfx": "camera shutter",
+   "overlay": {
+    "kind": "card",
+    "content": {
+     "title": {
+      "zh": "一年能断 =（1 − 可用性）× 8,760 小时",
+      "en": "Downtime a year = (1 − availability) × 8,760 h"
+     },
+     "steps": [
+      {
+       "zh": "① 99.9% ≈ 8.76 小时，99.99% ≈ 53 分钟",
+       "en": "1. 99.9% ≈ 8.76 h, 99.99% ≈ 53 min"
+      },
+      {
+       "zh": "② 缺一不可的要相乘：程序 × 支付 × 数据库，各 99.9% → 约 99.7%，一年约 26 小时",
+       "en": "2. Needed together → multiply: app × payments × DB at 99.9% each ≈ 99.7%, ~26 h a year"
+      },
+      {
+       "zh": "③ 加备用机房：两边同时断才算断，0.1% × 0.1% = 0.0001%，一年约 32 秒",
+       "en": "3. Standby site: down only if both fail, 0.1% × 0.1% = 0.0001%, ~32 s a year"
+      },
+      {
+       "zh": "④ 两个前提：电和网络不共用；断线后程序自动切换",
+       "en": "4. Two conditions: no shared power or network; automatic failover"
+      },
+      {
+       "zh": "⑤ 代价：机房费约翻倍，没复制完的订单可能丢",
+       "en": "5. Cost: ~2× hosting; uncopied orders may be lost"
+      }
+     ],
+     "footnote": {
+      "zh": "假设：一年 365 天；各部分、两个机房都各断各的；切换不花时间",
+      "en": "Assumes 365 days; all parts and both sites fail independently; instant switching"
+     }
+    }
+   },
+   "gen": {
+    "mode": "card",
+    "prompt_en": null
+   },
+   "purpose": "THE LESSON, narrated step by step",
+   "step_cap": {
+    "0": 1,
+    "1": 3,
+    "2": 7,
+    "3": 8,
+    "4": 11
+   }
+  },
+  {
+   "id": 22,
+   "location": null,
+   "shot_size": "CARD",
+   "camera": "static",
+   "seconds": 13,
+   "cast": [],
+   "action": "考考你卡（用步骤卡画，同第 4 集）。",
+   "performance": {},
+   "dialogue": [],
+   "narration": [
+    {
+     "zh": "考考你：合同保证可用性 99.99%，",
+     "en": "Quick quiz: a contract guarantees 99.99%,",
+     "say_zh": "考考你：合同保证可用性，百分之九十九点九九，",
+     "say_en": "Quick quiz: a contract guarantees ninety-nine point nine nine percent,"
+    },
+    {
+     "zh": "按全年算，今年已经断了一小时。",
+     "en": "counted yearly. It's been down 1 hour so far.",
+     "say_en": "counted yearly. It's been down one hour so far."
+    },
+    {
+     "zh": "违约了吗？",
+     "en": "Is that a breach?"
+    },
+    {
+     "zh": "A 没有，B 违约了？评论区告诉我。",
+     "en": "A: no, or B: yes? Tell me in the comments.",
+     "say_zh": "A，没有；B，违约了？评论区告诉我。"
+    }
+   ],
+   "sfx": "quiz chime",
+   "overlay": {
+    "kind": "card",
+    "content": {
+     "title": {
+      "zh": "考考你",
+      "en": "Quick quiz"
+     },
+     "steps": [
+      {
+       "zh": "合同保证 99.99% 可用，按全年 365 天累计",
+       "en": "A contract guarantees 99.99% availability over a 365-day year"
+      },
+      {
+       "zh": "今年已经断了 1 小时，违约了吗？",
+       "en": "It has been down for 1 hour this year. Is that a breach?"
+      },
+      {
+       "zh": "A · 没有",
+       "en": "A · No"
+      },
+      {
+       "zh": "B · 违约了",
+       "en": "B · Yes"
+      }
+     ],
+     "footnote": {
+      "zh": "答案评论区见",
+      "en": "Answer in the comments"
+     }
+    }
+   },
+   "gen": {
+    "mode": "card",
+    "prompt_en": null
+   },
+   "purpose": "考考你 quiz",
+   "step_cap": {
+    "0": 0,
+    "1": 1,
+    "2": 3,
+    "3": 3
+   }
+  }
+ ]
+}
