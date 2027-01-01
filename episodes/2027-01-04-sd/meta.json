@@ -1,0 +1,56 @@
+{
+  "date": "2027-01-04",
+  "track": "sd",
+  "format": "drama",
+  "lesson": 6,
+  "topic_zh": "《逆袭架构师》第4集：又快又堵（延迟和吞吐量）",
+  "topic_en": "The Comeback Architect, Ep. 4: Fast but jammed (latency vs throughput)",
+  "captions": {
+    "xhs": {
+      "title": "逆袭架构师04｜一单0.1秒却要排9分钟",
+      "body": "处理一单只要 0.1 秒，买家为什么要等 9 分钟？\n因为程序同时只处理 10 单，每秒只能做完 100 单，可每秒涌进来 1,000 单，剩下的全在排队。\n总监：那就让每单再快一倍。\n实习生：快一倍，每秒也才 200 单。\n一单要多久，叫延迟；一秒能做完多少单，叫吞吐量。\n这次的解法是同时多做几单，再把 10 单攒成一批写。每单最多慢 0.01 秒，队伍却清空了。代价是一批写失败，10 单要一起重试。（数字都是剧情里的假设）\n考考你：处理一单要 0.2 秒，程序同时处理 20 单。每秒稳定来 150 单，队伍会越排越长吗？A 不会，B 会？评论区告诉我～\n逆袭架构师第 4 集，合集里可以按顺序看。",
+      "tags": [
+        "系统设计",
+        "后端",
+        "程序员面试",
+        "碎片时间学AI工程师",
+        "逆袭架构师"
+      ]
+    },
+    "douyin": {
+      "title": "一单只要0.1秒，为什么要排9分钟？",
+      "body": "每单都很快，队伍却越排越长。让每单慢一点点，反而不堵了。\n考考你：处理一单要 0.2 秒，程序同时处理 20 单。每秒稳定来 150 单，队伍会越排越长吗？A 不会，B 会？评论区告诉我～",
+      "tags": [
+        "系统设计",
+        "后端开发",
+        "程序员",
+        "短剧"
+      ]
+    },
+    "tiktok": {
+      "body": "Each order takes 0.1 seconds. Buyers still wait 9 minutes. The fix makes every order slightly slower.\nQuiz: One order takes 0.2 s of work, and the service handles 20 at a time. A steady 150 orders arrive per second. Does the queue keep growing? A) No or B) Yes?",
+      "tags": [
+        "systemdesign",
+        "softwareengineering",
+        "coding",
+        "techinterview"
+      ]
+    },
+    "linkedin": {
+      "title": "Each order took 0.1 seconds. Buyers still waited 9 minutes.",
+      "body": "The dashboard showed 0.1 s per order, but it only timed the work and left out the queue.\nThe service handled 10 orders at a time: 10 ÷ 0.1 s = 100 per second. With 1,000 arriving per second, 54,000 were stuck after one minute, a 9-minute wait.\nTwice as fast per order would only give 200 per second. And the 0.1 s was one overseas round trip, so it couldn't shrink much anyway.\nWhat worked was more orders at once, up to the database's 50-connection limit, and 10 orders per trip: 50 × 10 ÷ 0.1 s = 5,000 per second. The cost: each order waits up to 10 ms for its batch to fill, and a failed batch means retrying all 10. (All numbers are assumptions from the story.)\nQuick quiz: One order takes 0.2 s of work, and the service handles 20 at a time. A steady 150 orders arrive per second. Does the queue keep growing? A) No or B) Yes?",
+      "tags": [
+        "SystemDesign",
+        "SoftwareEngineering",
+        "DistributedSystems",
+        "Backend"
+      ]
+    }
+  },
+  "quiz": {
+    "q_zh": "处理一单要 0.2 秒，程序同时处理 20 单。每秒稳定来 150 单，队伍会越排越长吗？A 不会，B 会",
+    "q_en": "One order takes 0.2 s of work, and the service handles 20 at a time. A steady 150 orders arrive per second. Does the queue keep growing? A) No or B) Yes?",
+    "answer_zh": "答案：B，会。吞吐量 = 20 单 ÷ 0.2 秒 = 每秒 100 单，可每秒来 150 单，每秒就多欠 50 单，队伍会越排越长。每单只要 0.2 秒，也挡不住排队。",
+    "answer_en": "Answer: B. Throughput = 20 ÷ 0.2 s = 100 orders per second, but 150 arrive, so 50 more get stuck every second. 0.2 s per order doesn't prevent a queue."
+  }
+}
