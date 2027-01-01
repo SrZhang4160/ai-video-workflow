@@ -1,0 +1,56 @@
+{
+  "date": "2027-01-08",
+  "track": "sd",
+  "format": "drama",
+  "lesson": 10,
+  "topic_zh": "《逆袭架构师》第8集：认不出的订单（四层和七层负载均衡）",
+  "topic_en": "The Comeback Architect, Ep. 8: Which One's an Order? (Layer 4 vs Layer 7 Load Balancing)",
+  "captions": {
+    "xhs": {
+      "title": "逆袭架构师08｜付钱的排在闲逛后面",
+      "body": "秒杀开始了，要付钱的买家，却排在逛首页的人后面。总监想留三台服务器只接下单，可负载均衡认不出哪个请求是下单。\n因为它是四层的，只看得到地址和端口。它不打开请求，直接转发，所以很快，但看不到内容。\n换成七层，它会打开请求，看到网址是 /order，就分给那三台专用机器。\n代价有两个：请求是加密的，所以证书和私钥也要给它一份；每个请求都要解密再读一遍，所以更费机器，一台很快就满了。\n最后的办法是两种一起用：四层放在最前面，只管把请求分开；后面放两台七层，负责打开来看。\n考考你：图片和网页用同一个地址、同一个端口，图片的网址都以 /img 开头。想让图片的请求单独走两台机器，负载均衡该用哪种？A 四层，B 七层？评论区告诉我～\n逆袭架构师第 8 集，合集里可以按顺序看。",
+      "tags": [
+        "系统设计",
+        "后端",
+        "程序员面试",
+        "碎片时间学AI工程师",
+        "逆袭架构师"
+      ]
+    },
+    "douyin": {
+      "title": "付钱的买家，为什么排在闲逛的后面？",
+      "body": "想留三台服务器只接下单，可负载均衡认不出哪个是下单。四层只看地址和端口，七层才会打开请求来看。\n考考你：图片和网页用同一个地址、同一个端口，图片的网址都以 /img 开头。想让图片的请求单独走两台机器，负载均衡该用哪种？A 四层，B 七层？评论区告诉我～",
+      "tags": [
+        "系统设计",
+        "后端开发",
+        "程序员",
+        "短剧"
+      ]
+    },
+    "tiktok": {
+      "body": "Flash sale. Buyers with money in hand are stuck behind people just browsing, and the load balancer can't tell them apart.\nQuiz: Images and pages share one address and one port; image URLs start with /img. You want image requests on two servers of their own. Which load balancer? A) Layer 4 or B) Layer 7?",
+      "tags": [
+        "systemdesign",
+        "softwareengineering",
+        "coding",
+        "techinterview"
+      ]
+    },
+    "linkedin": {
+      "title": "Paying customers were stuck behind people browsing. The load balancer couldn't tell them apart.",
+      "body": "The team wanted three servers reserved for orders. But their load balancer worked at layer 4: it saw an address and a port, nothing else.\nA separate port for orders would have worked, if buyers didn't already have the old page open.\nSo they moved to layer 7. It opens each request, reads the URL, and sends /order to its own servers.\nThat has a price. Traffic is encrypted, so the balancer needs the certificate and private key. And decrypting and reading every request takes far more CPU than forwarding it. One machine filled up in minutes.\nThe fix was to use both: layer 4 in front to spread connections, several layer 7 balancers behind it to read and route. (The setup and numbers are from the story.)\nQuick quiz: Images and pages share one address and one port; image URLs start with /img. You want image requests on two servers of their own. Which load balancer? A) Layer 4 or B) Layer 7?",
+      "tags": [
+        "SystemDesign",
+        "SoftwareEngineering",
+        "DistributedSystems",
+        "Backend"
+      ]
+    }
+  },
+  "quiz": {
+    "q_zh": "图片和网页用同一个地址、同一个端口，图片的网址都以 /img 开头。想让图片的请求单独走两台机器，负载均衡该用哪种？A 四层，B 七层",
+    "q_en": "Images and pages share one address and one port; image URLs start with /img. You want image requests on two servers of their own. Which load balancer? A) Layer 4 or B) Layer 7?",
+    "answer_zh": "答案：B，七层。图片和网页的地址、端口都一样，只有网址不同。四层看不到网址，七层打开请求才看得到 /img。",
+    "answer_en": "Answer: B, layer 7. Images and pages share the same address and port; only the URL differs. Layer 4 can't see the URL. Layer 7 opens the request and can read /img."
+  }
+}
