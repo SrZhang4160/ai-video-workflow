@@ -1,0 +1,56 @@
+{
+  "date": "2027-01-09",
+  "track": "sd",
+  "format": "drama",
+  "lesson": 11,
+  "topic_zh": "《逆袭架构师》第9集：没人看门（反向代理和 API 网关）",
+  "topic_en": "The Comeback Architect, Ep. 9: No One at the Door (Reverse Proxy and API Gateway)",
+  "captions": {
+    "xhs": {
+      "title": "逆袭架构师09｜没登录也能抢走三百单",
+      "body": "有人没登录，就抢走了三百单。因为他没开页面，直接把请求发给了下单的程序，而写程序的人以为页面已经查过登录了。\n补好下单，他又去领券，领券的程序也忘了查。网站有十二个程序，靠每个人自己记得，总会有人漏。\n所以把检查放到门口：所有请求都先经过反向代理，它替服务器收请求，再转给后面。在它上面统一查登录、限流、按网址转发，就是 API 网关。\n有两点要注意：规则要默认都查，公开的页面单独放行；服务器只收网关来的请求，不然别人会绕过去。\n代价是每个请求多走一站，而且网关一坏、或者规则写错，全站都受影响。所以至少放两台，改规则也一台一台来。\n考考你：新加了一个查积分的程序，写的人忘了查登录。网关默认都查登录，只放行首页、商品页和登录页；服务器只收网关来的请求。没登录的人，能查到积分吗？A 能，B 不能？评论区告诉我～\n逆袭架构师第 9 集，合集里可以按顺序看。",
+      "tags": [
+        "系统设计",
+        "后端",
+        "程序员面试",
+        "碎片时间学AI工程师",
+        "逆袭架构师"
+      ]
+    },
+    "douyin": {
+      "title": "没登录，怎么也能抢走三百单？",
+      "body": "十二个程序各查各的登录，总有一个会忘。把检查放到门口统一做，就是 API 网关。\n考考你：新加了一个查积分的程序，写的人忘了查登录。网关默认都查登录，只放行首页、商品页和登录页；服务器只收网关来的请求。没登录的人，能查到积分吗？A 能，B 不能？评论区告诉我～",
+      "tags": [
+        "系统设计",
+        "后端开发",
+        "程序员",
+        "短剧"
+      ]
+    },
+    "tiktok": {
+      "body": "Someone placed 300 orders without ever logging in. The director wants to know who forgot the check. Then she finds out she forgot one too.\nQuiz: A new program shows your points, but its author forgot the login check. The gateway checks logins on everything except home, product and login pages, and servers accept only the gateway's requests. Can someone who isn't logged in see points? A) Yes or B) No?",
+      "tags": [
+        "systemdesign",
+        "softwareengineering",
+        "coding",
+        "techinterview"
+      ]
+    },
+    "linkedin": {
+      "title": "Someone placed 300 orders without logging in. The page checked. The code behind it didn't.",
+      "body": "The author of the order code assumed the page had already checked the login. But anyone can skip the page and send the request directly.\nThey fixed it, and the same person moved on to coupons. Same gap, different author. With twelve programs each checking logins on their own, someone will forget.\nSo they moved the check to a place every request already passes through: the reverse proxy, which takes requests on behalf of the servers and passes them on. Add login checks, rate limits and routing by URL, and you have an API gateway.\nTwo things make it work. Check by default and list the public pages as exceptions, so new programs are covered. And let servers accept requests only from the gateway, or people will go around it.\nIt has a price: one more stop for every request, and a single bad rule affects the whole site. Run at least two, and change them one at a time. (The setup is from the story.)\nQuick quiz: A new program shows your points, but its author forgot the login check. The gateway checks logins on everything except home, product and login pages, and servers accept only the gateway's requests. Can someone who isn't logged in see points? A) Yes or B) No?",
+      "tags": [
+        "SystemDesign",
+        "SoftwareEngineering",
+        "DistributedSystems",
+        "Backend"
+      ]
+    }
+  },
+  "quiz": {
+    "q_zh": "新加了一个查积分的程序，写的人忘了查登录。网关默认都查登录，只放行首页、商品页和登录页；服务器只收网关来的请求。没登录的人，能查到积分吗？A 能，B 不能",
+    "q_en": "A new program shows your points, but its author forgot the login check. The gateway checks logins on everything except home, product and login pages, and servers accept only the gateway's requests. Can someone who isn't logged in see points? A) Yes or B) No?",
+    "answer_zh": "答案：B，不能。查积分不在放行名单里，所以网关会先查登录，没登录就退回。服务器只收网关来的请求，想绕过去也不行。不过程序自己最好也补上检查，多一层保险。",
+    "answer_en": "Answer: B, no. The points page isn't on the public list, so the gateway checks the login first and turns the request away. Servers accept only the gateway's requests, so going around it fails too. The program should still add its own check as a second layer."
+  }
+}

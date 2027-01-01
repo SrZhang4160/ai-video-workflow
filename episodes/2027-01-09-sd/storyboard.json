@@ -1,0 +1,1116 @@
+{
+ "episode": 9,
+ "title_zh": "没人看门",
+ "title_en": "No One at the Door",
+ "lesson": 11,
+ "runtime_target_s": 145,
+ "budget": {
+  "live_shots": 18,
+  "live_seconds": 88,
+  "est_cost_usd": 13.76,
+  "note": "88 s x $0.14 + 18 first frames x $0.08"
+ },
+ "voices": "All dialogue is spoken on camera (Kling lip-sync, one voice per character). Narration only on cards, in the AI narrator voice.",
+ "continuity": {
+  "wardrobe": "Same outfits as ep 8; same night, one minute after ep 8's last shot.",
+  "axis": "kai frame LEFT, man / wang / oncall frame RIGHT in every face-off.",
+  "prop": "man's silver laptop: open in front of her on the war-room desk (7, 8, 9, 12, 15), open on her tech-floor desk (18). A separate black laptop on the war-room desk is the one kai types on (10, 13)."
+ },
+ "locations": {
+  "tech_floor_night": "Open-plan tech department late at night: most lights off, rows of empty desks, a few monitors glowing with calm green abstract graphs (no readable text), one warm desk lamp, a large glass partition, dark city windows behind.",
+  "war_room_night": "Livestream-sale war room at night: dim room, a whole wall of monitoring screens with calm blue-green abstract graphs (no readable text or numbers), one long desk with monitors and laptops, soft cool light.",
+  "rooftop_night": "Office rooftop terrace at night: metal railing, blurred city lights far below, one small warm wall lamp, light wind. No readable signs."
+ },
+ "shots": [
+  {
+   "id": 1,
+   "location": "tech_floor_night",
+   "shot_size": "CU",
+   "camera": "fast push-in",
+   "seconds": 3,
+   "cast": [
+    "wang"
+   ],
+   "action": "技术部。王总（画右）站在工位中间，举着手机，不敢相信。",
+   "performance": {
+    "wang": "holds up his phone, stunned and furious"
+   },
+   "dialogue": [
+    {
+     "who": "wang",
+     "zh": "没登录，也能抢走三百单？",
+     "en": "300 orders, and never logged in?",
+     "say_en": "Three hundred orders, and never logged in?"
+    }
+   ],
+   "narration": null,
+   "sfx": "one alarm beep",
+   "overlay": {
+    "kind": "card",
+    "content": {
+     "style": "alarm",
+     "lines": [
+      {
+       "zh": "00:31 · 有人不开页面，直接把请求发给下单的程序",
+       "en": "00:31 · Someone skipped the page and called the order code directly"
+      }
+     ]
+    }
+   },
+   "gen": {
+    "mode": "live",
+    "prompt_en": "Vertical 9:16 close-up, fast push-in. Open-plan tech office late at night, a few monitors with calm green abstract graphs (no readable text). {wang} stands at frame right among the desks, holding up his phone with the screen facing himself, and asks in furious disbelief. Every word is spoken clearly and completely, mouth clearly visible."
+   },
+   "purpose": "HOOK: the crisis of ep 8 in one sentence anyone understands"
+  },
+  {
+   "id": 2,
+   "location": "tech_floor_night",
+   "shot_size": "2S",
+   "camera": "static",
+   "seconds": 6,
+   "cast": [
+    "kai"
+   ],
+   "action": "铁柱（画左）站在值班工程师桌边，抱着胳膊，厉声质问。值班工程师（画右）坐在电脑前，抬头看她，声音越来越小。",
+   "performance": {
+    "kai": "arms crossed, sharp, for everyone to hear",
+    "oncall": "shrinks into his chair, voice fading"
+   },
+   "dialogue": [
+    {
+     "who": "kai",
+     "zh": "下单的程序，谁写的？",
+     "en": "Who wrote the order code?"
+    },
+    {
+     "who": "oncall",
+     "zh": "我写的，我以为页面查过了。",
+     "en": "I did. I thought the page checked it."
+    }
+   ],
+   "narration": null,
+   "sfx": "room goes silent",
+   "overlay": {
+    "kind": "calc",
+    "content": {
+     "lines": [
+      {
+       "zh": "他不开页面，直接发请求",
+       "en": "He skips the page and sends requests"
+      },
+      {
+       "zh": "下单的程序没查，照收",
+       "en": "The order code doesn't check. It accepts"
+      }
+     ],
+     "title": {
+      "zh": "页面会查：没登录，就不让点下单",
+      "en": "The page checks: no login, no Buy button"
+     }
+    }
+   },
+   "gen": {
+    "mode": "live",
+    "prompt_en": "Vertical 9:16 two-shot, static. Open-plan tech office late at night, a few monitors with calm green abstract graphs (no readable text). {kai} stands at frame left beside a desk with her arms crossed and demands an answer sharply; {oncall} sits at the desk at frame right, looks up at her and answers in a shrinking voice. The two speak in turn. Every word is spoken clearly and completely, mouth clearly visible."
+   },
+   "purpose": "Public blame; the real, common mistake (trusting the page)"
+  },
+  {
+   "id": 3,
+   "location": "tech_floor_night",
+   "shot_size": "CU",
+   "camera": "static",
+   "seconds": 3,
+   "cast": [
+    "kai"
+   ],
+   "action": "铁柱（画左）抱着胳膊，下巴一抬，下命令。",
+   "performance": {
+    "kai": "chin up, contemptuous, quick"
+   },
+   "dialogue": [
+    {
+     "who": "kai",
+     "zh": "程序自己也得查，马上补！",
+     "en": "The code must check too. Fix it now!"
+    }
+   ],
+   "narration": null,
+   "sfx": "keyboard clatter",
+   "overlay": {
+    "kind": "calc",
+    "content": {
+     "lines": [
+      {
+       "zh": "没登录 → 不收",
+       "en": "Not logged in → rejected"
+      }
+     ],
+     "title": {
+      "zh": "下单的程序，补上登录检查",
+      "en": "Add a login check to the order code"
+     }
+    }
+   },
+   "gen": {
+    "mode": "live",
+    "prompt_en": "Vertical 9:16 close-up, static. Open-plan tech office late at night, a few monitors with calm green abstract graphs (no readable text). {kai} stands at frame left with her arms crossed, lifts her chin and gives an order toward camera-right. Every word is spoken clearly and completely, mouth clearly visible."
+   },
+   "purpose": "铁柱 is right about the rule, and proud of it"
+  },
+  {
+   "id": 4,
+   "location": "tech_floor_night",
+   "shot_size": "MS",
+   "camera": "handheld",
+   "seconds": 4,
+   "cast": [],
+   "action": "值班工程师坐在电脑前，刚松一口气，又猛地凑近屏幕。",
+   "performance": {
+    "oncall": "relief, then lunges toward the monitor"
+   },
+   "dialogue": [
+    {
+     "who": "oncall",
+     "zh": "补上了！他又去领券了！",
+     "en": "Fixed! Now he's taking coupons!"
+    }
+   ],
+   "narration": null,
+   "sfx": "alarm beep returns",
+   "overlay": {
+    "kind": "card",
+    "content": {
+     "style": "alarm",
+     "lines": [
+      {
+       "zh": "00:38 · 还是没登录，又领走 500 张优惠券",
+       "en": "00:38 · Still no login, and 500 coupons are gone"
+      }
+     ]
+    }
+   },
+   "gen": {
+    "mode": "live",
+    "prompt_en": "Vertical 9:16 medium shot, handheld. Open-plan tech office late at night, a few monitors with calm green abstract graphs (no readable text). {oncall} sits at a desk facing his monitor, breathes out in relief, then leans in close to the monitor and calls out in alarm. Every word is spoken clearly and completely, mouth clearly visible."
+   },
+   "purpose": "REVERSAL 1: fixing one program only moves the hole"
+  },
+  {
+   "id": 5,
+   "location": "tech_floor_night",
+   "shot_size": "2S",
+   "camera": "slow push-in",
+   "seconds": 5,
+   "cast": [
+    "kai"
+   ],
+   "action": "铁柱（画左）站在桌边，一手撑着桌面追问。值班工程师（画右）坐在电脑前，看了看屏幕，又小心地看向她。",
+   "performance": {
+    "kai": "one hand on the desk, louder than before",
+    "oncall": "reads the screen, swallows, looks up at her"
+   },
+   "dialogue": [
+    {
+     "who": "kai",
+     "zh": "领券的，又是谁写的？",
+     "en": "And who wrote the coupon code?"
+    },
+    {
+     "who": "oncall",
+     "zh": "铁总，是您写的。",
+     "en": "You did, ma'am."
+    }
+   ],
+   "narration": null,
+   "sfx": "alarm cuts to dead silence",
+   "overlay": null,
+   "gen": {
+    "mode": "live",
+    "prompt_en": "Vertical 9:16 two-shot, slow push-in. Open-plan tech office late at night, a few monitors with calm green abstract graphs (no readable text). {kai} stands at frame left with one hand on the desk and demands an answer loudly; {oncall} sits at the desk at frame right, glances at his monitor, then looks up at her and answers very carefully. The two speak in turn. Every word is spoken clearly and completely, mouth clearly visible."
+   },
+   "purpose": "打脸: she made the same mistake she just shouted at"
+  },
+  {
+   "id": 6,
+   "location": "tech_floor_night",
+   "shot_size": "CU",
+   "camera": "slow push-in",
+   "seconds": 4,
+   "cast": [
+    "kai"
+   ],
+   "action": "铁柱（画左）愣住，慢慢垂下眼，再抬头看向值班工程师。",
+   "performance": {
+    "kai": "frozen; the arrogance drains; an honest, quiet apology"
+   },
+   "dialogue": [
+    {
+     "who": "kai",
+     "zh": "我也忘了。刚才，不该吼你。",
+     "en": "I forgot too. I shouldn't have yelled."
+    }
+   ],
+   "narration": null,
+   "sfx": "one low piano note",
+   "overlay": {
+    "kind": "calc",
+    "content": {
+     "lines": [
+      {
+       "zh": "被领走的 500 张，作废",
+       "en": "The 500 taken coupons are void"
+      }
+     ],
+     "title": {
+      "zh": "00:39 · 先把领券停掉",
+      "en": "00:39 · Coupons switched off for now"
+     }
+    }
+   },
+   "gen": {
+    "mode": "live",
+    "prompt_en": "Vertical 9:16 close-up, slow push-in. Open-plan tech office late at night, a few monitors with calm green abstract graphs (no readable text). {kai} stands at frame left, frozen, lowers her eyes, then looks up toward camera-right and apologizes quietly. Every word is spoken clearly and completely, mouth clearly visible."
+   },
+   "purpose": "Character turn: if even she forgets, blame won't fix it"
+  },
+  {
+   "id": 7,
+   "location": "war_room_night",
+   "shot_size": "2S",
+   "camera": "static",
+   "seconds": 5,
+   "cast": [
+    "kai",
+    "man"
+   ],
+   "action": "作战室。铁柱（画左）站在长桌前，对着大屏一挥手。小满（画右）坐在桌边打开的银色笔记本前，抬头反问。",
+   "performance": {
+    "kai": "back in command, sweeps an arm at the wall",
+    "man": "one quiet question"
+   },
+   "dialogue": [
+    {
+     "who": "kai",
+     "zh": "十二个程序，全检查一遍！",
+     "en": "Twelve programs. Check every one!"
+    },
+    {
+     "who": "man",
+     "zh": "下个月，第十三个呢？",
+     "en": "And number thirteen, next month?"
+    }
+   ],
+   "narration": null,
+   "sfx": "chairs roll, people sit down",
+   "overlay": {
+    "kind": "calc",
+    "content": {
+     "lines": [
+      {
+       "zh": "购物车、下单、领券、退款……",
+       "en": "Cart, orders, coupons, refunds..."
+      },
+      {
+       "zh": "每个都要自己记得查登录",
+       "en": "Each must remember to check logins"
+      }
+     ],
+     "title": {
+      "zh": "00:41 · 作战室，网站一共 12 个程序",
+      "en": "00:41 · War room. The site runs 12 programs"
+     }
+    }
+   },
+   "gen": {
+    "mode": "live",
+    "prompt_en": "Vertical 9:16 two-shot, static. Livestream-sale war room at night, a whole wall of monitoring screens with calm blue-green abstract graphs (no readable text), one long desk in front of it. {kai} stands at frame left in front of the long desk, sweeps one arm toward the wall of screens and gives an order; {man} sits at the desk at frame right behind an open silver laptop, looks up and asks calmly. The two speak in turn. Every word is spoken clearly and completely, mouth clearly visible."
+   },
+   "purpose": "REVERSAL 2: relying on memory doesn't scale"
+  },
+  {
+   "id": 8,
+   "location": "war_room_night",
+   "shot_size": "2S",
+   "camera": "slow push-in",
+   "seconds": 6,
+   "cast": [
+    "kai",
+    "man"
+   ],
+   "action": "铁柱（画左）盯着大屏，想到了，转头问小满。小满（画右）坐在笔记本前，点头回答。",
+   "performance": {
+    "kai": "stares at the wall, then turns with the idea",
+    "man": "a small nod, the corner of her mouth lifts"
+   },
+   "dialogue": [
+    {
+     "who": "kai",
+     "zh": "所有请求，都要先过哪儿？",
+     "en": "What does every request pass through first?"
+    },
+    {
+     "who": "man",
+     "zh": "那两台七层，可没人看门。",
+     "en": "Those two layer 7s. But no one's on guard."
+    }
+   ],
+   "narration": null,
+   "sfx": "light pluck",
+   "overlay": {
+    "kind": "calc",
+    "content": {
+     "lines": [
+      {
+       "zh": "七层：打开请求，按网址转给程序",
+       "en": "Layer 7: opens it, routes by URL"
+      }
+     ],
+     "title": {
+      "zh": "买家 → 四层 → 两台七层 → 12 个程序",
+      "en": "Buyers → layer 4 → two layer 7s → 12 programs"
+     },
+     "assumption": {
+      "zh": "今晚刚装的。现在只管转，不查登录",
+      "en": "Installed tonight. They only route; no login check"
+     }
+    }
+   },
+   "gen": {
+    "mode": "live",
+    "prompt_en": "Vertical 9:16 two-shot, slow push-in. Livestream-sale war room at night, a whole wall of monitoring screens with calm blue-green abstract graphs (no readable text), one long desk in front of it. {kai} stands at frame left looking at the wall of screens, turns her head and asks with a sudden idea; {man} sits at the long desk at frame right behind an open silver laptop, nods and answers calmly. The two speak in turn. Every word is spoken clearly and completely, mouth clearly visible."
+   },
+   "purpose": "铁柱 asks the right question; title drop"
+  },
+  {
+   "id": 9,
+   "location": "war_room_night",
+   "shot_size": "MCU",
+   "camera": "slow push-in",
+   "seconds": 6,
+   "cast": [
+    "man"
+   ],
+   "action": "小满（画右）坐在笔记本前，平静地讲清楚两个名字。",
+   "performance": {
+    "man": "level voice, one finger marking each point"
+   },
+   "dialogue": [
+    {
+     "who": "man",
+     "zh": "替服务器收请求，叫反向代理。",
+     "en": "It takes requests for the servers: a reverse proxy."
+    },
+    {
+     "who": "man",
+     "zh": "加上登录检查，就是网关。",
+     "en": "Add login checks, and it's a gateway."
+    }
+   ],
+   "narration": null,
+   "sfx": "screens hum",
+   "overlay": {
+    "kind": "calc",
+    "content": {
+     "lines": [
+      {
+       "zh": "反向代理：替服务器收请求，再转给它们",
+       "en": "Reverse proxy: takes and relays requests"
+      },
+      {
+       "zh": "API 网关：反向代理 + 统一的检查",
+       "en": "API gateway: reverse proxy + shared checks"
+      }
+     ],
+     "title": {
+      "zh": "给这道门起个名字",
+      "en": "What this door is called"
+     }
+    }
+   },
+   "gen": {
+    "mode": "live",
+    "prompt_en": "Vertical 9:16 medium close-up, slow push-in. Livestream-sale war room at night, a whole wall of monitoring screens with calm blue-green abstract graphs (no readable text), one long desk in front of it. {man} sits at the long desk at frame right behind an open silver laptop, raises one finger and explains calmly toward camera-left. Every word is spoken clearly and completely, mouth clearly visible."
+   },
+   "purpose": "LESSON 1: reverse proxy, then gateway"
+  },
+  {
+   "id": 10,
+   "location": "war_room_night",
+   "shot_size": "MCU",
+   "camera": "static",
+   "seconds": 3,
+   "cast": [
+    "kai"
+   ],
+   "action": "铁柱（画左）站在长桌上另一台打开的黑色笔记本前，按下回车。",
+   "performance": {
+    "kai": "one hard key press, no hesitation"
+   },
+   "dialogue": [
+    {
+     "who": "kai",
+     "zh": "没登录的，一个都别放！",
+     "en": "No login, no entry. Nobody!"
+    }
+   ],
+   "narration": null,
+   "sfx": "one firm Enter",
+   "overlay": {
+    "kind": "calc",
+    "content": {
+     "lines": [
+      {
+       "zh": "没登录 → 在门口就退回",
+       "en": "Not logged in → turned away at the door"
+      }
+     ],
+     "title": {
+      "zh": "00:45 · 两台网关，一起加上登录检查",
+      "en": "00:45 · Login check added to both gateways"
+     }
+    }
+   },
+   "gen": {
+    "mode": "live",
+    "prompt_en": "Vertical 9:16 medium close-up, static. Livestream-sale war room at night, a whole wall of monitoring screens with calm blue-green abstract graphs (no readable text), one long desk in front of it. {kai} stands at frame left in front of an open black laptop on the long desk, speaks with resolve and presses one key. Every word is spoken clearly and completely, mouth clearly visible."
+   },
+   "purpose": "The fix, done in a hurry"
+  },
+  {
+   "id": 11,
+   "location": "war_room_night",
+   "shot_size": "MS",
+   "camera": "handheld",
+   "seconds": 3,
+   "cast": [
+    "wang"
+   ],
+   "action": "王总（画右）站在作战室门口，举着手机，一脸委屈。",
+   "performance": {
+    "wang": "baffled, taps his phone, looks up hurt"
+   },
+   "dialogue": [
+    {
+     "who": "wang",
+     "zh": "没登录，连首页都不让看？",
+     "en": "Not logged in, so I can't even see the homepage?"
+    }
+   ],
+   "narration": null,
+   "sfx": "order chimes stop",
+   "overlay": {
+    "kind": "card",
+    "content": {
+     "style": "alarm",
+     "lines": [
+      {
+       "zh": "00:46 · 没登录的买家，连首页都打不开",
+       "en": "00:46 · Without a login, buyers can't open the homepage"
+      }
+     ]
+    }
+   },
+   "gen": {
+    "mode": "live",
+    "prompt_en": "Vertical 9:16 medium shot, handheld. Livestream-sale war room at night, a whole wall of monitoring screens with calm blue-green abstract graphs (no readable text), one long desk in front of it. {wang} stands at frame right in the doorway of the room, phone in hand, looks up from it and complains, baffled. Every word is spoken clearly and completely, mouth clearly visible."
+   },
+   "purpose": "REVERSAL 3: the door stops real buyers too; mirrors the hook"
+  },
+  {
+   "id": 12,
+   "location": "war_room_night",
+   "shot_size": "2S",
+   "camera": "static",
+   "seconds": 6,
+   "cast": [
+    "kai",
+    "man"
+   ],
+   "action": "小满（画右）坐在笔记本前，抬头说出代价。铁柱（画左）站在她对面，咬了下嘴唇，认了。",
+   "performance": {
+    "man": "states it without blame",
+    "kai": "bites her lip, then owns it"
+   },
+   "dialogue": [
+    {
+     "who": "man",
+     "zh": "门口错一条，所有人都受影响。",
+     "en": "One wrong rule at the door hits everyone."
+    },
+    {
+     "who": "kai",
+     "zh": "是我写急了，马上改。",
+     "en": "I rushed it. Fixing it now."
+    }
+   ],
+   "narration": null,
+   "sfx": "low hum",
+   "overlay": {
+    "kind": "calc",
+    "content": {
+     "lines": [
+      {
+       "zh": "每个请求都从这里过，多走一站",
+       "en": "Every request makes one more stop"
+      }
+     ],
+     "title": {
+      "zh": "网关的代价",
+      "en": "What a gateway costs"
+     },
+     "compare": {
+      "zh": "它一坏，或者规则写错，全站都受影响",
+      "en": "One failure or bad rule hits the whole site"
+     }
+    }
+   },
+   "gen": {
+    "mode": "live",
+    "prompt_en": "Vertical 9:16 two-shot, static. Livestream-sale war room at night, a whole wall of monitoring screens with calm blue-green abstract graphs (no readable text), one long desk in front of it. {man} sits at the long desk at frame right behind an open silver laptop, looks up and states a fact calmly; {kai} stands at frame left facing her, bites her lip and answers honestly. The two speak in turn. Every word is spoken clearly and completely, mouth clearly visible."
+   },
+   "purpose": "LESSON 2: the cost"
+  },
+  {
+   "id": 13,
+   "location": "war_room_night",
+   "shot_size": "MCU",
+   "camera": "slow push-in",
+   "seconds": 6,
+   "cast": [
+    "kai"
+   ],
+   "action": "铁柱（画左）站在黑色笔记本前，一边想一边说，这次没有急着按。",
+   "performance": {
+    "kai": "thinks aloud, hand held back from the key"
+   },
+   "dialogue": [
+    {
+     "who": "kai",
+     "zh": "默认都查，首页单独放行！",
+     "en": "Check everything; let the homepage through!"
+    },
+    {
+     "who": "kai",
+     "zh": "先改一台，没事再改另一台。",
+     "en": "Change one first. If it's fine, do the other."
+    }
+   ],
+   "narration": null,
+   "sfx": "two calm key clicks",
+   "overlay": {
+    "kind": "calc",
+    "content": {
+     "lines": [
+      {
+       "zh": "首页、商品页、登录页 → 不用登录",
+       "en": "Home, product, login pages → open to all"
+      },
+      {
+       "zh": "其他网址 → 都要先查登录",
+       "en": "Every other URL → login checked first"
+      }
+     ],
+     "title": {
+      "zh": "00:49 · 新规则",
+      "en": "00:49 · The new rule"
+     },
+     "assumption": {
+      "zh": "以后新加的第 13 个程序，也算在「其他」里",
+      "en": "A 13th program added later falls under \"every other\""
+     }
+    }
+   },
+   "gen": {
+    "mode": "live",
+    "prompt_en": "Vertical 9:16 medium close-up, slow push-in. Livestream-sale war room at night, a whole wall of monitoring screens with calm blue-green abstract graphs (no readable text), one long desk in front of it. {kai} stands at frame left in front of an open black laptop on the long desk, one hand held still above the keys, and explains her plan while thinking. Every word is spoken clearly and completely, mouth clearly visible."
+   },
+   "purpose": "LESSON 3: check by default, and roll out one at a time; answers 'number thirteen'"
+  },
+  {
+   "id": 14,
+   "location": "war_room_night",
+   "shot_size": "2S",
+   "camera": "handheld",
+   "seconds": 6,
+   "cast": [
+    "kai"
+   ],
+   "action": "值班工程师（画右）坐在长桌边的电脑前，回头喊。铁柱（画左）站在他旁边，立刻接上。",
+   "performance": {
+    "oncall": "twists around, alarmed",
+    "kai": "instant answer, one hand raised flat like a stop sign"
+   },
+   "dialogue": [
+    {
+     "who": "oncall",
+     "zh": "他登录了！一秒点五百次！",
+     "en": "He logged in! 500 taps a second!",
+     "say_en": "He logged in! Five hundred taps a second!"
+    },
+    {
+     "who": "kai",
+     "zh": "限流！一秒最多收五次！",
+     "en": "Rate limit! Five a second, max!"
+    }
+   ],
+   "narration": null,
+   "sfx": "alarm beep returns",
+   "overlay": {
+    "kind": "calc",
+    "content": {
+     "lines": [
+      {
+       "zh": "限流：超过的，在门口就退回",
+       "en": "Rate limit: extras turned away at the door"
+      }
+     ],
+     "title": {
+      "zh": "00:52 · 同一个账号，每秒发来 500 个下单",
+      "en": "00:52 · One account, 500 orders a second"
+     },
+     "assumption": {
+      "zh": "假设：一个账号每秒最多 5 个，两台网关合起来算",
+      "en": "Assumed: 5/s per account, counted across both gateways"
+     }
+    }
+   },
+   "gen": {
+    "mode": "live",
+    "prompt_en": "Vertical 9:16 two-shot, handheld. Livestream-sale war room at night, a whole wall of monitoring screens with calm blue-green abstract graphs (no readable text), one long desk in front of it. {oncall} sits at the long desk at frame right in front of a monitor, turns his head and reports in alarm; {kai} stands beside him at frame left, raises one flat hand and answers at once. The two speak in turn. Every word is spoken clearly and completely, mouth clearly visible."
+   },
+   "purpose": "LESSON 4: the gateway's second job, only named"
+  },
+  {
+   "id": 15,
+   "location": "war_room_night",
+   "shot_size": "2S",
+   "camera": "slow push-in",
+   "seconds": 6,
+   "cast": [
+    "kai",
+    "man"
+   ],
+   "action": "小满（画右）坐在笔记本前，皱起眉。铁柱（画左）站在桌边，一掌拍在桌上，想到了。",
+   "performance": {
+    "man": "frowns at the screen, first sign of worry",
+    "kai": "a beat, then palm on the desk"
+   },
+   "dialogue": [
+    {
+     "who": "man",
+     "zh": "他绕开门口，直接找服务器了。",
+     "en": "He's going around the door, straight to a server."
+    },
+    {
+     "who": "kai",
+     "zh": "服务器，只认门口那两台！",
+     "en": "Servers take requests only from those two!"
+    }
+   ],
+   "narration": null,
+   "sfx": "palm on desk",
+   "overlay": {
+    "kind": "calc",
+    "content": {
+     "lines": [
+      {
+       "zh": "绕过网关，就没人查，也不限流",
+       "en": "Around the gateway: no check, no limit"
+      },
+      {
+       "zh": "防火墙：只放网关来的请求",
+       "en": "Firewall: allow only the gateways"
+      }
+     ],
+     "title": {
+      "zh": "00:56 · 服务器的地址，从外面也连得上",
+      "en": "00:56 · Servers could be reached from outside"
+     }
+    }
+   },
+   "gen": {
+    "mode": "live",
+    "prompt_en": "Vertical 9:16 two-shot, slow push-in. Livestream-sale war room at night, a whole wall of monitoring screens with calm blue-green abstract graphs (no readable text), one long desk in front of it. {man} sits at the long desk at frame right behind an open silver laptop, frowns at its screen and warns; {kai} stands at frame left beside the desk, slaps one palm on the desktop and answers firmly. The two speak in turn. Every word is spoken clearly and completely, mouth clearly visible."
+   },
+   "purpose": "REVERSAL 4: a gateway only works if nobody can walk around it"
+  },
+  {
+   "id": 16,
+   "location": "war_room_night",
+   "shot_size": "MS",
+   "camera": "static",
+   "seconds": 4,
+   "cast": [],
+   "action": "值班工程师坐在电脑前，双手一举，笑着喊。",
+   "performance": {
+    "oncall": "throws both hands up, grinning"
+   },
+   "dialogue": [
+    {
+     "who": "oncall",
+     "zh": "他绕不过来了！买家都正常！",
+     "en": "He can't get around it! Buyers are fine!"
+    }
+   ],
+   "narration": null,
+   "sfx": "order chimes pour in, cheering",
+   "overlay": {
+    "kind": "calc",
+    "content": {
+     "lines": [
+      {
+       "zh": "门口统一查，一个程序忘了，还有门口挡着",
+       "en": "If a program forgets, the door still checks"
+      }
+     ],
+     "title": {
+      "zh": "00:58 · 那三百单取消，货放回去",
+      "en": "00:58 · The 300 orders are cancelled, stock is back"
+     }
+    }
+   },
+   "gen": {
+    "mode": "live",
+    "prompt_en": "Vertical 9:16 medium shot, static. Livestream-sale war room at night, a whole wall of monitoring screens with calm blue-green abstract graphs (no readable text), one long desk in front of it. {oncall} sits at the long desk in front of a monitor, throws both hands up and shouts with joy. Every word is spoken clearly and completely, mouth clearly visible."
+   },
+   "purpose": "Payoff"
+  },
+  {
+   "id": 17,
+   "location": "rooftop_night",
+   "shot_size": "2S",
+   "camera": "static",
+   "seconds": 6,
+   "cast": [
+    "kai",
+    "man"
+   ],
+   "action": "天台。铁柱（画左）靠着栏杆，看着远处，随口一问。小满（画右）站在旁边，双手插在卫衣口袋里。铁柱的笑慢慢收住。",
+   "performance": {
+    "kai": "half a smile; it fades after the answer",
+    "man": "looks at the city, not at her"
+   },
+   "dialogue": [
+    {
+     "who": "kai",
+     "zh": "你早知道是我写的，怎么不说？",
+     "en": "You knew I wrote it. Why not say so?"
+    },
+    {
+     "who": "man",
+     "zh": "不用说，记录里都写着。",
+     "en": "No need. It's all in the records."
+    }
+   ],
+   "narration": null,
+   "sfx": "night wind, one low piano note",
+   "overlay": {
+    "kind": "calc",
+    "content": {
+     "lines": [
+      {
+       "zh": "她成名的旧架构图，署名是 z",
+       "en": "Her famous old design is signed z"
+      }
+     ],
+     "title": {
+      "zh": "代码记录：每一行是谁写的，都查得到",
+      "en": "Code history: who wrote every line"
+     }
+    }
+   },
+   "gen": {
+    "mode": "live",
+    "prompt_en": "Vertical 9:16 two-shot, static. Office rooftop terrace at night, a metal railing, blurred city lights far below, one small warm wall lamp. {kai} leans on the railing at frame left, looks out at the city and asks with half a smile; {man} stands beside her at frame right with both hands in her hoodie pocket and answers softly without looking at her. The two speak in turn. Every word is spoken clearly and completely, mouth clearly visible."
+   },
+   "purpose": "马甲 tension, one small step: records show who really made things"
+  },
+  {
+   "id": 18,
+   "location": "tech_floor_night",
+   "shot_size": "2S",
+   "camera": "slow push-in",
+   "seconds": 6,
+   "cast": [
+    "kai",
+    "man"
+   ],
+   "action": "技术部。铁柱（画左）站着，低头看手机，皱眉。小满（画右）坐在打开的银色笔记本前，抬起头。",
+   "performance": {
+    "kai": "frowns at her phone",
+    "man": "looks up slowly, grave"
+   },
+   "dialogue": [
+    {
+     "who": "kai",
+     "zh": "首页的图，怎么半天出不来？",
+     "en": "Why won't the homepage pictures load?"
+    },
+    {
+     "who": "man",
+     "zh": "图片也走门口，网线挤满了。",
+     "en": "Pictures use the door too. The line is full."
+    }
+   ],
+   "narration": null,
+   "sfx": "one alarm beep, then silence",
+   "overlay": {
+    "kind": "calc",
+    "content": {
+     "lines": [
+      {
+       "zh": "3,000 张 × 500 KB = 每秒 1,500 MB",
+       "en": "3,000 × 500 KB = 1,500 MB every second"
+      }
+     ],
+     "title": {
+      "zh": "01:20 · 王总刚把首页全换成了高清大图",
+      "en": "01:20 · Wang just put huge pictures on the homepage"
+     },
+     "compare": {
+      "zh": "门口的网线，每秒最多送 1,250 MB",
+      "en": "The line at the door carries 1,250 MB/s at most"
+     },
+     "assumption": {
+      "zh": "假设：每秒发 3,000 张图，网线 10 Gbps",
+      "en": "Assumed: 3,000 pictures a second, a 10 Gbps line"
+     }
+    }
+   },
+   "gen": {
+    "mode": "live",
+    "prompt_en": "Vertical 9:16 two-shot, slow push-in. Open-plan tech office late at night, a few monitors with calm green abstract graphs (no readable text). {kai} stands at frame left looking down at her phone with a frown and asks; {man} sits at a desk at frame right behind an open silver laptop, looks up slowly and answers gravely. The two speak in turn. Every word is spoken clearly and completely, mouth clearly visible."
+   },
+   "purpose": "CLIFFHANGER → lesson 12 (CDN)"
+  },
+  {
+   "id": 19,
+   "location": null,
+   "shot_size": "CARD",
+   "camera": "static",
+   "seconds": 3,
+   "cast": [],
+   "action": "下集预告卡。",
+   "performance": {},
+   "dialogue": [],
+   "narration": {
+    "zh": "下集：图片堵门。",
+    "en": "Next: Pictures at the Gate."
+   },
+   "sfx": "sting",
+   "overlay": {
+    "kind": "card",
+    "content": {
+     "zh": "下集 ·《图片堵门》",
+     "en": "Next · Pictures at the Gate",
+     "sub": {
+      "zh": "图片能不能不从我们这儿发？",
+      "en": "Can someone else deliver the pictures?"
+     }
+    }
+   },
+   "gen": {
+    "mode": "card",
+    "prompt_en": null
+   },
+   "purpose": "下集预告 (lesson 12: CDN)"
+  },
+  {
+   "id": 20,
+   "location": null,
+   "shot_size": "CARD",
+   "camera": "static",
+   "seconds": 40,
+   "cast": [],
+   "action": "一张图总结，步骤随旁白逐条出现（可收藏）。",
+   "performance": {},
+   "dialogue": [],
+   "narration": [
+    {
+     "zh": "服务器前面，最好有一个统一的门口。",
+     "en": "Put one shared door in front of your servers."
+    },
+    {
+     "zh": "它替服务器收请求，再转给后面，",
+     "en": "It takes requests and passes them on."
+    },
+    {
+     "zh": "做这件事的机器，就叫反向代理。",
+     "en": "That machine is called a reverse proxy."
+    },
+    {
+     "zh": "在它上面加登录检查，就成了网关。",
+     "en": "Add login checks, and it becomes a gateway."
+    },
+    {
+     "zh": "它还能限流，能按网址转给不同程序。",
+     "en": "It can also limit rates and route by URL."
+    },
+    {
+     "zh": "好处是，检查写在一处，不怕谁忘了。",
+     "en": "The check lives in one place, so no one forgets."
+    },
+    {
+     "zh": "规则要默认都查，公开的页面单独放行。",
+     "en": "Check by default; let public pages through."
+    },
+    {
+     "zh": "这样新加的程序，也不会漏掉。",
+     "en": "Then new programs are covered too."
+    },
+    {
+     "zh": "服务器还要只收网关来的请求，",
+     "en": "Servers must accept only the gateway's requests,"
+    },
+    {
+     "zh": "不然别人绕过去，就白查了。",
+     "en": "or people will just walk around it."
+    },
+    {
+     "zh": "代价是，每个请求都要多走一站。",
+     "en": "The cost: one more stop for every request."
+    },
+    {
+     "zh": "网关一坏，或者规则写错，全站受影响。",
+     "en": "If it breaks or a rule is wrong, everyone suffers."
+    },
+    {
+     "zh": "所以至少放两台，改规则也一台一台来。",
+     "en": "So run at least two, and change one at a time."
+    }
+   ],
+   "sfx": "camera shutter",
+   "overlay": {
+    "kind": "card",
+    "content": {
+     "title": {
+      "zh": "一张图：反向代理和 API 网关",
+      "en": "Reverse proxy and API gateway"
+     },
+     "steps": [
+      {
+       "zh": "① 反向代理：站在服务器前面，替它们收请求，再转过去",
+       "en": "1. Reverse proxy: sits in front, takes requests for the servers, passes them on"
+      },
+      {
+       "zh": "② API 网关：在反向代理上统一查登录、限流，再按网址转给对应的程序",
+       "en": "2. API gateway: a reverse proxy that also checks logins, limits rates and routes by URL"
+      },
+      {
+       "zh": "③ 规则：默认都查登录，公开的页面单独放行，新程序也漏不掉",
+       "en": "3. Rule: check logins by default, let public pages through. New programs are covered"
+      },
+      {
+       "zh": "④ 前提：服务器只收网关来的请求，不让人绕过去",
+       "en": "4. Condition: servers accept requests only from the gateway"
+      },
+      {
+       "zh": "⑤ 代价：多走一站；它一出错，全站受影响，所以放两台",
+       "en": "5. Cost: one more stop, and its failures hit everyone. So run two"
+      }
+     ],
+     "footnote": {
+      "zh": "网关查的是「你登录了没有」；「这个订单是不是你的」，还得程序自己查",
+      "en": "It checks you're logged in. Each program still checks the order is yours"
+     }
+    }
+   },
+   "gen": {
+    "mode": "card",
+    "prompt_en": null
+   },
+   "purpose": "THE LESSON, narrated step by step",
+   "step_cap": {
+    "0": 1,
+    "1": 3,
+    "2": 6,
+    "3": 8,
+    "4": 10
+   }
+  },
+  {
+   "id": 21,
+   "location": null,
+   "shot_size": "CARD",
+   "camera": "static",
+   "seconds": 14,
+   "cast": [],
+   "action": "考考你卡（用步骤卡画，同第 8 集）。",
+   "performance": {},
+   "dialogue": [],
+   "narration": [
+    {
+     "zh": "考考你：新加了一个查积分的程序，",
+     "en": "Quick quiz: a new program shows your points,"
+    },
+    {
+     "zh": "写的人，忘了查登录。",
+     "en": "but its author forgot the login check."
+    },
+    {
+     "zh": "网关默认都查，公开的页面才放行。",
+     "en": "The gateway checks all but the public pages."
+    },
+    {
+     "zh": "没登录的人，能查到积分吗？",
+     "en": "Can someone not logged in see points?"
+    },
+    {
+     "zh": "A 能，B 不能？评论区告诉我。",
+     "en": "A: yes, or B: no? Tell me in the comments.",
+     "say_zh": "A，能；B，不能？评论区告诉我。"
+    }
+   ],
+   "sfx": "quiz chime",
+   "overlay": {
+    "kind": "card",
+    "content": {
+     "title": {
+      "zh": "考考你",
+      "en": "Quick quiz"
+     },
+     "steps": [
+      {
+       "zh": "新加了一个查积分的程序，写的人忘了查登录",
+       "en": "A new program shows your points. Its author forgot the login check"
+      },
+      {
+       "zh": "网关默认都查登录，只放行首页、商品页和登录页；服务器只收网关来的请求",
+       "en": "The gateway checks logins on everything except home, product and login pages. Servers accept only the gateway's requests"
+      },
+      {
+       "zh": "没登录的人，能查到积分吗？",
+       "en": "Can someone who isn't logged in see points?"
+      },
+      {
+       "zh": "A · 能",
+       "en": "A · Yes"
+      },
+      {
+       "zh": "B · 不能",
+       "en": "B · No"
+      }
+     ],
+     "footnote": {
+      "zh": "答案评论区见",
+      "en": "Answer in the comments"
+     }
+    }
+   },
+   "gen": {
+    "mode": "card",
+    "prompt_en": null
+   },
+   "purpose": "考考你 quiz",
+   "step_cap": {
+    "0": 0,
+    "1": 2,
+    "2": 3,
+    "3": 4,
+    "4": 4
+   }
+  }
+ ]
+}
