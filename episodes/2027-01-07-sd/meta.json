@@ -1,0 +1,56 @@
+{
+  "date": "2027-01-07",
+  "track": "sd",
+  "format": "drama",
+  "lesson": 9,
+  "topic_zh": "《逆袭架构师》第7集：九台在看戏（负载均衡：轮询、最少连接、哈希）",
+  "topic_en": "The Comeback Architect, Ep. 7: Nine Sit Idle (Load Balancing: Round Robin, Least Connections, Hash)",
+  "captions": {
+    "xhs": {
+      "title": "逆袭架构师07｜十台服务器九台在看戏",
+      "body": "十台服务器，一台忙到 100%，九台几乎空着。总监以为那台坏了，把它踢下线，结果下一台马上也满了。\n机器没坏，是负载均衡把请求全分给了同一台。它用的是哈希：按买家的地址算出一台。可新换的入口机转发请求时，用的是自己的地址，所以所有买家算出来都一样。\n改成轮询，一台一个挨个分，十台都动了。但有一台二手机做得慢，分到的一样多，就越堵越多。\n再改成最少连接，谁没做完的请求最少就给谁，慢的那台自然分得少。代价是要配健康检查，不然坏机器报错特别快，没做完的总是最少，请求会全跑到它那里。\n考考你：甲机每秒能做 100 个请求，乙机每秒只能做 50 个。每秒稳定来 120 个请求，用轮询分，乙机会越堵越多吗？A 会，B 不会？评论区告诉我～\n逆袭架构师第 7 集，合集里可以按顺序看。",
+      "tags": [
+        "系统设计",
+        "后端",
+        "程序员面试",
+        "碎片时间学AI工程师",
+        "逆袭架构师"
+      ]
+    },
+    "douyin": {
+      "title": "十台服务器，为什么只有一台在忙？",
+      "body": "把最忙的那台踢下线，下一台马上也满了。问题不在机器，在请求是怎么分的。\n考考你：甲机每秒能做 100 个请求，乙机每秒只能做 50 个。每秒稳定来 120 个请求，用轮询分，乙机会越堵越多吗？A 会，B 不会？评论区告诉我～",
+      "tags": [
+        "系统设计",
+        "后端开发",
+        "程序员",
+        "短剧"
+      ]
+    },
+    "tiktok": {
+      "body": "Ten servers. One is melting, nine just watch. She pulls the busy one, and the next one melts.\nQuiz: Server X handles 100 requests a second, server Y only 50. A steady 120 arrive each second, split by round robin. Will Y keep falling behind? A) Yes or B) No?",
+      "tags": [
+        "systemdesign",
+        "softwareengineering",
+        "coding",
+        "techinterview"
+      ]
+    },
+    "linkedin": {
+      "title": "Ten servers, one at 100%, nine idle. The servers were fine.",
+      "body": "The team pulled the overloaded server. Seconds later, the next one hit 100%.\nThe load balancer was hashing the source address, so the same buyer always reached the same server. But a new proxy in front was resending every request from its own address. One address, one hash, one server.\nRound robin fixed the split: one request each, in turn. Then a slower machine fell behind, because an equal share was more than it could finish.\nLeast connections fixed that: send each request to the server with the fewest unfinished ones. A slow server holds more, so it gets less.\nThe catch: a broken server that fails instantly always looks the least busy, so it attracts traffic. Pair least connections with health checks that catch wrong answers, not just dead machines. (The setup is from the story.)\nQuick quiz: Server X handles 100 requests a second, server Y only 50. A steady 120 arrive each second, split by round robin. Will Y keep falling behind? A) Yes or B) No?",
+      "tags": [
+        "SystemDesign",
+        "SoftwareEngineering",
+        "DistributedSystems",
+        "Backend"
+      ]
+    }
+  },
+  "quiz": {
+    "q_zh": "甲机每秒能做 100 个请求，乙机每秒只能做 50 个。每秒稳定来 120 个请求，用轮询分，乙机会越堵越多吗？A 会，B 不会",
+    "q_en": "Server X handles 100 requests a second, server Y only 50. A steady 120 arrive each second, split by round robin. Will Y keep falling behind? A) Yes or B) No?",
+    "answer_zh": "答案：A，会。轮询给两台各分 60 个，乙机每秒只能做 50 个，每秒多堵 10 个。两台加起来能做 150 个，总量够，是分法不对。",
+    "answer_en": "Answer: A. Round robin gives each server 60 a second. Y can only do 50, so 10 more pile up every second. Together they can handle 150, so there is enough capacity; the split is the problem."
+  }
+}
