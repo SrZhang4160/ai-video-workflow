@@ -1,0 +1,69 @@
+{
+  "date": "2027-01-07",
+  "track": "ai",
+  "lesson": 11,
+  "topic_zh": "推理模型：“先想再答”多花的是什么",
+  "topic_en": "Reasoning models: what thinking first costs you",
+  "captions": {
+    "xhs": {
+      "title": "AI工程师11｜看不见的输出也收钱",
+      "body": "模型有些输出你看不见，却照样收钱：那是推理模型在回答之前写的思考。\n为什么要先想？模型是一个 token 接一个 token 往外写的，直接答，一开口就得给出结论，中间步骤没算过就容易错。\n先想再答，多花三样东西：\n1. 钱：思考也按输出 token 计费，哪怕接口只给你看摘要，或者不显示。\n2. 时间：思考写完，答案才开始出现。\n3. 输出上限：思考和答案共用，上限太小，可能还没回答就被截断，思考却照样收费。\n步骤多的任务值得多想，查个事实、分个类，少想一点就够了。图里的 token 数是示例。\n考考你：推理模型思考写了 800 个 token，答案写了 200 个 token，输出一共按多少 token 计费：A 200，还是 B 1000？评论区告诉我～\nAI 工程师系统课第 11 课，合集里可以按顺序看。",
+      "tags": [
+        "AI工程师",
+        "大模型",
+        "AI应用开发",
+        "碎片时间学AI工程师"
+      ]
+    },
+    "douyin": {
+      "title": "看不见的输出也收钱：推理模型多花了什么",
+      "body": "推理模型先想再答，多花三样：钱、时间，还有输出上限。步骤多的任务才值得多想。\n考考你：推理模型思考写了 800 个 token，答案写了 200 个 token，输出一共按多少 token 计费：A 200，还是 B 1000？评论区告诉我～",
+      "tags": [
+        "AI",
+        "大模型",
+        "程序员"
+      ]
+    },
+    "tiktok": {
+      "body": "Some of a model's output is hidden, yet you still pay for it. Thinking first costs you money, time and part of your output limit. Quick quiz: A reasoning model writes 800 tokens of thinking, then a 200-token answer. How many output tokens are billed: A: 200, or B: 1,000? Comment your answer.",
+      "tags": [
+        "aiengineering",
+        "llm",
+        "ai",
+        "learntocode"
+      ]
+    },
+    "linkedin": {
+      "title": "Output you never see still costs you",
+      "body": "A reasoning model writes out its thinking before it answers. Many APIs show you only a summary of it, or nothing at all.\nWhy think first? A model writes one token after another. If it answers directly, it has to commit from the first words, with no steps worked out.\nWhat that costs you:\n1. Money: thinking tokens are billed as output tokens, visible or not.\n2. Time: the answer starts only after the thinking.\n3. Output limit: thinking and answer share it. Set it too low, and the reply can be cut off before the answer, while the thinking is still billed.\nWorth it for multi-step work such as tricky bugs. For looking up a fact or classifying items, a little thinking is enough.\n(Token counts in the video are examples.)\nQuick quiz: A reasoning model writes 800 tokens of thinking, then a 200-token answer. How many output tokens are billed: A: 200, or B: 1,000? Answer in the comments.",
+      "tags": [
+        "AIEngineering",
+        "LLM",
+        "GenerativeAI",
+        "SoftwareEngineering"
+      ]
+    }
+  },
+  "quiz": {
+    "q_zh": "推理模型思考写了 800 个 token，答案写了 200 个 token，输出一共按多少 token 计费：A 200，还是 B 1000？",
+    "q_en": "A reasoning model writes 800 tokens of thinking, then a 200-token answer. How many output tokens are billed: A: 200, or B: 1,000?",
+    "answer_zh": "答案：B，1000。思考 token 也按输出 token 计费，所以是 800 + 200 = 1000。",
+    "answer_en": "Answer: B, 1,000. Thinking tokens are billed as output tokens, so it is 800 + 200 = 1,000."
+  },
+  "cover": {
+    "zh": {
+      "hook": [
+        "看不见的输出，",
+        "也要收钱"
+      ],
+      "sub": "推理模型多花的三样东西"
+    },
+    "en": {
+      "hook": [
+        "Output you can't see",
+        "still costs you"
+      ],
+      "sub": "What reasoning models really spend"
+    }
+  }
+}

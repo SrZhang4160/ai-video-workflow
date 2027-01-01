@@ -1,0 +1,29 @@
+A model over one hundred times smaller, and people preferred its answers.
+Because the small one went through two more training steps.
+Those two steps are how a model learns to behave.
+Step one is pretraining: the model reads huge amounts of text.
+It practices one thing over and over: what comes next.
+After enough guesses, it picks up language and knowledge.
+But continuing a text isn't the same as answering you.
+Ask how to boil an egg, and it may just list more questions.
+Because on web pages, questions often come in lists.
+So step two teaches it with examples written by people.
+People write a question, then the ideal answer.
+The model trains on these examples and learns to answer.
+This step is called supervised fine-tuning, or S F T.
+But you can't write every example, or spell out what good means.
+Comparing a few answers is much easier for people.
+So step three starts with people ranking answers.
+Those rankings are used to train a scoring model.
+Each time the main model answers, it gives a score.
+Training makes high-scoring answers more likely.
+This is R L H F: reinforcement learning from human feedback.
+But the score reflects which answer people prefer.
+What people like isn't always right, so it may just agree.
+So however nice the model sounds, check the answer yourself.
+Put together: pretraining teaches language and knowledge.
+Step two teaches it to answer; step three, to answer as people prefer.
+Next lesson: how much a model can see at once.
+Quick quiz: what is the scoring model trained on?
+Examples people wrote, or rankings people made?
+A or B? Tell me in the comments.

@@ -1,0 +1,69 @@
+{
+  "date": "2027-01-08",
+  "track": "ai",
+  "lesson": 12,
+  "topic_zh": "多模态：模型怎么“看”图片",
+  "topic_en": "Multimodal: how a model \"sees\" an image",
+  "captions": {
+    "xhs": {
+      "title": "AI工程师12｜截图小字，AI为啥看错",
+      "body": "把大截图丢给 AI，里面的小字很容易看错；先把那块裁出来再发，它更容易看对。\n原因在于模型看图的方式，常见的做法是三步：\n先把图片切成一个个小方块，比如有的模型一块是 28×28 像素；\n再由视觉编码器把每一块变成一串数字，位置也算进去；\n最后和你的问题排成一队，交给语言模型一起读。\n图太大、超过模型上限时，会先缩小再切块，小字的笔画就挤在一起了。所以要看小字，就先裁剪再发送，块数少了，还能省 token。裁的时候，把看懂这段字需要的上下文也留着。\n图里的订单号和回答是示例，各家模型的块大小和上限不一样。\n考考你：模型按 28×28 像素切块，一张 280×280 像素的图，一共切成 A 10 块，还是 B 100 块？评论区告诉我～\nAI 工程师系统课第 12 课，合集里可以按顺序看。",
+      "tags": [
+        "AI工程师",
+        "大模型",
+        "AI应用开发",
+        "碎片时间学AI工程师"
+      ]
+    },
+    "douyin": {
+      "title": "截图里的小字，AI 为啥容易看错？",
+      "body": "图太大会先缩小再切块，小字的笔画就挤在了一起。要看小字，先裁剪再发送。\n考考你：模型按 28×28 像素切块，一张 280×280 像素的图，一共切成 A 10 块，还是 B 100 块？评论区告诉我～",
+      "tags": [
+        "AI",
+        "大模型",
+        "程序员"
+      ]
+    },
+    "tiktok": {
+      "body": "Why AI misreads small text in big screenshots, and the easy fix: crop first. Quick quiz: A model cuts images into 28×28 pixel patches. You send a 280×280 pixel image. How many patches in total, A: 10 or B: 100? Comment your answer.",
+      "tags": [
+        "aiengineering",
+        "llm",
+        "ai",
+        "learntocode"
+      ]
+    },
+    "linkedin": {
+      "title": "Why AI misreads the small text in your screenshot",
+      "body": "Give a model a big screenshot and it can easily misread the small text. Crop to that part first, and it is more likely to get it right.\nThe reason is how models commonly take in images:\n1. Cut: the image is split into small square patches.\n2. Encode: a vision encoder turns each patch into numbers, position included.\n3. Read: those image tokens join your text tokens in one sequence for the language model.\nAn image over the model's size limit is shrunk before it is cut. In the video's example, a 3840×2160 screenshot becomes 1456×819, so 24-pixel text ends up about 9 pixels tall.\nCropping avoids the shrinking, and fewer patches also means fewer tokens: 200 instead of 1,560 in the example.\n(Sizes follow the standard-resolution tier in Claude's vision docs. Patch sizes and limits differ between models.)\nQuick quiz: A model cuts images into 28×28 pixel patches. You send a 280×280 pixel image. How many patches in total, A: 10 or B: 100? Answer in the comments.",
+      "tags": [
+        "AIEngineering",
+        "LLM",
+        "GenerativeAI",
+        "SoftwareEngineering"
+      ]
+    }
+  },
+  "quiz": {
+    "q_zh": "模型按 28×28 像素切块，一张 280×280 像素的图，一共切成 A 10 块，还是 B 100 块？",
+    "q_en": "A model cuts images into 28×28 pixel patches. You send a 280×280 pixel image. How many patches in total, A: 10 or B: 100?",
+    "answer_zh": "答案：B，100 块。280 ÷ 28 = 10，横着 10 块、竖着 10 块，10 × 10 = 100。",
+    "answer_en": "Answer: B, 100. 280 ÷ 28 = 10, so it is 10 patches across and 10 down: 10 × 10 = 100."
+  },
+  "cover": {
+    "zh": {
+      "hook": [
+        "截图里的小字，",
+        "AI 为啥看错"
+      ],
+      "sub": "模型看图，三步看懂"
+    },
+    "en": {
+      "hook": [
+        "Why AI misreads",
+        "small text"
+      ],
+      "sub": "How a model sees an image"
+    }
+  }
+}

@@ -1,0 +1,30 @@
+Pack in too much material, and the answer may stop halfway.
+That is because both share one context window.
+The window has a limit: the most a model can handle at once.
+This limit is counted in tokens, not words.
+Tokens are the small chunks a model reads and writes.
+Window sizes differ by model, so check the docs first.
+It is not only your question that takes up room.
+The system prompt, tool definitions and chat history count,
+and so does any material you paste in.
+The model's thinking and its answer use the same window.
+Say the window is one hundred thousand tokens.
+All the input together already uses ninety thousand.
+That leaves at most ten thousand for the answer.
+If the answer needs twenty thousand, it has to stop halfway.
+If the input alone is too long, the API usually returns an error.
+If the input fits, the answer can still be cut off.
+Some chat apps drop the oldest messages first,
+so in a long chat, it may no longer see your first request.
+So before you send, count the tokens in your input.
+Then reserve room for the answer. Material gets what is left.
+If it does not fit, keep only the passages that matter.
+So with a bigger window, can you throw everything in?
+No. Fitting it in does not mean using it well.
+The more there is, the more likely it misses key details.
+Remember: input plus output must fit in the window.
+Reserve room for the answer, then pick useful material.
+Next lesson: why models make things up.
+Quick quiz: say the window is one hundred thousand tokens in total,
+and the input already uses eighty thousand.
+How much is left for the answer at most? Tell me below.

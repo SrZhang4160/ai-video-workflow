@@ -1,0 +1,30 @@
+Some of a model's output is hidden, yet you still pay for it.
+Say you see one hundred tokens, but the bill counts two thousand.
+The extra ones are the thinking it wrote before answering.
+A reasoning model writes out its thinking before it answers.
+Why? Because a model writes one token after another.
+If it answers directly, it must commit from the first words.
+With no steps worked out, it can easily get things wrong.
+Say you have a meeting at nine, and the trip takes forty minutes.
+You need fifteen minutes to set up there. When must you leave?
+A reasoning model first works backward: arrive by eight forty-five.
+Then it takes off the trip, and only then answers eight oh five.
+Those written-out steps are thinking tokens.
+Many APIs show you only a summary, or nothing at all.
+But the model still generates them, so they bill as output.
+So to get your cost, add the thinking and the answer.
+Besides the money, you also wait longer.
+That's because the answer starts only after the thinking.
+Thinking also uses up the output limit you set.
+Too low a limit, and it may be cut off before answering.
+Then you have no answer, but still pay for the thinking.
+So when is it worth letting it think more?
+Tasks with several steps, like tracking down a tricky bug.
+To look up a fact or sort items, a little is enough.
+Many models let you set the effort. Raise it if needed.
+So thinking first costs you three things.
+More money, more waiting, and part of your output limit.
+Next lesson: how a model "sees" a picture.
+Quick quiz: the model wrote eight hundred tokens of thinking.
+Then it wrote an answer of two hundred tokens.
+Billed for two hundred or one thousand tokens? Tell me in the comments.

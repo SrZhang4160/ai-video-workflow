@@ -1,0 +1,29 @@
+You just told the model your name, and it already forgot.
+You call the API again and ask for your name.
+It doesn't know: this call left out your last message.
+The model itself doesn't remember your last request.
+For each answer, it can only see the current input.
+This property is called being stateless.
+But chat apps clearly remember what you said earlier.
+That's because the app saves the conversation.
+Each time you ask, it sends the history along.
+In code, you just maintain a list of messages.
+Add the user's message, then send the whole list.
+When the model answers, add its reply to the list too.
+Skip this, and next time it can't see its own reply.
+So in round one, you send just one message.
+Round two sends three, and round three sends five.
+The longer you chat, the more you send each time.
+Input is billed by the token, and history counts too.
+The context window has a limit, so history can't grow forever.
+So in a long chat, you drop or summarize old messages.
+Some APIs can store the conversation on their servers.
+You pass just an ID instead of resending the history.
+But before it answers, the model still gets the history.
+So that history still uses up input tokens.
+So the model can keep chatting because it rereads the history.
+Which history to include, and how much, is up to your app.
+Next lesson: why the same question can get different answers.
+Quick quiz: a question plus a reply is one round. Keep it all.
+When you ask in round four, how many messages do you send?
+One, or seven? Tell me in the comments.

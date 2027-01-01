@@ -1,0 +1,30 @@
+A model that never saw your birthday may still name one.
+The date is made up, but it sounds like the truth.
+A false statement that sounds true is called a hallucination.
+In pretraining, a model learns to continue text.
+Most of the text it reads carries no true or false label.
+So what it directly learns is what sounds likely, not what is true.
+Matching brackets follow a pattern, so a model can learn them.
+Birthdays don't. If it never saw yours, it can't work it out.
+If it still has to keep writing, all it can do is guess.
+So why doesn't it just say "I don't know"?
+One reason: many benchmarks only give points for right answers.
+"I don't know" scores zero, while a guess might score.
+Tune a model for that score, and it leans toward guessing.
+So can we remove it entirely? Researchers disagree.
+For a fixed question set, with "I don't know" for the rest: yes.
+But to answer anything, it has to judge how sure it is.
+That judgment can fail too, so today zero can't be guaranteed.
+So first, give it the source and have it answer from that text.
+Then tell it: if it's not in there, just say "I don't know".
+Key facts still need a check, by code or by a person.
+If you allow "I don't know", your evals must allow it too.
+Take points off for wrong answers, but not for "I don't know".
+Then guessing with low confidence lowers the average score.
+Many hallucinations come from guessing what it didn't learn.
+Give sources, allow "I don't know", and check what matters.
+Next lesson: what reasoning models spend extra on.
+Quick quiz: plus one if right, minus one if wrong.
+"I don't know" scores zero, and you are only thirty percent sure.
+For the best average score: guess, or say "I don't know"?
+Tell me your answer in the comments.

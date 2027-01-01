@@ -1,0 +1,69 @@
+{
+  "date": "2027-01-05",
+  "track": "ai",
+  "lesson": 9,
+  "topic_zh": "上下文窗口：模型一次能看多少",
+  "topic_en": "The context window: how much a model can see at once",
+  "captions": {
+    "xhs": {
+      "title": "AI工程师09｜资料塞太满，回答可能断",
+      "body": "资料塞得太满，模型的回答可能写到一半就停。\n因为资料和回答共用一个上下文窗口，也就是模型一次能处理的上限，按 token 算。\n系统提示、工具说明、聊天记录、贴进去的资料都占位置，模型写的思考和回答也占。\n所以发送前可以这样分：先算输入有多少 token，再给回答留好位置，剩下的才放资料。\n资料放不下，就只挑和问题有关的段落。窗口再大也别随便塞，内容越多，模型越可能漏掉关键信息。\n每个模型的窗口大小不一样，用之前查一下官方文档。图里的数字都是示例。\n考考你：假设窗口一共 10 万 token，输入已经用掉 8 万，最多还能给回答留多少？A 2 万，还是 B 10 万？评论区告诉我～\nAI 工程师系统课第 9 课，合集里可以按顺序看。",
+      "tags": [
+        "AI工程师",
+        "大模型",
+        "AI应用开发",
+        "碎片时间学AI工程师"
+      ]
+    },
+    "douyin": {
+      "title": "资料塞太满，回答可能写一半就停：看懂上下文窗口",
+      "body": "输入和回答共用一个上下文窗口，所以先给回答留好位置，再挑有用的资料放进去。\n考考你：假设窗口一共 10 万 token，输入已经用掉 8 万，最多还能给回答留多少？A 2 万，还是 B 10 万？评论区告诉我～",
+      "tags": [
+        "AI",
+        "大模型",
+        "程序员"
+      ]
+    },
+    "tiktok": {
+      "body": "Pack in too much material and the answer may stop halfway: input and output share one context window. Reserve room for the answer first. Quick quiz: Say the window is 100,000 tokens in total and the input already uses 80,000. At most, how much is left for the answer? A: 20,000, or B: 100,000? Comment your answer.",
+      "tags": [
+        "aiengineering",
+        "llm",
+        "ai",
+        "learntocode"
+      ]
+    },
+    "linkedin": {
+      "title": "Too much input can cut your answer short",
+      "body": "Input and output share one context window, counted in tokens.\nThe system prompt, tool definitions, chat history and pasted material all take up room. So do the model's thinking and its answer.\nA simple way to budget it:\n1. Count the tokens in your input before you send.\n2. Reserve room for the answer.\n3. Give what is left to your material, and keep only the relevant passages.\nA bigger window is not a free pass: the more you add, the more likely the model misses key details.\n(Numbers in the video are examples. Check the official docs for your model's window size.)\nQuick quiz: Say the window is 100,000 tokens in total and the input already uses 80,000. At most, how much is left for the answer? A: 20,000, or B: 100,000? Answer in the comments.",
+      "tags": [
+        "AIEngineering",
+        "LLM",
+        "GenerativeAI",
+        "SoftwareEngineering"
+      ]
+    }
+  },
+  "quiz": {
+    "q_zh": "假设窗口一共 10 万 token，输入已经用掉 8 万，最多还能给回答留多少？A 2 万，还是 B 10 万？",
+    "q_en": "Say the window is 100,000 tokens in total and the input already uses 80,000. At most, how much is left for the answer? A: 20,000, or B: 100,000?",
+    "answer_zh": "答案：A，2 万。输入和输出共用一个窗口，所以最多剩 10 万 − 8 万 = 2 万 token。",
+    "answer_en": "Answer: A, 20,000. Input and output share one window, so at most 100,000 − 80,000 = 20,000 tokens are left."
+  },
+  "cover": {
+    "zh": {
+      "hook": [
+        "资料塞太满，",
+        "回答可能会断"
+      ],
+      "sub": "上下文窗口，一次能看多少"
+    },
+    "en": {
+      "hook": [
+        "Too much input,",
+        "answers get cut"
+      ],
+      "sub": "The context window, explained"
+    }
+  }
+}

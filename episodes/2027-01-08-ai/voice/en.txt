@@ -1,0 +1,30 @@
+Give AI a big screenshot, and it can easily misread small text.
+Crop to the small text first, and it is more likely to be right.
+Why? It comes down to how a model sees an image.
+A language model works on tokens.
+So an image has to become tokens first.
+The common way takes three steps, starting with cutting it up.
+Step one: cut the image into a grid of small squares.
+In some models, each square is twenty-eight pixels wide.
+An image one thousand pixels on each side becomes one thousand two hundred ninety-six squares.
+Step two: a vision encoder reads these patches.
+It is a network for images that turns each patch into numbers.
+Position is included, so it knows which patches are neighbors.
+One more conversion, and they can sit next to text tokens.
+Step three: the image and your question go in as one sequence.
+The language model looks at the whole sequence together.
+Then it writes the answer, one token after another.
+Small text is often misread because the image is too big.
+Past the model's limit, it is usually shrunk first, then cut.
+Once shrunk, the strokes of small text run together.
+The text reaches the model blurred, so mistakes come easily.
+So if the small text matters, crop before you send.
+A small image is not shrunk, so the strokes survive.
+It also makes fewer patches, which saves tokens.
+So for a model, seeing an image is three steps in a row.
+Cut it into patches, turn them into numbers, read with the text.
+To get small text read, crop it out before you send.
+Next lesson: message format.
+Quick quiz: a model cuts images into twenty-eight by twenty-eight pixel patches.
+You send a square image, two hundred eighty pixels on each side.
+Is that ten patches or one hundred in total? Tell me in the comments.

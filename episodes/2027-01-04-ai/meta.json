@@ -1,0 +1,69 @@
+{
+  "date": "2027-01-04",
+  "track": "ai",
+  "lesson": 8,
+  "topic_zh": "预训练、SFT、RLHF：模型是怎么“学乖”的",
+  "topic_en": "Pretraining, SFT, RLHF: how a model learns to behave",
+  "captions": {
+    "xhs": {
+      "title": "AI工程师08｜小模型为啥更受欢迎",
+      "body": "模型小了一百多倍，回答反而更受欢迎。这是 2022 年一篇公开论文里的人工评测结果，差别在于小的那个多练了两步。\n第一步，预训练：读海量文本，反复猜后面该接什么，学到语言和知识。但会接着写，不等于会回答你。\n第二步，SFT（监督微调）：人写好问题和理想的回答，模型照着练，学会回答。\n第三步，RLHF（人类反馈强化学习）：人给几个回答排先后，用排序训练一个打分模型，再让高分的回答更常出现。\n要留意的是，打分学的是人更喜欢哪个，不一定是哪个更对，所以模型可能顺着你说，重要的答案要自己核对。\n考考你：RLHF 里给回答打分的模型，是拿什么训练的？A 人写的示范，还是 B 人排的先后？评论区告诉我～\nAI 工程师系统课第 8 课，合集里可以按顺序看。",
+      "tags": [
+        "AI工程师",
+        "大模型",
+        "AI应用开发",
+        "碎片时间学AI工程师"
+      ]
+    },
+    "douyin": {
+      "title": "模型小了一百多倍，回答为什么反而更受欢迎？",
+      "body": "预训练学语言和知识，SFT 学回答问题，RLHF 学人更喜欢哪种回答。\n考考你：RLHF 里给回答打分的模型，是拿什么训练的？A 人写的示范，还是 B 人排的先后？评论区告诉我～",
+      "tags": [
+        "AI",
+        "大模型",
+        "程序员"
+      ]
+    },
+    "tiktok": {
+      "body": "In a 2022 study, people preferred a model over 100x smaller. The difference: two more training steps, SFT and RLHF. Quick quiz: In RLHF, what is the scoring model trained on? A: examples people wrote, or B: rankings people made? Comment your answer.",
+      "tags": [
+        "aiengineering",
+        "llm",
+        "ai",
+        "learntocode"
+      ]
+    },
+    "linkedin": {
+      "title": "Over 100x smaller, and people still preferred its answers",
+      "body": "In a 2022 paper, human raters preferred a 1.3B-parameter model's answers over a 175B one's. The small model had gone through two more training steps.\n1. Pretraining: read huge amounts of text and predict what comes next. It picks up language and knowledge, but continuing a text isn't the same as answering you.\n2. SFT (supervised fine-tuning): train on questions with ideal answers written by people, so it learns to answer.\n3. RLHF (reinforcement learning from human feedback): people rank answers, the rankings train a scoring model, and training makes high-scoring answers more likely.\nThe side effect: the score reflects what people prefer, which isn't always what is correct. A model may simply agree with you, so check the answers that matter.\nQuick quiz: In RLHF, what is the scoring model trained on? A: examples people wrote, or B: rankings people made? Answer in the comments.",
+      "tags": [
+        "AIEngineering",
+        "LLM",
+        "GenerativeAI",
+        "SoftwareEngineering"
+      ]
+    }
+  },
+  "quiz": {
+    "q_zh": "RLHF 里给回答打分的模型，是拿什么训练的？A 人写的示范，还是 B 人排的先后？",
+    "q_en": "In RLHF, what is the scoring model trained on? A: examples people wrote, or B: rankings people made?",
+    "answer_zh": "答案：B，人排的先后。打分模型从人的排序里学会判断哪个回答更受欢迎；人写的示范用在前一步 SFT。",
+    "answer_en": "Answer: B, rankings people made. The scoring model learns from them which answer people prefer. Human-written examples are used one step earlier, in SFT."
+  },
+  "cover": {
+    "zh": {
+      "hook": [
+        "小了一百多倍，",
+        "反而更受欢迎"
+      ],
+      "sub": "预训练、SFT、RLHF 三步看懂"
+    },
+    "en": {
+      "hook": [
+        "100x smaller,",
+        "yet preferred"
+      ],
+      "sub": "Pretraining, SFT, RLHF in three steps"
+    }
+  }
+}

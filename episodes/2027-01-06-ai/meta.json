@@ -1,0 +1,69 @@
+{
+  "date": "2027-01-06",
+  "track": "ai",
+  "lesson": 10,
+  "topic_zh": "幻觉从哪来，能彻底消除吗",
+  "topic_en": "Where hallucinations come from, and can they be removed?",
+  "captions": {
+    "xhs": {
+      "title": "AI工程师10｜没见过你生日，它也敢编",
+      "body": "模型没见过你的生日，也可能报出一个日子，语气还像真的一样。这种听着像真的错话，就叫幻觉。\n预训练时它学的是接下文，读到的文字大多没标真假。有规律的能学会，生日这种没规律的，没见过就只能猜。\n它不爱说“不知道”，一个原因是很多测评只给答对的算分，猜一个还可能得分。\n能彻底消除吗？研究者有争论。只答固定题库、别的都说不知道，能做到；要它什么都答，目前没法保证零幻觉。\n所以工程上做三件事：给资料并让它引用原文，准它说不知道，关键事实让代码或人核对。\n考考你：答对加 1 分，答错扣 1 分，说不知道 0 分。你只有三成把握，想让平均分最高，该 A 猜一个，还是 B 说不知道？评论区告诉我～\nAI 工程师系统课第 10 课，合集里可以按顺序看。",
+      "tags": [
+        "AI工程师",
+        "大模型",
+        "AI应用开发",
+        "碎片时间学AI工程师"
+      ]
+    },
+    "douyin": {
+      "title": "没见过你的生日，AI 为什么也敢编一个？",
+      "body": "没学到却还在猜，很多幻觉就是这么来的。给资料，准它说不知道，关键处再核对。\n考考你：答对加 1 分，答错扣 1 分，说不知道 0 分。你只有三成把握，想让平均分最高，该 A 猜一个，还是 B 说不知道？评论区告诉我～",
+      "tags": [
+        "AI",
+        "大模型",
+        "程序员"
+      ]
+    },
+    "tiktok": {
+      "body": "It never saw your birthday, but it may still name one. Where hallucinations come from, and three things engineers do about them. Quick quiz: +1 if right, −1 if wrong, 0 for \"I don't know\". You are only 30% sure. For the best average score, do you A: guess, or B: say \"I don't know\"? Comment your answer.",
+      "tags": [
+        "aiengineering",
+        "llm",
+        "ai",
+        "learntocode"
+      ]
+    },
+    "linkedin": {
+      "title": "A model that never saw your birthday may still name one",
+      "body": "Why does it make things up?\n1. Pretraining teaches a model to continue text, and most of that text carries no true or false label.\n2. Patterns can be learned. Arbitrary facts, like a birthday it never saw, can only be guessed.\n3. Many benchmarks give points only for right answers, so a guess beats \"I don't know\".\nCan it be removed entirely? Researchers disagree. A system that answers a fixed question set and says \"I don't know\" to everything else can do it. For a model that answers anything, nobody can guarantee zero today.\nSo engineer around it: give it sources and ask for quotes, allow \"I don't know\", check key facts with code or a person, and penalize wrong answers in your evals.\nQuick quiz: +1 if right, −1 if wrong, 0 for \"I don't know\". You are only 30% sure. For the best average score, do you A: guess, or B: say \"I don't know\"? Answer in the comments.",
+      "tags": [
+        "AIEngineering",
+        "LLM",
+        "GenerativeAI",
+        "SoftwareEngineering"
+      ]
+    }
+  },
+  "quiz": {
+    "q_zh": "答对加 1 分，答错扣 1 分，说不知道 0 分。你只有三成把握，想让平均分最高，该 A 猜一个，还是 B 说不知道？",
+    "q_en": "+1 if right, −1 if wrong, 0 for \"I don't know\". You are only 30% sure. For the best average score, do you A: guess, or B: say \"I don't know\"?",
+    "answer_zh": "答案：B，说不知道。猜的话平均得分是 0.3 × 1 − 0.7 × 1 = −0.4，比说不知道的 0 分低。这种计分下，把握超过一半才值得猜。",
+    "answer_en": "Answer: B, say \"I don't know\". A guess averages 0.3 × 1 − 0.7 × 1 = −0.4, which is below 0. With this scoring, guessing only pays off when you are more than 50% sure."
+  },
+  "cover": {
+    "zh": {
+      "hook": [
+        "没见过你生日，",
+        "它也敢编一个"
+      ],
+      "sub": "幻觉从哪来，工程师怎么办"
+    },
+    "en": {
+      "hook": [
+        "Never saw your birthday,",
+        "still made one up"
+      ],
+      "sub": "Where hallucinations come from"
+    }
+  }
+}

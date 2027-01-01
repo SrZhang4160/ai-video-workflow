@@ -1,0 +1,69 @@
+{
+  "date": "2027-01-10",
+  "track": "ai",
+  "lesson": 14,
+  "topic_zh": "模型是无状态的：多轮对话其实每次都重发历史",
+  "topic_en": "Models are stateless: every turn resends the history",
+  "captions": {
+    "xhs": {
+      "title": "AI工程师14｜刚说完名字，模型转头就忘",
+      "body": "你刚告诉模型名字，再调一次接口问它，它说不知道，因为这次请求没带前面那句话。\n模型本身是无状态的，每次回答只能看到这次的输入。\n聊天软件记得你，是因为软件把记录存了下来，每次提问都带着历史一起发。\n写成代码就是维护一个消息列表：加上用户的话，发出整个列表，再把模型的回答也加进去。\n聊得越久，每次的输入 token 越多，上下文窗口也有上限，所以要删掉或总结旧消息。\n有些接口能把对话存在服务端，你只传编号就行，但历史还是要交给模型，照样占用输入 token。\n考考你：自己带全部历史，一问一答算一轮，不算系统消息。第四轮提问时要发几条消息？A 1 条，还是 B 7 条？评论区告诉我～\nAI 工程师系统课第 14 课，合集里可以按顺序看。",
+      "tags": [
+        "AI工程师",
+        "大模型",
+        "AI应用开发",
+        "碎片时间学AI工程师"
+      ]
+    },
+    "douyin": {
+      "title": "刚说完名字，模型转头就忘：多轮对话是怎么做的",
+      "body": "模型是无状态的，每次只看得到这次的输入，所以多轮对话要把历史重新交给它。\n考考你：自己带全部历史，一问一答算一轮，不算系统消息。第四轮提问时要发几条消息？A 1 条，还是 B 7 条？评论区告诉我～",
+      "tags": [
+        "AI",
+        "大模型",
+        "程序员"
+      ]
+    },
+    "tiktok": {
+      "body": "You told the model your name, and it already forgot. Models are stateless: every turn needs the history again. Quick quiz: You send the full history yourself; a question plus a reply is one round; no system message. When you ask in round four, how many messages do you send? A: 1, or B: 7? Comment your answer.",
+      "tags": [
+        "aiengineering",
+        "llm",
+        "ai",
+        "learntocode"
+      ]
+    },
+    "linkedin": {
+      "title": "You just told the model your name, and it already forgot",
+      "body": "Call the API once: \"I'm Lin.\" Call it again: \"What's my name?\" It doesn't know, because the second request left out the first message.\nThe model itself is stateless. For each answer, it only sees the current input.\nChat apps remember because the app saves the conversation and sends the history along with each question. In code, that is a list of messages: add the user's message, send the whole list, add the reply.\nThe cost: input grows every round, it is billed by the token, and the context window has a limit. So long chats need old messages dropped or summarized.\nSome APIs can store the conversation for you, so you pass just an ID. The history still goes to the model and still uses input tokens.\nQuick quiz: You send the full history yourself; a question plus a reply is one round; no system message. When you ask in round four, how many messages do you send? A: 1, or B: 7? Answer in the comments.",
+      "tags": [
+        "AIEngineering",
+        "LLM",
+        "GenerativeAI",
+        "SoftwareEngineering"
+      ]
+    }
+  },
+  "quiz": {
+    "q_zh": "自己带全部历史，一问一答算一轮，不算系统消息。第四轮提问时要发几条消息？A 1 条，还是 B 7 条？",
+    "q_en": "You send the full history yourself; a question plus a reply is one round; no system message. When you ask in round four, how many messages do you send? A: 1, or B: 7?",
+    "answer_zh": "答案：B，7 条。前三轮每轮一问一答，共 6 条，再加上第四轮的新问题，就是 7 条。",
+    "answer_en": "Answer: B, 7. The first three rounds have a question and a reply each, so 6 messages, plus the new question in round four makes 7."
+  },
+  "cover": {
+    "zh": {
+      "hook": [
+        "刚说完名字，",
+        "模型转头就忘"
+      ],
+      "sub": "多轮对话，每次都重发历史"
+    },
+    "en": {
+      "hook": [
+        "Told it my name.",
+        "It forgot."
+      ],
+      "sub": "Every turn resends the history"
+    }
+  }
+}
